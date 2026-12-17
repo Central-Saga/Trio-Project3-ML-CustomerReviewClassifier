@@ -1,12 +1,18 @@
-package com.trio.customerreview
+package com.trio.customerreview.ml
 
 import android.content.Context
 import java.util.Locale
 
+/**
+ * Tokenizer WordPiece standar BERT.
+ *
+ * Dipakai hanya lewat paket `ml/` supaya tidak ada dependensi
+ * langsung dari UI ke detail tokenisasi.
+ */
 class TextTokenizer(
     context: Context,
     private val vocabFileName: String = "vocab.txt",
-    private val maxLength: Int = 128
+    private val defaultMaxLength: Int = 128
 ) {
 
     private val vocab: Map<String, Int>
@@ -38,8 +44,7 @@ class TextTokenizer(
     }
 
     /**
-     * Hasil tokenisasi yang langsung bisa diberikan
-     * ke OnnxPredictor.
+     * Hasil tokenisasi yang langsung bisa diberikan ke adapter inferensi.
      */
     data class EncodedInput(
         val inputIds: LongArray,
@@ -49,8 +54,13 @@ class TextTokenizer(
 
     /**
      * Tokenisasi satu review menjadi input untuk IndoBERT.
+     *
+     * @param text Teks yang akan ditokenisasi.
+     * @param maxLength Panjang sekuens dari metadata model.
+     *   Nilai ini yang menentukan ukuran buffer, bukan angka hardcode.
      */
-    fun encode(text: String): EncodedInput {
+    fun encode(text: String, maxLength: Int = defaultMaxLength): EncodedInput {
+        val safeMaxLength = maxLength.coerceAtLeast(MIN_SEQUENCE_LENGTH)
 
         val normalizedText = normalizeText(text)
 
@@ -59,17 +69,13 @@ class TextTokenizer(
         val wordPieceTokens = mutableListOf<String>()
 
         for (token in basicTokens) {
-            wordPieceTokens.addAll(
-                wordPieceTokenize(token)
-            )
+            wordPieceTokens.addAll(wordPieceTokenize(token))
         }
 
         // Sisakan ruang untuk [CLS] dan [SEP]
-        val availableTokens = maxLength - 2
+        val availableTokens = safeMaxLength - 2
 
-        val finalTokens = if (
-            wordPieceTokens.size > availableTokens
-        ) {
+        val finalTokens = if (wordPieceTokens.size > availableTokens) {
             wordPieceTokens.take(availableTokens)
         } else {
             wordPieceTokens
@@ -77,41 +83,25 @@ class TextTokenizer(
 
         val tokenIds = mutableListOf<Long>()
 
-        // [CLS]
         tokenIds.add(clsId.toLong())
 
-        // Token hasil WordPiece
         for (token in finalTokens) {
             tokenIds.add(
                 vocab[token]?.toLong() ?: unkId.toLong()
             )
         }
 
-        // [SEP]
         tokenIds.add(sepId.toLong())
 
-        // Attention mask:
-        // token asli = 1
-        // padding = 0
-        val attentionMask = MutableList(
-            tokenIds.size
-        ) {
-            1L
-        }
+        val attentionMask = MutableList(tokenIds.size) { 1L }
 
-        // Padding sampai maxLength
-        while (tokenIds.size < maxLength) {
-            tokenIds.add(
-                padId.toLong()
-            )
-
+        while (tokenIds.size < safeMaxLength) {
+            tokenIds.add(padId.toLong())
             attentionMask.add(0L)
         }
 
         // BERT single sentence => semuanya segment 0
-        val tokenTypeIds = LongArray(
-            maxLength
-        ) { 0L }
+        val tokenTypeIds = LongArray(safeMaxLength) { 0L }
 
         return EncodedInput(
             inputIds = tokenIds.toLongArray(),
@@ -121,24 +111,15 @@ class TextTokenizer(
     }
 
     /**
-     * Load vocab.txt.
-     *
-     * Format:
-     * token pada baris 0
-     * token pada baris 1
-     * dst.
+     * Load vocab.txt. Format: token pada baris 0, token pada baris 1, dst.
      */
-    private fun loadVocabulary(
-        context: Context
-    ): Map<String, Int> {
-
+    private fun loadVocabulary(context: Context): Map<String, Int> {
         val result = HashMap<String, Int>()
 
         context.assets
             .open(vocabFileName)
             .bufferedReader(Charsets.UTF_8)
             .useLines { lines ->
-
                 lines.forEachIndexed { index, token ->
                     result[token] = index
                 }
@@ -152,15 +133,9 @@ class TextTokenizer(
     }
 
     /**
-     * Normalisasi teks dasar.
-     *
-     * IndoBERT yang kita pakai menggunakan tokenizer
-     * model BERT dengan lowercase.
+     * Normalisasi teks dasar. Model IndoBERT memakai tokenizer BERT lowercase.
      */
-    private fun normalizeText(
-        text: String
-    ): String {
-
+    private fun normalizeText(text: String): String {
         return text
             .replace('\u0000', ' ')
             .replace('\uFFFD', ' ')
@@ -169,44 +144,29 @@ class TextTokenizer(
     }
 
     /**
-     * Basic tokenization:
-     *
-     * - pisahkan whitespace
-     * - pisahkan punctuation
-     * - pertahankan angka/huruf
+     * Basic tokenization: pisahkan whitespace dan punctuation.
      */
-    private fun basicTokenize(
-        text: String
-    ): List<String> {
-
+    private fun basicTokenize(text: String): List<String> {
         val tokens = mutableListOf<String>()
-
         var currentToken = StringBuilder()
 
         fun flushCurrentToken() {
             if (currentToken.isNotEmpty()) {
-                tokens.add(
-                    currentToken.toString()
-                )
+                tokens.add(currentToken.toString())
                 currentToken = StringBuilder()
             }
         }
 
         for (char in text) {
-
             when {
-                char.isWhitespace() -> {
-                    flushCurrentToken()
-                }
+                char.isWhitespace() -> flushCurrentToken()
 
                 isPunctuation(char) -> {
                     flushCurrentToken()
                     tokens.add(char.toString())
                 }
 
-                else -> {
-                    currentToken.append(char)
-                }
+                else -> currentToken.append(char)
             }
         }
 
@@ -218,47 +178,33 @@ class TextTokenizer(
     /**
      * WordPiece tokenizer standar BERT.
      */
-    private fun wordPieceTokenize(
-        token: String
-    ): List<String> {
-
+    private fun wordPieceTokenize(token: String): List<String> {
         if (token.isEmpty()) {
             return emptyList()
         }
 
-        // Token khusus
         if (vocab.containsKey(token)) {
             return listOf(token)
         }
 
         val chars = token.toCharArray()
-
         val subTokens = mutableListOf<String>()
 
         var start = 0
-
         var isBad = false
 
         while (start < chars.size) {
-
             var end = chars.size
-
             var currentSubToken: String? = null
 
             while (start < end) {
+                val substring = chars.concatToString(start, end)
 
-                val substring =
-                    chars.concatToString(
-                        start,
-                        end
-                    )
-
-                val candidate =
-                    if (start > 0) {
-                        "##$substring"
-                    } else {
-                        substring
-                    }
+                val candidate = if (start > 0) {
+                    "##$substring"
+                } else {
+                    substring
+                }
 
                 if (vocab.containsKey(candidate)) {
                     currentSubToken = candidate
@@ -273,10 +219,7 @@ class TextTokenizer(
                 break
             }
 
-            subTokens.add(
-                currentSubToken
-            )
-
+            subTokens.add(currentSubToken)
             start = end
         }
 
@@ -288,13 +231,9 @@ class TextTokenizer(
     }
 
     /**
-     * Punctuation yang perlu dipisahkan
-     * seperti tokenizer BERT.
+     * Punctuation yang perlu dipisahkan seperti tokenizer BERT.
      */
-    private fun isPunctuation(
-        char: Char
-    ): Boolean {
-
+    private fun isPunctuation(char: Char): Boolean {
         return when (char) {
             '!', '"', '#', '$', '%', '&',
             '\'', '(', ')', '*', '+',
@@ -307,13 +246,16 @@ class TextTokenizer(
                 val type = Character.getType(char)
 
                 type == Character.CONNECTOR_PUNCTUATION.toInt() ||
-                        type == Character.DASH_PUNCTUATION.toInt() ||
-                        type == Character.END_PUNCTUATION.toInt() ||
-                        type == Character.FINAL_QUOTE_PUNCTUATION.toInt() ||
-                        type == Character.INITIAL_QUOTE_PUNCTUATION.toInt() ||
-                        type == Character.OTHER_PUNCTUATION.toInt() ||
-                        type == Character.START_PUNCTUATION.toInt()
+                    type == Character.DASH_PUNCTUATION.toInt() ||
+                    type == Character.END_PUNCTUATION.toInt() ||
+                    type == Character.FINAL_QUOTE_PUNCTUATION.toInt() ||
+                    type == Character.INITIAL_QUOTE_PUNCTUATION.toInt() ||
+                    type == Character.OTHER_PUNCTUATION.toInt()
             }
         }
+    }
+
+    private companion object {
+        const val MIN_SEQUENCE_LENGTH = 4
     }
 }
