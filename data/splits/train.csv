@@ -1,0 +1,961 @@
+id,label,label_name,sha256,group,template
+1,0,NEGATIF,70dff3e6d147a3643860e2ecb1ebf68432f26e1e0873ae329766308ff5725a04,neg_0012,"Penjual makanan tidak responsif, pengiriman terlambat."
+2,0,NEGATIF,67d848dfb5ea75ac1109a68ffcf1d142a81140e752f620c84beb2aa297e27fc9,neg_0010,"Baru pakai layanan kurir, ternyata sangat mengecewakan."
+3,0,NEGATIF,bc9a32372818d98e1de5b4287388e21fc0cf6f4cfb3f46ac08e3294eb32e708c,neg_0004,"produk elektronik ini bahan terasa murahan, menyesal beli."
+5,0,NEGATIF,5e5f83ddf9ab8203498e409c0890d6fd6b4f70b56205fcc21fcda650ad660a2b,neg_0013,"Pengiriman perlengkapan olahraga telat, harga mahal tidak sepadan."
+6,1,POSITIF,717c7c9c6fe0f464aced16a86bb565281f5fe476f0c690186d2e0cc7725a71b6,pos_0002,Pengalaman mantap beli peralatan rumah. sangat bagus.
+9,1,POSITIF,c9a3b353e09f89e7e92de4014d58a6054176823c43bca69ef116cd3827358285,pos_0008,"Puas banget, peralatan rumah tampilan menarik."
+10,0,NEGATIF,e0fa23d6cf414826719e85c07d9f772c2499fefa6693f8d249d9d6fa1abad7b2,neg_0007,Order layanan kurir kedua kali tapi tidak sesuai foto.
+11,1,POSITIF,b040667ab8e24dc131caf6d149e2a81d776d1c7adcbcd326c74839b7f011b01c,pos_0005,Terima kasih aplikasi ini mudah digunakan.
+12,0,NEGATIF,f7609b5ef2171e55e448e5a92fa164e1d37f3c5898c5d22d7c13414ccd58b958,neg_0008,"Sangat kecewa, produk elektronik sangat mengecewakan."
+14,0,NEGATIF,3c060ab32748ecc987bd3e6bb746f658dfd5ce32bfd3ec11a9ab27005780ebd2,neg_0003,Jangan beli perlengkapan olahraga karena susah digunakan.
+16,1,POSITIF,b6c50dd71243311df0a08a370683771edbfbb20be3a28337d6815293da76ab09,pos_0006,Setelah pakai buku saya merasa senang banget. luar biasa.
+17,1,POSITIF,c6d50afe765bef54586731a11f49402967d5354dead844d816445125a701ce70,pos_0000,Saya puas dengan aplikasi ini. pelayanan ramah.
+19,0,NEGATIF,5a58514b02ddd15cd3e6cdc446bd025a9c57aa8b578099d44cbfcc8fb64f9273,neg_0009,"Nilai aplikasi ini jauh di bawah ekspektasi, kualitas buruk."
+23,1,POSITIF,fc1867be518622123f1d498ea3a39752d68901feeac7102e3bafc9d5d84b6e2d,pos_0011,Banyak review positif untuk aplikasi ini dan memang memuaskan.
+24,1,POSITIF,c2cbe1b85b7b368929d9e10205df9a070b5664df44f118e81d30a3ed21046993,pos_0013,"Pengiriman peralatan rumah cepat, luar biasa."
+26,0,NEGATIF,dc9e892e499705223868038a8fd005f1dde5c4a19c7cd8589b295dca3ed93828,neg_0010,"Baru pakai buku, ternyata tidak sesuai foto."
+29,0,NEGATIF,eb4b1c95177db65b2ce22ff7a8b3a0cfd94ba448e9ff15af608be5b38791fb1f,neg_0004,"peralatan rumah ini harga mahal tidak sepadan, menyesal beli."
+30,0,NEGATIF,7475c4a5718c4809a24b3dbdfea706b987b23711046b02ce93150a73682ad145,neg_0006,Setelah pakai minuman saya merasa gagal. harga mahal tidak sepadan.
+31,1,POSITIF,3d1429a8dc65012bc022acc185aa61187435bb22c33637bb10326f6a8ef7a923,pos_0000,Saya recommended dengan buku. cepat dan aman.
+32,1,POSITIF,b8cc86bb52b993acdb5bf272341147e9acd499709bbb409db08a4fbec0406bb8,pos_0013,"Pengiriman buku cepat, pengiriman tepat waktu."
+33,0,NEGATIF,b4da47e833b660202d3771ff3916e99a283ff9c0909a2ab5dad8ea520ac93c79,neg_0007,Order aplikasi ini kedua kali tapi pelayanan lambat.
+34,1,POSITIF,adeb8d9907b4cb012968b60a85930a78e8553f61d4df97f4724e4e3dd3a4351e,pos_0001,"produk elektronik memuaskan, saya recommended."
+36,1,POSITIF,e1fcbc3c8a39c05c7c678e915d754c7aa07521c96c34a2835db65ce94e7486e8,pos_0006,Setelah pakai perlengkapan olahraga saya merasa puas. sangat bagus.
+38,1,POSITIF,0c2146033d7ba4e941b7b3aaa7b222a4756bcc2d3a7ab81d16609d5aa7edbc45,pos_0012,"Penjual minuman profesional, luar biasa."
+39,0,NEGATIF,05810fd7497dc48e3105f1950e5161e7a4032694433ab61815899e688d9ec639,neg_0012,"Penjual aplikasi ini tidak responsif, tidak ada respon CS."
+40,1,POSITIF,e99d914987e0abe93cb367296d15895d6eb4db5a9b0d9188e8819eba957c861f,pos_0005,Terima kasih perlengkapan olahraga tampilan menarik.
+41,1,POSITIF,3fe3a1a633f91767cbc227dcf28536ed66633bd5865b46a4179bf9fc0fd5bfdb,pos_0007,Order buku kedua kali karena sangat bagus.
+43,1,POSITIF,ed252b99f74207d4910fbe2843e1a4f8ce5faf064f24d8d0092f85387244fc80,pos_0005,Terima kasih buku mudah digunakan.
+44,1,POSITIF,7d66aae797d21c4610c2c6a708ddbb6a131fe032220137f178a05d1ab8da1a5b,pos_0009,"Nilai mainan anak exceeded ekspektasi, sangat bagus."
+45,0,NEGATIF,ac96cbb19cbe95e0bf6c640e1f01ffb7f3164c5451650207b1ba3467775c2487,neg_0007,Order mainan anak kedua kali tapi kualitas buruk.
+50,1,POSITIF,3c8484693ac25fd352d53cb2fe34fa2fde4715df847301c213665d84c7a940f4,pos_0003,Rekomendasi mainan anak karena mudah digunakan.
+51,0,NEGATIF,d5dccac2d562c498d980c0ef7ce36dc3624de610259ec5d33d7a0f45fb96418c,neg_0010,"Baru pakai produk elektronik, ternyata susah digunakan."
+53,1,POSITIF,5ddb22079b22cffefe8ba131bf2ccf2812ecd7703302b1a5cd101a575af1c430,pos_0003,Rekomendasi perlengkapan olahraga karena tampilan menarik.
+54,1,POSITIF,c81a7db55db45b409bb3208b0d47e6c8c3217c131bb61c17ca360900a81e2d8a,pos_0013,"Pengiriman mainan anak cepat, pengiriman tepat waktu."
+55,0,NEGATIF,8349263f2c2654d8d46c17ad77cc932cf76699a69ce9552ad7ca717db6eeea12,neg_0007,Order peralatan rumah kedua kali tapi bahan terasa murahan.
+56,1,POSITIF,234b7e418d15b3ce7f01540bbad0fcf3296bbbd86ccce70ed30c4b4985d182f7,pos_0009,"Nilai buku exceeded ekspektasi, cepat dan aman."
+58,0,NEGATIF,5500b8624bea350861e2c98874f74673b0b6925061df1e9ba8d1d328b8527865,neg_0006,Setelah pakai perlengkapan olahraga saya merasa kecewa. pengiriman terlambat.
+60,0,NEGATIF,f8189f7accf5fdcaae405a7faf09dc33c751291ae60af22af141ee147002aafd,neg_0002,Pengalaman gagal beli produk elektronik. rusak saat sampai.
+61,1,POSITIF,b49c7753d350e6ad3d15dc01446bac4e7fc0a600f4f17b5413677e6c02028178,pos_0007,Order makanan kedua kali karena luar biasa.
+62,0,NEGATIF,2c87f5cb05859c7c6ab397d8cd977c970367fcdb20aded8ecc9ea31c30efad87,neg_0002,Pengalaman kecewa beli layanan kurir. sangat mengecewakan.
+63,0,NEGATIF,ca53ee3c1ebe3fc6260735a9ac86fcb8c3f828d121d82320d2ab09bf375c9119,neg_0011,Banyak review negatif untuk layanan kurir dan memang harga mahal tidak sepadan.
+64,1,POSITIF,8112bd29ab1ac0a49db1fa7e6f909b725b59afa21c8125b924def9697f9a5ac5,pos_0009,"Nilai peralatan rumah exceeded ekspektasi, cepat dan aman."
+66,1,POSITIF,a52b6d029cdad4797c9bee601dea7de1a3392f4d9610f0c558adc35d156a1c70,pos_0013,"Pengiriman layanan kurir cepat, harga terjangkau."
+68,0,NEGATIF,e76debda7e8fbb83988b03777be058eb159f7c599fc3dd19ab4dab568d8aa844,neg_0009,"Nilai produk elektronik jauh di bawah ekspektasi, bahan terasa murahan."
+70,1,POSITIF,ba5c2dbe50165fcd2a99b64df04f0fae466217a2591e0ddf173f648488a42d34,pos_0003,Rekomendasi minuman karena sangat bagus.
+71,0,NEGATIF,9bdd7344d8798e63229c4c8fbaade99f43875591ec99fb3aa69496783e5b99a3,neg_0007,Order peralatan rumah kedua kali tapi tidak ada respon CS.
+72,1,POSITIF,ce128d7e4b53291cfae13b0e424c004c09626ab9db79b2c8a4f637275160864e,pos_0006,Setelah pakai pakaian saya merasa senang banget. tampilan menarik.
+74,1,POSITIF,fea7d9f917c57a76701d45866784d18438dd40ee13797813048089761a4138e3,pos_0006,Setelah pakai perlengkapan olahraga saya merasa recommended. pelayanan ramah.
+75,0,NEGATIF,06eeafb5d3fad27d5b16a4073a3c1f7a1bc6d94b07c97bcffb389e662ca6368b,neg_0009,"Nilai mainan anak jauh di bawah ekspektasi, pelayanan lambat."
+77,0,NEGATIF,c31a983ae2cdf4e49abe78925bd2993a490c26789a3f57d3152c06d661f2e389,neg_0001,"buku harga mahal tidak sepadan, saya tidak recommended."
+78,0,NEGATIF,95aa6a4ed10a84a4fd345958414e5d8c84d3aa61a8a7fd37804c47867315f4c9,neg_0002,Pengalaman kecewa beli minuman. harga mahal tidak sepadan.
+79,0,NEGATIF,076c829f44473a466501048229f7ff972e3bd8eb8c5f020d97c9427a1318b996,neg_0013,"Pengiriman aplikasi ini telat, susah digunakan."
+80,1,POSITIF,b1f51a528bde3813e7d7ef13776c3b048e83fab4199082376dd6d32952b0092d,pos_0001,"makanan luar biasa, saya mantap."
+81,0,NEGATIF,0ff1d7893fcd2d2522c768f57f89cf6eb8eedea6891ab0afe60418c079162d35,neg_0007,Order pakaian kedua kali tapi kualitas buruk.
+82,1,POSITIF,8ccfa37dec27793eec6e99c44d276f48823957a91ffa24c04b4dd68bbd68e8dd,pos_0013,"Pengiriman aplikasi ini cepat, harga terjangkau."
+83,1,POSITIF,840efa67aaa8343394958a2677242e70e2d7c49e8cac3dbe974fd1ac5f746b7d,pos_0000,Saya puas dengan peralatan rumah. harga terjangkau.
+84,0,NEGATIF,41bd34b511ed99eb66995bacda3be36d0b44c18a3d76b974e40df7a8010a032f,neg_0002,Pengalaman kecewa beli minuman. tidak ada respon CS.
+85,0,NEGATIF,8d4386e3fbefbfcde85fb528c7bf0c30559623fbeee917eab63b87074f686df0,neg_0006,Setelah pakai buku saya merasa tidak puas. kualitas buruk.
+87,0,NEGATIF,6e76ebdeb198a2d16cd6e943d43546da12cc248b8ca1c0f647e15ac63f8f0e2f,neg_0006,Setelah pakai produk elektronik saya merasa tidak puas. tidak sesuai foto.
+89,0,NEGATIF,865df181d44b8b16f3e7b3d5457c60f1ba69ae84cb67bddff7e6b246da110627,neg_0006,Setelah pakai minuman saya merasa kecewa. susah digunakan.
+90,0,NEGATIF,8332db6a88239101e50a4bc3bfcae44a455caeec150771736c3eee5ad294046f,neg_0009,"Nilai peralatan rumah jauh di bawah ekspektasi, pelayanan lambat."
+91,0,NEGATIF,6b08755634cdd88e217487e2de5dc1812c996a0dae528d8cf465571d4816731c,neg_0008,"Sangat kecewa, mainan anak harga mahal tidak sepadan."
+93,0,NEGATIF,f215961aea85753eddfad25495fbefcd99bda43d2bf6a755f0ad0cb61bcad65e,neg_0013,"Pengiriman peralatan rumah telat, susah digunakan."
+94,1,POSITIF,d47a1015ec18492ef1d7b19bbfdd8d9833e589779908fd6ea976fddc38aaeee4,pos_0008,"Puas banget, minuman kualitas premium."
+96,0,NEGATIF,eb7a4734af6eab9576c8b0bb28ef42b060a39c32771cc4e57692c360f5b66213,neg_0001,"pakaian sangat mengecewakan, saya menyesal."
+97,1,POSITIF,298f63dbcfc29e985fe1d4f8064088960f03466919cf79a5c2e7318488cf1202,pos_0012,"Penjual pakaian profesional, kualitas premium."
+98,0,NEGATIF,912fe047d1788d3339c785f45f934c27688242e3da0ec440a61eec00fc4107b1,neg_0006,Setelah pakai minuman saya merasa tidak puas. tidak ada respon CS.
+99,1,POSITIF,7c8572231a45d527c6d4a3565a97b0b62579a5ec2e93bad232c19dc26604966d,pos_0009,"Nilai minuman exceeded ekspektasi, tampilan menarik."
+101,1,POSITIF,6363da376abee3f570bed61c9153b793c8f87cdfe8d9224f3b96bcb06822c71c,pos_0008,"Puas banget, minuman mudah digunakan."
+102,1,POSITIF,8713c9261bdc6209b7851ce9814b71fe8f5ddb57db3d8a6e6ce0f272fde4d4c3,pos_0009,"Nilai pakaian exceeded ekspektasi, mudah digunakan."
+103,1,POSITIF,398c66af0db14035c698a7ee1457c5b3ba0af4ec6943fb12ef8524714d9ab54c,pos_0000,Saya recommended dengan aplikasi ini. mudah digunakan.
+104,0,NEGATIF,bc6ab7df621da93953f88b8dc95d7c07975c13421f41a2413e202b28e19623c5,neg_0006,Setelah pakai minuman saya merasa menyesal. harga mahal tidak sepadan.
+105,1,POSITIF,b16b14596c7fa9f2104cf9d5daad156ff39baacfd1475ed69192a3b1e5885869,pos_0003,Rekomendasi peralatan rumah karena pengiriman tepat waktu.
+106,1,POSITIF,0c2146033d7ba4e941b7b3aaa7b222a4756bcc2d3a7ab81d16609d5aa7edbc45,pos_0012,"Penjual minuman profesional, luar biasa."
+107,0,NEGATIF,ae377e4dd044cc0b2bbb62e6a2401f6b327ebcd2593d3402c012f08f75e63180,neg_0010,"Baru pakai minuman, ternyata tidak ada respon CS."
+108,0,NEGATIF,84f1a71058ebd51d14b5a01ecdc274c113aea1db9d7208db1be1f336db16e7ff,neg_0008,"Sangat kecewa, peralatan rumah tidak ada respon CS."
+109,0,NEGATIF,7dbd7bf246757b3c52426ae4ddb6cd00a7fdb108fe5fe071c16ec8b5e318ab21,neg_0012,"Penjual pakaian tidak responsif, bahan terasa murahan."
+111,0,NEGATIF,fbc3f64c68422c7fa2427d46e862c821d8e04e70b2f0fe2d24dec83bc743189f,neg_0006,Setelah pakai buku saya merasa tidak recommended. tidak sesuai foto.
+112,1,POSITIF,69bc74fb21deb540fb482296dd592b8a7e35e64da39f083da7f14d6000f45148,pos_0005,Terima kasih perlengkapan olahraga sangat bagus.
+113,1,POSITIF,78258268a568188df690f733f1ec8d4841bd42dfcdb09163eb5f1dbd9e127968,pos_0002,Pengalaman recommended beli buku. tampilan menarik.
+114,1,POSITIF,cc55a3b4e63f90480a2d68cb40f29fa22910a5f4ecfe0aa27401bb2bac9636f5,pos_0005,Terima kasih mainan anak tampilan menarik.
+115,1,POSITIF,dd090f2e097147567d285bd29424782105bd025dc9642d26c5bf0a7966fbc2d3,pos_0006,Setelah pakai makanan saya merasa recommended. cepat dan aman.
+116,1,POSITIF,5d923a6741741becf13aa795dc802af2685077a2fd660cebf4787c0e585934ab,pos_0007,Order perlengkapan olahraga kedua kali karena memuaskan.
+117,1,POSITIF,85741094176f58663803b2c07f08538c3eb7ceb606946841a51639d2026e68ac,pos_0006,Setelah pakai produk elektronik saya merasa puas. kualitas premium.
+120,0,NEGATIF,2c94642a7d0250488eb9e7762ef7d4d0565b0cb6a1929dae3cfec14dc060d68d,neg_0012,"Penjual makanan tidak responsif, bahan terasa murahan."
+121,1,POSITIF,3d3d9753424a94e054c41c6e4026d3d037233d9a28b2dd199babd930e488680b,pos_0012,"Penjual perlengkapan olahraga profesional, kualitas premium."
+122,0,NEGATIF,5684b199e9a3449301d28ffa62f238eca119a265b5caed58d455a1e04a55a0e8,neg_0006,Setelah pakai peralatan rumah saya merasa gagal. pengiriman terlambat.
+123,0,NEGATIF,19bd520a13b3210344cfdd3adee0dc35aa7c30d58fcb0bba6819b3a4af9e5764,neg_0008,"Sangat kecewa, aplikasi ini tidak sesuai foto."
+124,0,NEGATIF,52a5c6aeb3cb3ff0a66a762a5b3e6fc605ea6e7a317ffe0186ee024dccfc9d13,neg_0007,Order buku kedua kali tapi tidak sesuai foto.
+125,0,NEGATIF,c07d406f130c1b55d5343e6d8f6535439661482d86f54ac0eda2aab262288810,neg_0006,Setelah pakai makanan saya merasa menyesal. rusak saat sampai.
+126,1,POSITIF,80c12833ac1e7a0258d78d9017d99cefe5947959164b75c7134187220b2189a2,pos_0005,Terima kasih layanan kurir cepat dan aman.
+128,1,POSITIF,be7bb2c1d3a3aa7d1726a3f2790a40ffc018b36fe319717d496685b443a7f235,pos_0005,Terima kasih mainan anak luar biasa.
+129,1,POSITIF,c2231b2e519647b33fdf570ad1e5b3ddc0d05ae65549fc947c4933dcd16333c3,pos_0000,Saya senang dengan buku. luar biasa.
+130,0,NEGATIF,eceb9c77f97c29dca32d29cdd926e6a4bd97f47d6e3198ac8cf66f624821c5d8,neg_0007,Order minuman kedua kali tapi pelayanan lambat.
+131,0,NEGATIF,03d11fbf9c0e92b77ddf6664e90b67e4bc9d7f5126fb9f0ecc9ff863c5aa3d54,neg_0008,"Sangat kecewa, layanan kurir harga mahal tidak sepadan."
+132,1,POSITIF,b5e2dad8660f076634a177e80fe7d012637b5b919ea40fe915037e22ba6b9f9d,pos_0012,"Penjual layanan kurir profesional, cepat dan aman."
+133,1,POSITIF,6636ace1da4f1977ab186ef25fb78f86310ca29eeb70e65fe577350e6dfb73d9,pos_0003,Rekomendasi buku karena memuaskan.
+134,0,NEGATIF,c3e4314c8cbbdcd0006d8e33e18ba9274388408db8800e053f27735dccb8e8bb,neg_0007,Order perlengkapan olahraga kedua kali tapi harga mahal tidak sepadan.
+135,1,POSITIF,030e65159ae457f39d0683906b41361ab4a33d7be8fa6ad15a4d1b074a3b070c,pos_0011,Banyak review positif untuk layanan kurir dan memang tampilan menarik.
+136,0,NEGATIF,644f1313aead5ef69aabf003fbed1b037961aae8f7d11050dff99fcc44502f9e,neg_0004,"peralatan rumah ini rusak saat sampai, menyesal beli."
+138,1,POSITIF,5e54099f5e015adafbcbfc1d375cd9623a268c568782722ac224f6c09aa17a16,pos_0002,Pengalaman recommended beli buku. sangat bagus.
+140,0,NEGATIF,bf1943b286abefab962cb9c72c98bd7ad9e6aa601450079f6bd9b0f2a283344a,neg_0004,"pakaian ini tidak ada respon CS, menyesal beli."
+141,1,POSITIF,1db7abbefd0ccf2829c978c13bd0714ce2914d54a33faa970d4a2d0c77f353ee,pos_0008,"Puas banget, perlengkapan olahraga harga terjangkau."
+142,0,NEGATIF,c125902d61ccb8b4fa884ded903c3cb3f0e547e117ac769706d4ce4f84feb7ba,neg_0002,Pengalaman tidak recommended beli mainan anak. tidak sesuai foto.
+143,1,POSITIF,80ecaed7ee483d3b1ea29f5cab30a603d40fefa58af038ce94f540d1015ec2e1,pos_0009,"Nilai minuman exceeded ekspektasi, memuaskan."
+145,1,POSITIF,75ee686e1c5badc3d10480dede4a37c168f5c191b183c1c81cccaa74695c0a4c,pos_0011,Banyak review positif untuk buku dan memang kualitas premium.
+146,0,NEGATIF,af5e18e9e5632784a7e1f7f4341fe01369e04ead018cfb0abf6fd104f9704600,neg_0011,Banyak review negatif untuk peralatan rumah dan memang susah digunakan.
+147,1,POSITIF,dbb9d16fa3766c8601caabfb2f591823b09b9c0a840ac4264ae7d2a282b42e91,pos_0000,Saya mantap dengan layanan kurir. sangat bagus.
+149,1,POSITIF,74d024b3e09081d2f37ee3f767f4a2d81c3e615a5a428a136e9a4bd178db288f,pos_0002,Pengalaman recommended beli aplikasi ini. harga terjangkau.
+150,1,POSITIF,b41f42451436a36c8cc0526c55bec1bc321b037745c7fc6a70cf6842f8c04d2a,pos_0006,Setelah pakai minuman saya merasa senang banget. memuaskan.
+151,0,NEGATIF,d9893c1f4a7a82397465b9479e6a05ddf328b6adf514e1adfdd77a58fa185a6c,neg_0002,Pengalaman menyesal beli perlengkapan olahraga. bahan terasa murahan.
+152,1,POSITIF,da42b526d8974ce65d516a450100cb7c14fbabdc0c6f13c99e55edef265f7de7,pos_0006,Setelah pakai minuman saya merasa mantap. cepat dan aman.
+153,0,NEGATIF,d0c4abaad275783dab2b8bdb885c58238e4385ba8402693a2a07c3e425453dc8,neg_0002,Pengalaman menyesal beli aplikasi ini. harga mahal tidak sepadan.
+154,1,POSITIF,1db7abbefd0ccf2829c978c13bd0714ce2914d54a33faa970d4a2d0c77f353ee,pos_0008,"Puas banget, perlengkapan olahraga harga terjangkau."
+155,0,NEGATIF,8076c71f210b6be3fbcc42613c3d470e8b3872d5f97d1a80ccfaf101a795a8ee,neg_0002,Pengalaman gagal beli layanan kurir. bahan terasa murahan.
+156,1,POSITIF,1db7abbefd0ccf2829c978c13bd0714ce2914d54a33faa970d4a2d0c77f353ee,pos_0008,"Puas banget, perlengkapan olahraga harga terjangkau."
+157,0,NEGATIF,0e91cff4bb2bf4db255add20063752788c57fd7d72d617379b90c602e342d05c,neg_0013,"Pengiriman makanan telat, pelayanan lambat."
+158,0,NEGATIF,4af89661c377e43a61b9e8cd09e5600749eeff02e6d3762fcbd115ff0255abce,neg_0006,Setelah pakai buku saya merasa tidak recommended. bahan terasa murahan.
+160,1,POSITIF,0b17041bb997ab3456f085e4ec24fbba2f4427a89c8147e8e6fd10dacc95c630,pos_0012,"Penjual makanan profesional, memuaskan."
+161,1,POSITIF,477dd0c2a47d6d172bbc459468b384d981a99acdf9a489eb4e8b68affb06c33f,pos_0005,Terima kasih produk elektronik mudah digunakan.
+164,0,NEGATIF,60cb0114b9d99a83c30ab4e835afce9c55a15f952bb834e44bab191b61d82074,neg_0010,"Baru pakai mainan anak, ternyata pelayanan lambat."
+166,1,POSITIF,1b2b2b190d6c7d3c835a83d1c2b584678e61d9c9c9f4198c1604606ac524095c,pos_0013,"Pengiriman produk elektronik cepat, tampilan menarik."
+167,0,NEGATIF,4d27a28a36045b03bf4b123386bb8f1279b28a7551024a2ac87029fdc5dcdebc,neg_0011,Banyak review negatif untuk mainan anak dan memang bahan terasa murahan.
+168,1,POSITIF,93b28f5f8e155c67042962466891102989c25443c891e2042649363defedefff,pos_0000,Saya mantap dengan layanan kurir. luar biasa.
+169,1,POSITIF,6c8f7e0b4f4d35d5689ed59fd7d67887c9ba4ad11dd76987b0a3c3da46d3c7d4,pos_0007,Order mainan anak kedua kali karena cepat dan aman.
+171,0,NEGATIF,a4d30953c3e653a76c754a6e8e306c192dce50ce2d7aedb37f21cf043dcbc525,neg_0008,"Sangat kecewa, minuman tidak ada respon CS."
+172,1,POSITIF,99696e76ed462c74b0ad4735bc964e425ceea692fe28d6a160530a70797e3b4d,pos_0000,Saya puas dengan makanan. tampilan menarik.
+173,1,POSITIF,72984a4677ea66c2837a002fbdb8e80085a505ad8e4b176258d80268af097b56,pos_0000,Saya senang dengan aplikasi ini. tampilan menarik.
+175,1,POSITIF,fbf0d6884558e60c3fba9d0a972924d17e23fa20c2d6d87dde3db4ff39743b9a,pos_0003,Rekomendasi perlengkapan olahraga karena harga terjangkau.
+176,1,POSITIF,234ffd89daa72529b2017d4c9449e381872aedde0c6cbac6f5efc803112b1e1d,pos_0005,Terima kasih pakaian memuaskan.
+177,1,POSITIF,bbe01cb6a0857d7f99b8459362c55fdf458053d76025ae608a839f7243e316e6,pos_0006,Setelah pakai minuman saya merasa senang. sangat bagus.
+179,0,NEGATIF,7970252211200a153a265b5b8823c3aad026e0e54f8429281637d3ae02163818,neg_0007,Order produk elektronik kedua kali tapi kualitas buruk.
+182,1,POSITIF,51a31cc5ef9cd4b2e213decf90b96433eb70ba575ba14df5dfc61eb07065be77,pos_0002,Pengalaman recommended beli mainan anak. cepat dan aman.
+183,0,NEGATIF,b03c6d7722d4e5cc5788226621f6d3d9bbd93eca18a9852630a25e2c736ace8d,neg_0002,Pengalaman kecewa beli pakaian. tidak ada respon CS.
+185,0,NEGATIF,05e98be9ba4bc7ff9f5b94f44464765617b66b1b2faa331e10a92751d02a8db0,neg_0012,"Penjual makanan tidak responsif, harga mahal tidak sepadan."
+188,1,POSITIF,5dcd5340f8904ab1cd4bfba481a85aa339cf0eeb6b932acc452e0d10db5c864f,pos_0005,Terima kasih aplikasi ini luar biasa.
+189,0,NEGATIF,bdcc20f4adb203a3737788f8ce2736bd81e01e55d7d18f17f73fdecfd0c513f5,neg_0012,"Penjual produk elektronik tidak responsif, sangat mengecewakan."
+190,0,NEGATIF,964ee2e308a2ba97a9be639f0c8498d0c81ee01501614a56435022502d8cdf25,neg_0008,"Sangat kecewa, buku tidak sesuai foto."
+191,0,NEGATIF,c03fa9848da4b5b44b937c9f0cf4d3c6de8a9dc73cee12c0e6e8f11e9f2b7564,neg_0001,"produk elektronik rusak saat sampai, saya tidak recommended."
+193,0,NEGATIF,0329c95d13c72bcefca076325d1f0ea5725d0609e6d835f662e9cf1c31f2bb1b,neg_0012,"Penjual perlengkapan olahraga tidak responsif, pengiriman terlambat."
+194,1,POSITIF,a1faa7fdaad15acb6c6f6863996964569cc37dd02861dca219c63b6a4b547315,pos_0007,Order buku kedua kali karena harga terjangkau.
+196,1,POSITIF,4741340c5410a084578ecf2e06603983846fd2c01564fba4273e0068c9690193,pos_0008,"Puas banget, mainan anak cepat dan aman."
+197,0,NEGATIF,39531e17f5403d3a8063d8bd73137dde3c65e824a785ccfbc5810e6ee2d7fd3a,neg_0009,"Nilai peralatan rumah jauh di bawah ekspektasi, harga mahal tidak sepadan."
+198,1,POSITIF,0170e9a1583175ab01b819e6cd4e923518f14fba6b255d27e6957b463e47005f,pos_0003,Rekomendasi peralatan rumah karena sangat bagus.
+199,0,NEGATIF,788f4f48bb57c6174befe41f997534bd83269d111d13671d64b5a8e6af85a633,neg_0004,"produk elektronik ini kualitas buruk, menyesal beli."
+200,0,NEGATIF,c91db302a58113e4a23689f1d60c2ef1161e72e6f01e88673cc94e7ec32854f7,neg_0010,"Baru pakai minuman, ternyata pengiriman terlambat."
+201,1,POSITIF,90ef07f9298075050a5901a1f87dba6a825b06f4a5f32949dc53a200206dc6d5,pos_0009,"Nilai peralatan rumah exceeded ekspektasi, memuaskan."
+202,0,NEGATIF,76af891619ea0e94af8ab39508e81f9cd6ee2a98f084b51a79e5d04828a7a94b,neg_0007,Order makanan kedua kali tapi pengiriman terlambat.
+204,1,POSITIF,6000181c439df4d39122f432bbabebb1003e3c5ce67ac39b92a8ba728f8e85d5,pos_0000,Saya recommended dengan pakaian. kualitas premium.
+205,1,POSITIF,ef65b94302756f099f601e24a0b9e8bc260ff020a01fe27860bea76c8fc61912,pos_0009,"Nilai buku exceeded ekspektasi, harga terjangkau."
+207,0,NEGATIF,49919d70e1ad5fe80704f4ec2285d43d1ab8cc9d13378132c4f4e7b0ec4c30fd,neg_0004,"mainan anak ini susah digunakan, menyesal beli."
+209,0,NEGATIF,af8d273db6c280be908b5237e7b5c817d43878cfc729724e70fdf3b4f878c698,neg_0006,Setelah pakai peralatan rumah saya merasa gagal. rusak saat sampai.
+210,1,POSITIF,ce3c07c38e91241c70a0a8134592fa1ab884f902e3dbba9466a3656bd5bbc1c2,pos_0007,Order buku kedua kali karena luar biasa.
+212,0,NEGATIF,8e89720b7f5c088088dc65a516c738e4c70ab7126e7dafd2acb0c46e8b5bc5be,neg_0010,"Baru pakai buku, ternyata rusak saat sampai."
+213,0,NEGATIF,20689880081b9b1c8d5e6e34057b4f6b220bb8d9a5425bf67b42a060e1694241,neg_0013,"Pengiriman buku telat, bahan terasa murahan."
+214,1,POSITIF,63ea21eea2ba6e55ab5b5bc7eb2c9978c81affc1a3cffc1b84a59a9b58d55833,pos_0002,Pengalaman puas beli perlengkapan olahraga. sangat bagus.
+215,0,NEGATIF,9a6a44875973b51996b8b45eafbb0d64b1dc450665ebd2718bbec6e56c901b76,neg_0009,"Nilai buku jauh di bawah ekspektasi, tidak sesuai foto."
+217,1,POSITIF,23ef97e43ff3e733748800c2b957ceff4d7d9e72b83a6ba3b26eb04479081225,pos_0008,"Puas banget, layanan kurir cepat dan aman."
+218,0,NEGATIF,6003920c7ae4be5a9deb0cf2f5fcd0c2fc240c46d132c9ab24b0eb71721b5f16,neg_0007,Order buku kedua kali tapi harga mahal tidak sepadan.
+219,0,NEGATIF,9a09b31e1d63ca45266e2388639af7e0c72c2e6ab56785e2e7f93f1a80743c4d,neg_0001,"mainan anak bahan terasa murahan, saya kecewa."
+220,0,NEGATIF,0f747a100043aecb878005cbf79d442c6868e4ce35c9ee2f3a729494e15cfda6,neg_0008,"Sangat kecewa, peralatan rumah susah digunakan."
+221,1,POSITIF,22dc1ac2464d871a548d114942e36a85b001b8ded161da1d3a69bc3a5376ac55,pos_0002,Pengalaman recommended beli perlengkapan olahraga. tampilan menarik.
+222,1,POSITIF,033a39132320574a8208f79d141899938056ddb6e8fff5a9108ff937da1c1562,pos_0000,Saya puas dengan makanan. luar biasa.
+223,0,NEGATIF,9bdd7344d8798e63229c4c8fbaade99f43875591ec99fb3aa69496783e5b99a3,neg_0007,Order peralatan rumah kedua kali tapi tidak ada respon CS.
+224,0,NEGATIF,8563b1140934cf9de01e9a5efab10de6e19e9d7676224be61b44ce6161006d10,neg_0009,"Nilai produk elektronik jauh di bawah ekspektasi, pelayanan lambat."
+225,1,POSITIF,59492a9c2255439ba76021a2cac5ca4d99c6068c19e7b063dc166701b182edb4,pos_0008,"Puas banget, produk elektronik luar biasa."
+226,1,POSITIF,ebe48169c7018872454bf4e991da1604230948d73dc894c3fb84d93957c16541,pos_0011,Banyak review positif untuk perlengkapan olahraga dan memang pengiriman tepat waktu.
+227,1,POSITIF,322a1b7ca9629d28bdac4866b616ee535c195de5488b085794c510059482de8c,pos_0001,"makanan pengiriman tepat waktu, saya mantap."
+228,1,POSITIF,dcc1c8f73d40955558e75d7d8b59f52c169a8169cdc5a8b1f2335366ace5998d,pos_0012,"Penjual minuman profesional, tampilan menarik."
+230,0,NEGATIF,0bb6ae8f163dbc6d2feb895e71bb35dd1dee8e49244e5d7ae1c01c1b81a8f5a7,neg_0003,Jangan beli perlengkapan olahraga karena tidak ada respon CS.
+231,1,POSITIF,75acffab77ac21b0d72e6b2ef03c33c392fd4bb8ca093f83b404f4e25e83bf47,pos_0011,Banyak review positif untuk peralatan rumah dan memang pelayanan ramah.
+232,0,NEGATIF,027229bf914c68574976f2b33f2f0e1679a16807de2550df95e27eca54a83c42,neg_0011,Banyak review negatif untuk produk elektronik dan memang susah digunakan.
+233,0,NEGATIF,87e5ed8baa5172caa44ff27191e8bcfd23fd7955e9201782dd6943c006a28a17,neg_0002,Pengalaman menyesal beli makanan. bahan terasa murahan.
+234,0,NEGATIF,06e5e0bb9a7e6b3728a6d018c672c652b264db45879923e95b0c0b3091daf162,neg_0010,"Baru pakai layanan kurir, ternyata rusak saat sampai."
+235,0,NEGATIF,38946e4ac022a386f5612a33d19f10ca4602d67170b90f7b0a6b65431ae22342,neg_0009,"Nilai mainan anak jauh di bawah ekspektasi, tidak ada respon CS."
+236,1,POSITIF,458f83fd74d38e4290a7130ba5ecb525bd3d6c5b85baeca1c2de4a788774667f,pos_0013,"Pengiriman buku cepat, memuaskan."
+237,1,POSITIF,4741340c5410a084578ecf2e06603983846fd2c01564fba4273e0068c9690193,pos_0008,"Puas banget, mainan anak cepat dan aman."
+238,1,POSITIF,7c48431575d35a7f873709d22c867a43d86ce82da49addf01779a7df8084415b,pos_0013,"Pengiriman makanan cepat, kualitas premium."
+239,1,POSITIF,2dd05469f6114ab0bfffd855d1077ed392589260687deb0a2fa8c2e2752ba0fd,pos_0002,Pengalaman senang beli layanan kurir. kualitas premium.
+240,1,POSITIF,da1c9101f5ababa17325904490a66a315110dbd8758752acc3009e35e9bcdb29,pos_0003,Rekomendasi peralatan rumah karena cepat dan aman.
+241,1,POSITIF,a90c3a054d544549a4dcd580e1645f2912e5af1dc7592bcc0a9cd0bbc5f805e4,pos_0012,"Penjual layanan kurir profesional, harga terjangkau."
+242,0,NEGATIF,b621ab9f8369056499175ad8631e25b212f17693dca996cef462f329b73544e6,neg_0008,"Sangat kecewa, mainan anak tidak sesuai foto."
+243,1,POSITIF,24b3b522d728901656aea6d15ed82e5684c986742e48671317877bf9cf720ea7,pos_0006,Setelah pakai makanan saya merasa senang banget. mudah digunakan.
+244,0,NEGATIF,900c63de575444f6c7640b186ea02a2bb7f2eaf31a633f17cbb145d78378d8e4,neg_0001,"pakaian tidak sesuai foto, saya tidak recommended."
+245,0,NEGATIF,5ffc99cb54b34970a1c943a36d0de4f121aa798dd7c048176f970becf7a4aa26,neg_0004,"layanan kurir ini pelayanan lambat, menyesal beli."
+246,1,POSITIF,2fe1cd86226f0c1ab33dfe9b1d1209000c962db5fd8f65a935b3b5fcb334616b,pos_0011,Banyak review positif untuk perlengkapan olahraga dan memang pelayanan ramah.
+247,0,NEGATIF,e3b4e8400c8136f6cbe68c8fe8abb07e10215a98e10f48495ac8820ccd72075b,neg_0007,Order mainan anak kedua kali tapi pengiriman terlambat.
+248,0,NEGATIF,8bf47758f3fa201c3b675da016e21361980d58391785579ab04af45d7f85b1be,neg_0003,Jangan beli layanan kurir karena bahan terasa murahan.
+249,0,NEGATIF,a6f91959257fa57c7461da768ab088f6ba6da00705600eb7e5810d3acb734e2f,neg_0003,Jangan beli perlengkapan olahraga karena rusak saat sampai.
+250,1,POSITIF,f5a3d35e4db5c9083839b461e53a7e36405001dbe319ef917e59039b5698c073,pos_0005,Terima kasih layanan kurir luar biasa.
+251,0,NEGATIF,e76debda7e8fbb83988b03777be058eb159f7c599fc3dd19ab4dab568d8aa844,neg_0009,"Nilai produk elektronik jauh di bawah ekspektasi, bahan terasa murahan."
+253,0,NEGATIF,90b44cfb77b4daf755a705755f306c69a4cf041a76cdc5326add71bf7745fe7c,neg_0007,Order makanan kedua kali tapi sangat mengecewakan.
+254,0,NEGATIF,dcc496854286f51cf24fdc71cbed5b1b5363d2548c2fab06fa2a35d3ac369a60,neg_0002,Pengalaman gagal beli peralatan rumah. harga mahal tidak sepadan.
+255,0,NEGATIF,f2167442250627271ce234c7e86fcac7e2f0def76d93d19231d202adfa86fc87,neg_0006,Setelah pakai pakaian saya merasa tidak puas. harga mahal tidak sepadan.
+256,1,POSITIF,f61cd1c598c3743225dbb2f9882a151d405d7fb2a9c0fec4aca6c93ed63fbe17,pos_0002,Pengalaman senang beli perlengkapan olahraga. harga terjangkau.
+258,0,NEGATIF,dda9598f20a77bd496a3671fdd5fb0292444a5f9cee8b516d5c17454dac6921b,neg_0001,"minuman sangat mengecewakan, saya gagal."
+259,1,POSITIF,56ec8cb0ddc706cd4d5f8f63077876a9dfe2ea0bc707e1025940e7827b6344b9,pos_0001,"layanan kurir mudah digunakan, saya recommended."
+260,1,POSITIF,ec6d102d15aba35716f1375a8fe3d6824396b8e878076a4d56c406a071f4af20,pos_0003,Rekomendasi makanan karena harga terjangkau.
+261,0,NEGATIF,fce597b42d6edf5e9e0b528d3b3601519d15e928079469790accdbe52574ad8e,neg_0003,Jangan beli peralatan rumah karena pelayanan lambat.
+263,0,NEGATIF,4ec84d139ac775b2ebda811637748a40fbaedc86033286ffa96ad35266556bc9,neg_0002,Pengalaman tidak puas beli produk elektronik. susah digunakan.
+264,1,POSITIF,4ae706f6cea39cc27882bd5191e6bb43ff9dac58888580613810b23b9bfe88e3,pos_0009,"Nilai mainan anak exceeded ekspektasi, pengiriman tepat waktu."
+265,0,NEGATIF,523337e3aa886e242daf0453c9572aced9c885cde13fcb56944d0dc742aa2a38,neg_0010,"Baru pakai pakaian, ternyata sangat mengecewakan."
+269,1,POSITIF,9041231324d7e1a0719256681368ad8b7bf3433b615d63c199cb539313c14a42,pos_0007,Order mainan anak kedua kali karena kualitas premium.
+270,0,NEGATIF,df194c2c7789bc6f0e2975f82ef9ae7ffdcdabedf4190247528a561bcab7f161,neg_0011,Banyak review negatif untuk buku dan memang pelayanan lambat.
+271,1,POSITIF,d94f858efd4f81ef0befa6d5fc857eb9ad890a10cf27546e721dc26c9e0e8fa0,pos_0005,Terima kasih peralatan rumah luar biasa.
+272,0,NEGATIF,2cc2912b2db7ad87b7963c98c5329734700a667b3f60fd217559fa6a6e453c53,neg_0001,"minuman rusak saat sampai, saya kecewa."
+276,0,NEGATIF,4bf35b23db3060fdf1394a2ed5d4c78068b27685a298cbae2644a451b16812b9,neg_0013,"Pengiriman mainan anak telat, harga mahal tidak sepadan."
+279,1,POSITIF,4b3f9375d1623e2d8ab19d9ade5315737d15bedfa4c7ab88a1e326a0cafeb4bb,pos_0008,"Puas banget, buku kualitas premium."
+280,0,NEGATIF,4fc7fc0b9c69404f720a76df8d827b2a2c96ccb8aeecb858367862e570622b76,neg_0010,"Baru pakai minuman, ternyata harga mahal tidak sepadan."
+281,0,NEGATIF,418529c2300fab0c6e921a086a1c8bdb066d7fdce704e818c2db5d54a12ebbd7,neg_0006,Setelah pakai aplikasi ini saya merasa tidak puas. pelayanan lambat.
+282,1,POSITIF,4c3e8a5c7eb8f13f3d6eef2abde34f7805088007b263c6020cf32314a7999fd8,pos_0002,Pengalaman puas beli minuman. sangat bagus.
+283,0,NEGATIF,ab480d40c1f211bd700fcc0b4ba1636d11d82e1d68c927c220a297311bd3466f,neg_0006,Setelah pakai buku saya merasa menyesal. sangat mengecewakan.
+284,1,POSITIF,a74dfcef2867cfbcb2a7b2371998a0020fa7f12aa0ee9f0b2325c5ce7b156e74,pos_0005,Terima kasih aplikasi ini pelayanan ramah.
+285,0,NEGATIF,1009432187cf91dd9a050907f13d813ae84fadd1ca97ace452e8f17a3bb4b625,neg_0002,Pengalaman gagal beli pakaian. bahan terasa murahan.
+286,1,POSITIF,8baac07c806b73436d46a21aabf2d58523e315910c50fd2ad621dcfdacb8a992,pos_0001,"perlengkapan olahraga mudah digunakan, saya senang banget."
+288,1,POSITIF,f4169ff7863f69a0c64dc272089166d051b2dab39d818690b4f88d99d6daaf85,pos_0011,Banyak review positif untuk produk elektronik dan memang pelayanan ramah.
+289,1,POSITIF,3d61618978e2ef2b5ac8dc490afddbcd9073e004beca28456834eee1adc2f9fa,pos_0013,"Pengiriman mainan anak cepat, tampilan menarik."
+290,1,POSITIF,b49c7753d350e6ad3d15dc01446bac4e7fc0a600f4f17b5413677e6c02028178,pos_0007,Order makanan kedua kali karena luar biasa.
+291,1,POSITIF,bdf34805c26e18b1b87ccb7f2119ad129b5f6683e1a72b775dcefb302d78c077,pos_0005,Terima kasih makanan tampilan menarik.
+293,1,POSITIF,bacdd16ba0dd36781f163057137621c8492a01f7b579a695cec125294c229d28,pos_0008,"Puas banget, makanan mudah digunakan."
+294,1,POSITIF,15686045f55a5392b18f7c6f39baae8e049f8a33ba53c1a03b3cc0ebafdd8406,pos_0006,Setelah pakai mainan anak saya merasa puas. pengiriman tepat waktu.
+296,1,POSITIF,1dcdd84946e4031e5822a92a3625c3628984c9861f8d995790e4628d9e43dd54,pos_0007,Order buku kedua kali karena cepat dan aman.
+297,0,NEGATIF,18efb7315094ec2c4b00fd5a3617a3aae80aebffa238776ec624ef35c780e483,neg_0009,"Nilai makanan jauh di bawah ekspektasi, tidak sesuai foto."
+300,1,POSITIF,dcc1c8f73d40955558e75d7d8b59f52c169a8169cdc5a8b1f2335366ace5998d,pos_0012,"Penjual minuman profesional, tampilan menarik."
+301,1,POSITIF,80ae8ae1f64d501f98933a2aee0d77b62900030061a3cbac9cc28d7a7c94a6d4,pos_0002,Pengalaman recommended beli makanan. sangat bagus.
+302,1,POSITIF,8890ce163f005b25cce742b8a25d78681f79fdae17cfd3714d309cd999afea6a,pos_0011,Banyak review positif untuk aplikasi ini dan memang tampilan menarik.
+303,1,POSITIF,432dae0a8a4ec800a1ac453ccc9ce36de68e476c634ef87180f0e28a17d659e2,pos_0001,"minuman pengiriman tepat waktu, saya senang banget."
+304,1,POSITIF,a8a278358b7ecf50a935d7f7bf1d6957443e5c024f4a2e0fbc2a1bc733e47f00,pos_0000,Saya mantap dengan aplikasi ini. memuaskan.
+305,0,NEGATIF,43280d76c5ef3d8b25e9df74a3593b403af99e2b88b363e707909f70e524ca9b,neg_0006,Setelah pakai makanan saya merasa menyesal. harga mahal tidak sepadan.
+306,1,POSITIF,b7d8d684323a12e22582501e086d0fa2f5e72f3443a10d2b23f86d4ada09aef9,pos_0003,Rekomendasi produk elektronik karena cepat dan aman.
+308,0,NEGATIF,47a43989f74ece1a45336279317dc8c3fe6b386ae315dc68b4ab9b1cff4eb52c,neg_0002,Pengalaman kecewa beli buku. kualitas buruk.
+309,0,NEGATIF,9f9803507940cb88628d54f2f1e5381d55ee812a4ad734a7918780867287f78a,neg_0009,"Nilai mainan anak jauh di bawah ekspektasi, bahan terasa murahan."
+310,1,POSITIF,bf37a84abcd810bf2d809bf00f8299ca6d3f40081eff706f886d4d058db33520,pos_0002,Pengalaman senang beli buku. kualitas premium.
+311,1,POSITIF,68d0117768bf1ec13f8f2ad00e7c553dc7ad1c8a66c1d2001df58407fe65ec22,pos_0011,Banyak review positif untuk layanan kurir dan memang memuaskan.
+312,1,POSITIF,1e1bd0b736e2ccaa330b505df954ae05842aabb3a901996c161be1c4d33de2af,pos_0001,"buku harga terjangkau, saya recommended."
+313,0,NEGATIF,585adec50a5ade640f37985523cd5f6fd248269b2b4c17bf3e6440bc9f867097,neg_0006,Setelah pakai mainan anak saya merasa kecewa. pengiriman terlambat.
+315,1,POSITIF,93e0fdaadce0bc2f5fe8a226923af013b8ce41531a66de098360ef2c7784dc87,pos_0009,"Nilai pakaian exceeded ekspektasi, cepat dan aman."
+316,0,NEGATIF,29583a925b7d7b342840ffc8760c9eba3fe38be20673cecc8f2c868ef351cb12,neg_0009,"Nilai buku jauh di bawah ekspektasi, tidak ada respon CS."
+318,1,POSITIF,ba5c2dbe50165fcd2a99b64df04f0fae466217a2591e0ddf173f648488a42d34,pos_0003,Rekomendasi minuman karena sangat bagus.
+319,0,NEGATIF,a835e3778c9a0afc7872ad3ac65a0ade242616ab706f15b6715dba63fa42902e,neg_0006,Setelah pakai buku saya merasa menyesal. rusak saat sampai.
+320,1,POSITIF,249d25d7c5ca83b40c033d02095001d8f8e1f281ac0dbb4706b0fe5f537cfc15,pos_0001,"peralatan rumah harga terjangkau, saya puas."
+321,1,POSITIF,9be7a9fa0e9c62c05902acd031779f3cbeffec8ffb0edbde63f07821e031e616,pos_0008,"Puas banget, peralatan rumah harga terjangkau."
+322,0,NEGATIF,98aaa2804f872055e6356f045d6d3732b5a9ba81dbec7406518ed9ba990272a5,neg_0008,"Sangat kecewa, perlengkapan olahraga harga mahal tidak sepadan."
+323,0,NEGATIF,0e91cff4bb2bf4db255add20063752788c57fd7d72d617379b90c602e342d05c,neg_0013,"Pengiriman makanan telat, pelayanan lambat."
+324,1,POSITIF,4bfd677cb99b8514fa730ce2ee28736adad1e2b119094bc594276974e6d10c6e,pos_0003,Rekomendasi perlengkapan olahraga karena mudah digunakan.
+325,0,NEGATIF,ca2ebfcd28b441b9859d14896fe5a052f33603ae4229e6ea4c7398e9e667a60b,neg_0013,"Pengiriman aplikasi ini telat, pelayanan lambat."
+326,1,POSITIF,48d3674fa5ee4a60fa7b17af4594df4f8d3abac1f36e557a419d093b2723336c,pos_0001,"pakaian mudah digunakan, saya puas."
+327,0,NEGATIF,1fadb81ab73ab25e3059c26b33cd5d0d2e689f5fecbee94f6a1023e26269b9a6,neg_0002,Pengalaman tidak puas beli aplikasi ini. tidak sesuai foto.
+328,1,POSITIF,2fe1cd86226f0c1ab33dfe9b1d1209000c962db5fd8f65a935b3b5fcb334616b,pos_0011,Banyak review positif untuk perlengkapan olahraga dan memang pelayanan ramah.
+329,0,NEGATIF,c4c3b578b9d913cc19154437262877ea491c718b79fb9db273b35f98c0509add,neg_0009,"Nilai minuman jauh di bawah ekspektasi, harga mahal tidak sepadan."
+330,1,POSITIF,14c9d44902c29729e52ef1b5c0fae8b349f68c69ebb32e89be8382fab37127fd,pos_0008,"Puas banget, pakaian kualitas premium."
+331,0,NEGATIF,b4da47e833b660202d3771ff3916e99a283ff9c0909a2ab5dad8ea520ac93c79,neg_0007,Order aplikasi ini kedua kali tapi pelayanan lambat.
+332,1,POSITIF,3d3d9753424a94e054c41c6e4026d3d037233d9a28b2dd199babd930e488680b,pos_0012,"Penjual perlengkapan olahraga profesional, kualitas premium."
+333,0,NEGATIF,212c6eec55cb901c432cc3742d4bf1e134ace9f56daa5205105e41a56501eff7,neg_0009,"Nilai mainan anak jauh di bawah ekspektasi, kualitas buruk."
+334,1,POSITIF,c9b075ebb936d335b363bb31fc357722f71396b4a9d89b8accb133a173cba486,pos_0007,Order perlengkapan olahraga kedua kali karena tampilan menarik.
+335,1,POSITIF,98ff5656ebe0a918666206e58c391cdee3f07bd27224d8dd1ebdbe49437b2e11,pos_0000,Saya senang banget dengan produk elektronik. pelayanan ramah.
+336,1,POSITIF,0e57e2024e26ca5f0f106cbed18988d8385838b8426ea075852bc9f06b04d116,pos_0001,"minuman mudah digunakan, saya senang."
+337,0,NEGATIF,cd4b416f268617803d25d700f09de6cc1cec38b1dd7e59dd1c3ff4defa5ae6ce,neg_0011,Banyak review negatif untuk peralatan rumah dan memang sangat mengecewakan.
+339,0,NEGATIF,57577397442c698c46119cb4b5717eaa95948330bd0e1c07e262448279d40bac,neg_0012,"Penjual layanan kurir tidak responsif, sangat mengecewakan."
+341,0,NEGATIF,be610230240b94c19b8e2cfe75d6a3170e38b93a46b7ccaf98fd84fb22fb9a91,neg_0002,Pengalaman gagal beli aplikasi ini. pengiriman terlambat.
+343,1,POSITIF,1f535702c38e8feaed9636c65a78f6f862529c48371b67768c162a6e67018fa6,pos_0002,Pengalaman senang banget beli produk elektronik. tampilan menarik.
+344,1,POSITIF,5bbbe1ce69a81381c27b9647839c0a83b7319058b35d3d689d53d69babb50e46,pos_0000,Saya senang dengan perlengkapan olahraga. pengiriman tepat waktu.
+345,1,POSITIF,68754ac59627bfccf3a6f20fd5d68c7aa39766ae467505ce438fba027b2cc571,pos_0003,Rekomendasi aplikasi ini karena pelayanan ramah.
+346,1,POSITIF,a599bf0659245bfcb2a9ad16ddc20791efc4234f3b3b0140d6ad3ddfa0ef11a8,pos_0000,Saya mantap dengan layanan kurir. cepat dan aman.
+348,1,POSITIF,6cde4396f3131c536f0536f08af09030661fd84b6649ba9524a1e0179b6825a9,pos_0012,"Penjual minuman profesional, harga terjangkau."
+349,1,POSITIF,ba87b50f2a1352b70770a7dd8a0c35c4ca914b7bfef3140480b5d2dd4a305a4d,pos_0006,Setelah pakai layanan kurir saya merasa recommended. sangat bagus.
+350,1,POSITIF,8112bd29ab1ac0a49db1fa7e6f909b725b59afa21c8125b924def9697f9a5ac5,pos_0009,"Nilai peralatan rumah exceeded ekspektasi, cepat dan aman."
+351,0,NEGATIF,e658dedc7e4600e286adc7f08eb3ed0bf6d7036ec4a03da2609a2b6502247b1c,neg_0010,"Baru pakai makanan, ternyata sangat mengecewakan."
+352,1,POSITIF,32cecec5d05740a9947dfd123eb1c7de8c253ee8c96d5d21c77d1e6691e05382,pos_0005,Terima kasih produk elektronik tampilan menarik.
+353,0,NEGATIF,7864f5009c85639c2b15f21c5743f2bf265834b78c8cc45c258d2e2fbb194021,neg_0013,"Pengiriman mainan anak telat, rusak saat sampai."
+356,1,POSITIF,f4f8a3bb6a0c01112a32322df311a77ca85da97d283ea859307035434bcbd58b,pos_0009,"Nilai pakaian exceeded ekspektasi, luar biasa."
+357,0,NEGATIF,f94a9538e743edfd1f5b7cf8f185dd84f5a7f06b25463877ffdd20389dc0609e,neg_0011,Banyak review negatif untuk minuman dan memang bahan terasa murahan.
+358,1,POSITIF,476bd4695c1e485d12b39996102b577a7502355a2fa8e26b0490af8dbb1f6c71,pos_0009,"Nilai pakaian exceeded ekspektasi, harga terjangkau."
+359,1,POSITIF,2e45c343c359d4639548a97787cbc2a27bb2c266472147b80e2fa8a233e5e230,pos_0007,Order buku kedua kali karena pengiriman tepat waktu.
+363,1,POSITIF,d010396f4227c6098ca63f192d198b5332618a5b12c3d375b337ae6ba8268dcc,pos_0008,"Puas banget, minuman luar biasa."
+366,0,NEGATIF,8f9bee2d6ec77df53500c7b4424c31a92aaec398eeb75fad4747bb6561ff8e88,neg_0004,"makanan ini bahan terasa murahan, menyesal beli."
+367,0,NEGATIF,f56f917fd7aea3c612e12027774cbca371fe7c7117c4f45744424696af3b1117,neg_0007,Order makanan kedua kali tapi tidak sesuai foto.
+368,0,NEGATIF,b87d6973dccfe615b38829f758983195f74c800279d1e3d443984c3d27817d01,neg_0008,"Sangat kecewa, pakaian rusak saat sampai."
+370,1,POSITIF,ce3c07c38e91241c70a0a8134592fa1ab884f902e3dbba9466a3656bd5bbc1c2,pos_0007,Order buku kedua kali karena luar biasa.
+371,0,NEGATIF,caebff59c9576b3aa2835adf27b3dba442e747f8feb070325693731ea37178fe,neg_0001,"pakaian kualitas buruk, saya tidak recommended."
+372,1,POSITIF,25e1c526c53abe7a159c217fc9e76f49bf69d4a30227fb11ac5e088ed8c49c1f,pos_0006,Setelah pakai aplikasi ini saya merasa senang banget. tampilan menarik.
+373,1,POSITIF,6cfb8fa0046664a449439c59df69837d613f447f73cf251fab3673019463e35b,pos_0013,"Pengiriman aplikasi ini cepat, pelayanan ramah."
+374,0,NEGATIF,edc0aae2f2cd9980fa84cd3efe9966cc32f299dcc736708aec19f724b72a0417,neg_0004,"makanan ini kualitas buruk, menyesal beli."
+375,1,POSITIF,c490b650925653b2122c0c5cc4c6ab07321a0632f569a7cd654906630f658229,pos_0002,Pengalaman senang banget beli buku. luar biasa.
+376,1,POSITIF,5939b0f7c062d8f5a9fdc005a6182d90203fce47bc8f537da908725c97ac9258,pos_0000,Saya mantap dengan mainan anak. kualitas premium.
+377,0,NEGATIF,5a58514b02ddd15cd3e6cdc446bd025a9c57aa8b578099d44cbfcc8fb64f9273,neg_0009,"Nilai aplikasi ini jauh di bawah ekspektasi, kualitas buruk."
+379,0,NEGATIF,efebf84b9c98a86434bab8ced809e2e6cf055d9ed7f70af1b1e28419d4756a9b,neg_0010,"Baru pakai buku, ternyata bahan terasa murahan."
+380,0,NEGATIF,932d67964e177bd170cc0dc618a2cf1249302fbbb3a6f23206e287fc35f63480,neg_0010,"Baru pakai produk elektronik, ternyata kualitas buruk."
+381,0,NEGATIF,589522ab585f306e3c481af2297096f29c7612df1b4301a456780a1f53d71a0b,neg_0006,Setelah pakai perlengkapan olahraga saya merasa gagal. tidak sesuai foto.
+382,1,POSITIF,47b4a03f107578e1e13412aa43dcbe3eca54f8343dbc37686db6e20ff5647639,pos_0003,Rekomendasi buku karena tampilan menarik.
+383,1,POSITIF,5d4d644d957b2caa9b19220ffbd68cb248143e191fc6f725a8e02dca4e29a7b1,pos_0012,"Penjual produk elektronik profesional, kualitas premium."
+384,0,NEGATIF,8b53311ab0c6d3cd208fcf6388b40b61d9020552b10b542a32828a3d01c2bd78,neg_0010,"Baru pakai produk elektronik, ternyata tidak ada respon CS."
+385,1,POSITIF,71b3d20829df3b14adee90e8148da76963cbfad4fdd7aeb52f1ebd88941cb1c9,pos_0005,Terima kasih aplikasi ini pengiriman tepat waktu.
+386,0,NEGATIF,165eac3968bd3438c46ca55ca26f7329b34e9b052936d95e09ca097bc82c6996,neg_0008,"Sangat kecewa, layanan kurir tidak sesuai foto."
+387,0,NEGATIF,8fd0a32d137425d399b4b157f55968d9bca69dc8c49b2315a4ecf7868c162d79,neg_0012,"Penjual perlengkapan olahraga tidak responsif, sangat mengecewakan."
+388,0,NEGATIF,88cf2565393cab07f3227f55f25c85b1c7137a958290687f40bdce2292d18786,neg_0001,"perlengkapan olahraga pengiriman terlambat, saya tidak puas."
+389,1,POSITIF,ed7f6765b9855f5466297e71a451366b36721e03e998e80da063d18a6f2a0242,pos_0006,Setelah pakai peralatan rumah saya merasa senang. cepat dan aman.
+390,1,POSITIF,4863cfbdef8b68a3e32f92016633c98052743b7da3be9d92f789b6dc45f564b1,pos_0003,Rekomendasi layanan kurir karena sangat bagus.
+392,0,NEGATIF,9b19877cc7981331e2a78ea6a168e6cae40fe0549df77443b7efde1ec97058ad,neg_0013,"Pengiriman perlengkapan olahraga telat, sangat mengecewakan."
+393,1,POSITIF,69f542f272aac6804ace3108fdc0a4e41b75be177d6e361b408b968832c0adfc,pos_0000,Saya senang dengan makanan. cepat dan aman.
+394,0,NEGATIF,389edd3442751057b9ba1244700a7f56fdb5be18d671e8e8e81b146544e0442b,neg_0004,"aplikasi ini ini rusak saat sampai, menyesal beli."
+395,0,NEGATIF,92fea900e4e0fc05e8984e0820b095bde6c19e9eb4698b13b390309fa8e988e2,neg_0003,Jangan beli minuman karena pengiriman terlambat.
+396,1,POSITIF,c19a72460c0f21910cced80a4d3fa3f067827fc8c9c4b26dbf846e53e18c44a5,pos_0000,Saya senang banget dengan layanan kurir. mudah digunakan.
+399,1,POSITIF,66355855690731cc0210e14635a58e4f69859865be1b2739abd02a8938223d24,pos_0007,Order makanan kedua kali karena sangat bagus.
+400,1,POSITIF,f37d3d4d4bfa1f045b53b936789e75ced83e4eb96db5b04a715adf0d9a07763e,pos_0011,Banyak review positif untuk aplikasi ini dan memang pelayanan ramah.
+401,0,NEGATIF,ee0dbae90f8b2c4968fdf79dcf9a7af152fea6618a7a766e8843cc3e4a38821b,neg_0004,"mainan anak ini tidak sesuai foto, menyesal beli."
+403,0,NEGATIF,6b154c4b0890e45b55d65393961254af81404b7781ba976b681e951e04641e40,neg_0004,"minuman ini bahan terasa murahan, menyesal beli."
+404,0,NEGATIF,e1ba7b51b53aa39132e031fad681a9bd7b6b60c597cd403c0f1cdb6a0493c79b,neg_0006,Setelah pakai pakaian saya merasa tidak puas. rusak saat sampai.
+406,1,POSITIF,0c416e5f2d9e793effb786cd214daeca018d1ebc59db16b94c8a8b6f6a68025b,pos_0007,Order produk elektronik kedua kali karena tampilan menarik.
+407,1,POSITIF,f59d36ab419f6134c1aef5934bb5da1760c5343ffca7b491e0b4e3354e5a40a7,pos_0001,"perlengkapan olahraga cepat dan aman, saya mantap."
+408,0,NEGATIF,6d50933e3fa440c8662eb82bb1bf33055e75fdba83a7db159bfd49a5cd4c28d0,neg_0002,Pengalaman tidak recommended beli peralatan rumah. rusak saat sampai.
+409,0,NEGATIF,135a9dee2f8671ff34bb23d0629ab325051ae4c04ff2b08006e8498f3b14fa62,neg_0012,"Penjual pakaian tidak responsif, pelayanan lambat."
+410,1,POSITIF,9712e13802f3f102aa9f5f453cb3fde6e8ccc3f3805da2e9321a276d8f243028,pos_0011,Banyak review positif untuk peralatan rumah dan memang tampilan menarik.
+411,0,NEGATIF,af5e18e9e5632784a7e1f7f4341fe01369e04ead018cfb0abf6fd104f9704600,neg_0011,Banyak review negatif untuk peralatan rumah dan memang susah digunakan.
+413,0,NEGATIF,fda1f6816d84386167e0c43e71fdfc17c768cefa92e54b37b21837c9291ad91f,neg_0012,"Penjual produk elektronik tidak responsif, pengiriman terlambat."
+414,0,NEGATIF,14447dd7e93a8ec00e9eddecc6595967163a9977850ffb749ee1ab07b3d66754,neg_0006,Setelah pakai minuman saya merasa menyesal. pelayanan lambat.
+415,0,NEGATIF,027229bf914c68574976f2b33f2f0e1679a16807de2550df95e27eca54a83c42,neg_0011,Banyak review negatif untuk produk elektronik dan memang susah digunakan.
+416,1,POSITIF,d7259d0b7cec0e252f55accbf3973713441b6ea833f7dd2d1d9fb19e598a9975,pos_0006,Setelah pakai makanan saya merasa senang banget. luar biasa.
+417,0,NEGATIF,d58cc6943198ec528c5ecdea0b279a6342031d86b268f8e6baeb059e5f75ca5e,neg_0006,Setelah pakai perlengkapan olahraga saya merasa kecewa. sangat mengecewakan.
+418,0,NEGATIF,4bf35b23db3060fdf1394a2ed5d4c78068b27685a298cbae2644a451b16812b9,neg_0013,"Pengiriman mainan anak telat, harga mahal tidak sepadan."
+419,0,NEGATIF,192d0496700120e592098c1fdc191729b64a6ccc87d9864962877df5cf951bed,neg_0013,"Pengiriman aplikasi ini telat, rusak saat sampai."
+420,0,NEGATIF,2ab065e9c90db707048b5ae73eb5e1744d8a0a76906eaaf8531cd822ea7ad0f6,neg_0013,"Pengiriman minuman telat, rusak saat sampai."
+421,1,POSITIF,330be80138ff5878bb0323e79d75404e033a2557137d0410dd0eb8934849e24a,pos_0009,"Nilai buku exceeded ekspektasi, pengiriman tepat waktu."
+422,1,POSITIF,5888e624f53545541fb20305664944c663c6b3084c283faf9505f6e28cb9aec1,pos_0009,"Nilai produk elektronik exceeded ekspektasi, mudah digunakan."
+423,1,POSITIF,9041231324d7e1a0719256681368ad8b7bf3433b615d63c199cb539313c14a42,pos_0007,Order mainan anak kedua kali karena kualitas premium.
+424,0,NEGATIF,6dd96c2ab1022333b1c323f666a05ae677f4c6ca295d521c3c363b12dbf67f6f,neg_0001,"aplikasi ini harga mahal tidak sepadan, saya gagal."
+425,1,POSITIF,f969897bec74891f8976db48361b8addb6c1a66c6016bcb64a8ef3f245114a62,pos_0007,Order aplikasi ini kedua kali karena memuaskan.
+427,1,POSITIF,d900f14684b3e61fbe9c46dbfad4bee4736ae9908dc85b0ee3f354f71a2d4c3f,pos_0003,Rekomendasi produk elektronik karena pelayanan ramah.
+429,1,POSITIF,6ae40c83e796cb6f1ee6c6d6c2b658c556edac001c94ec6752c1b76b93915a79,pos_0001,"minuman harga terjangkau, saya recommended."
+430,0,NEGATIF,c5e9cf028eabce24872b5be751ee762776cc23fb3f54a2b28cbdd57daa5e59a5,neg_0008,"Sangat kecewa, pakaian kualitas buruk."
+431,1,POSITIF,14181f082f6f83f621008884dc470a99123d383bca28fcaae7f74f272ed0afb8,pos_0012,"Penjual layanan kurir profesional, luar biasa."
+432,0,NEGATIF,af8bc77d5a2e329aa23e4664f04ad8f0c2b40fb73192d4b8e37e76e814b70aa3,neg_0013,"Pengiriman aplikasi ini telat, harga mahal tidak sepadan."
+433,0,NEGATIF,9bcea3615055bf6eac5473b05675ec0d884159e08c2ee49ca05cfcc5d01bca49,neg_0011,Banyak review negatif untuk aplikasi ini dan memang bahan terasa murahan.
+434,1,POSITIF,9d00ca89fcdbf89eed3a6ffa032a1aac85ae0f925bfc7aa5b78c465538a7c95f,pos_0000,Saya mantap dengan makanan. memuaskan.
+435,0,NEGATIF,a7203507c837e20c9fb1562b940bebf6378c1a023f68d9e8827207b16ab39c15,neg_0003,Jangan beli makanan karena rusak saat sampai.
+436,1,POSITIF,3f61e202400dce9ded9d68c845b6952e178ab4cef93b4a822537a0aab9f2884b,pos_0000,Saya mantap dengan layanan kurir. kualitas premium.
+437,1,POSITIF,66355855690731cc0210e14635a58e4f69859865be1b2739abd02a8938223d24,pos_0007,Order makanan kedua kali karena sangat bagus.
+440,0,NEGATIF,eb8079ba153a6e7d2d9e6011a32a664fc8f2abfe40ac0cb6bf78f9a44a2f0119,neg_0007,Order minuman kedua kali tapi kualitas buruk.
+441,1,POSITIF,e51e5e18213b8f1f68ea9b7d94f8127933179e344fc8cfcc10ed43849c8f25d2,pos_0002,Pengalaman senang beli makanan. luar biasa.
+442,1,POSITIF,1a20bcaf26e7f5c286b00fe85ef90a7bf87aefa6e28c41b1686fe6688c0b6e90,pos_0005,Terima kasih peralatan rumah tampilan menarik.
+443,0,NEGATIF,192d0496700120e592098c1fdc191729b64a6ccc87d9864962877df5cf951bed,neg_0013,"Pengiriman aplikasi ini telat, rusak saat sampai."
+444,1,POSITIF,4b46943b2f95d4e5481457843ab1c4f75275df3b5e8bb1919d763ddf76ad8f1d,pos_0008,"Puas banget, buku sangat bagus."
+445,1,POSITIF,4e791700f8d9ae0c5604397bd307780a838798c7ca4d0dec2ac4f7580c4b74d3,pos_0006,Setelah pakai produk elektronik saya merasa senang banget. luar biasa.
+447,1,POSITIF,78eac4206629c425e2e034cd355679a2c03d16063d4d41d6ec634e9fbdd0ada2,pos_0013,"Pengiriman mainan anak cepat, sangat bagus."
+448,1,POSITIF,4296e9430f1149ac1f1f377a37bee9722e6a53b08b639dce7bbfab74da0f2b89,pos_0013,"Pengiriman pakaian cepat, sangat bagus."
+449,1,POSITIF,3141f522c27e11cdf2d05d211ec0a3d1917e0140ca7b511e041de44afd91a98d,pos_0012,"Penjual mainan anak profesional, mudah digunakan."
+450,1,POSITIF,8d379654b7739be7419ea89b0210efe31463e31ae41b9b6257286121a5348bcb,pos_0003,Rekomendasi peralatan rumah karena tampilan menarik.
+451,1,POSITIF,365baf43449b3cc316c5eca0c47f4d4ad97ea43c955a0da9ddeb994b88a91e60,pos_0001,"layanan kurir luar biasa, saya senang banget."
+452,0,NEGATIF,c8b7ed7cd668237d7d6cdbcd694a10f8154d6011bf249135f65c4dcf464f2afe,neg_0009,"Nilai buku jauh di bawah ekspektasi, pengiriman terlambat."
+453,0,NEGATIF,57f4b9708794b318e53413f2e1b335cc892e476857cd469daf3b47ad77324dc2,neg_0003,Jangan beli pakaian karena susah digunakan.
+454,0,NEGATIF,4481a4ad255441d570e89b32b0f15502606241adb9100e04bb4a577257e632f2,neg_0004,"buku ini susah digunakan, menyesal beli."
+455,1,POSITIF,fba8b6e61e807966552c9ef970fbeec8487815a8319df0ce2902480da9ae21df,pos_0001,"layanan kurir sangat bagus, saya senang."
+457,1,POSITIF,594c7244ddfa520411b3e73c470a4855052e9d75833fb5a4706c8d396b2841f7,pos_0002,Pengalaman mantap beli layanan kurir. pengiriman tepat waktu.
+458,1,POSITIF,36a507c53fbf2ac5bb7d2526d0837ce09fbf7f34f6afecb94eab33e6b73bb4e4,pos_0000,Saya recommended dengan peralatan rumah. mudah digunakan.
+459,1,POSITIF,97521c942aa99ad9c70883346d340e515484c0d0ea92dfd95cf1ecafeaa2576c,pos_0008,"Puas banget, layanan kurir pelayanan ramah."
+461,1,POSITIF,7fb6fb307d95ce31604e16407cdd412e6168285b6131ea29bdc277b544cbe1aa,pos_0013,"Pengiriman layanan kurir cepat, cepat dan aman."
+462,1,POSITIF,09b1b3e3c33bdb2c553cae55c5f0c474f1863ecbc587bd7e31de45d72f64bfd5,pos_0000,Saya recommended dengan perlengkapan olahraga. pelayanan ramah.
+463,0,NEGATIF,8851b946545ee649ca51376bf4acf99ed6d528234957db78a53209596060f700,neg_0004,"makanan ini rusak saat sampai, menyesal beli."
+464,1,POSITIF,9eb76ba9f175325390c5917aa16b0b3974eeede9342c431affc7ad53218b8f20,pos_0008,"Puas banget, layanan kurir mudah digunakan."
+465,1,POSITIF,b2b72d9e9eae318fcb8f8e69f9e2a59db278728274df6d6ec8ea4748ea687b5b,pos_0011,Banyak review positif untuk mainan anak dan memang memuaskan.
+466,0,NEGATIF,034a69f7534e61127d8106c45564ca7a939762e1ebb623a17e19db1fac620374,neg_0009,"Nilai mainan anak jauh di bawah ekspektasi, sangat mengecewakan."
+467,1,POSITIF,5e9b3823d925dfdb43ae97f254fdd3d10d10b905f816b41bff9d5f742549fc25,pos_0009,"Nilai layanan kurir exceeded ekspektasi, tampilan menarik."
+468,1,POSITIF,05a720a0922e31ff5c63d9a3fcf2794f872f3cc1d7878576696c30eff1d65215,pos_0000,Saya senang dengan perlengkapan olahraga. harga terjangkau.
+469,1,POSITIF,e9aa2e41e4e735280f81e2aacdc599c7d0890c04700af9ec6f9a3e188ddd7e19,pos_0001,"layanan kurir mudah digunakan, saya puas."
+470,0,NEGATIF,a833759dd787db96e20a83cb5f38cd5ce29b4be2f0ae1f32ce713ccf8081b484,neg_0012,"Penjual minuman tidak responsif, rusak saat sampai."
+471,0,NEGATIF,f5218bec25332600e3a09bcec83f5c2ff8687c98529305b7509be070398a360d,neg_0009,"Nilai perlengkapan olahraga jauh di bawah ekspektasi, tidak ada respon CS."
+472,1,POSITIF,0eba83bf87b819e2185e29ba1dcd053641c8e3b268a084b61d89c70101240689,pos_0011,Banyak review positif untuk perlengkapan olahraga dan memang cepat dan aman.
+473,0,NEGATIF,6fbd53139a15bba6e6fced292a38bb7ae343be9244ab7dc0af2cfaf79bde0e5f,neg_0002,Pengalaman tidak puas beli aplikasi ini. tidak ada respon CS.
+474,0,NEGATIF,f85717816317a2aaa8a81276b116affcc152eaffcb3d7a0cb83bee1543a1db04,neg_0010,"Baru pakai pakaian, ternyata susah digunakan."
+475,1,POSITIF,ae6c23da22bf8856216d20e55f81693e5c1cb85bffc6fdce0ff3a595aeadc41b,pos_0005,Terima kasih mainan anak mudah digunakan.
+476,1,POSITIF,f7f73d038eb08daf59bcf0af14ef901007d0de6d841e619e71e043578f5ff284,pos_0005,Terima kasih buku pengiriman tepat waktu.
+477,0,NEGATIF,5fe6f4a65fd4dde5f74ffc285f87f2383cfa1a212713e6bb62de4f30a9c5fb26,neg_0007,Order minuman kedua kali tapi tidak sesuai foto.
+478,0,NEGATIF,4d9850d35711d66969431c302e927c665e8d78c34ecd348b56cdf618cc3bdaa6,neg_0010,"Baru pakai minuman, ternyata bahan terasa murahan."
+479,1,POSITIF,b6aac5db15de58959e6c0be8d70a29a42a7ce60e6d39b44358c9958a1f5a65aa,pos_0013,"Pengiriman aplikasi ini cepat, mudah digunakan."
+480,1,POSITIF,bd7bd4990c64946f03bf67e050cd7c6b27b3a7ff7eedeac35ae83b92e9b62747,pos_0009,"Nilai minuman exceeded ekspektasi, pengiriman tepat waktu."
+481,0,NEGATIF,7ab021fcd542ae36aac00906879c7396c4c917818e7b327f508ab4e63571a497,neg_0008,"Sangat kecewa, peralatan rumah kualitas buruk."
+482,1,POSITIF,9f4327d5b476cf33b94e1b7bb945321b2756f93f35cdb63858a682e2cb9d9d6d,pos_0005,Terima kasih produk elektronik pengiriman tepat waktu.
+483,0,NEGATIF,6a9e7dc9d8d7587ce977cd36f5c364be2c4aee7662b9b497d9e2308cf11d8622,neg_0011,Banyak review negatif untuk produk elektronik dan memang kualitas buruk.
+484,1,POSITIF,f698c27fb5f0e32eb2161fa1de28389bf01cd64d858372c1a84f3148d7bbe3ac,pos_0009,"Nilai buku exceeded ekspektasi, sangat bagus."
+485,0,NEGATIF,e625fa86b61ae3c07086416e333dbb605b213a6684a7c9a0a45fe47da4a647cb,neg_0002,Pengalaman menyesal beli minuman. sangat mengecewakan.
+486,1,POSITIF,7cac14fca403b71c5ed67870e624428d360988bdc1bcac981e8da389ddf8d579,pos_0011,Banyak review positif untuk buku dan memang sangat bagus.
+487,0,NEGATIF,c708b24d0bec12cc962401588dc22f41c19155b83113103ef37df7e32350def6,neg_0003,Jangan beli minuman karena susah digunakan.
+488,1,POSITIF,39307d33ff9a034f8d3dac706482e7cc3f83e496d5430a16cf12f35b759b24a3,pos_0002,Pengalaman mantap beli pakaian. mudah digunakan.
+489,1,POSITIF,69bc74fb21deb540fb482296dd592b8a7e35e64da39f083da7f14d6000f45148,pos_0005,Terima kasih perlengkapan olahraga sangat bagus.
+492,1,POSITIF,bf33226d85a71886f3c81b92d7daf6e48f62e4b5034fbf244132fe250eba446c,pos_0001,"mainan anak pengiriman tepat waktu, saya mantap."
+493,1,POSITIF,ea9c100e3cd56a1deefa978bd4093fdbeb36a8a1bcf0c7b78a68ce180a9800a0,pos_0006,Setelah pakai aplikasi ini saya merasa senang. sangat bagus.
+494,1,POSITIF,fbc1b77257ff6a7e025b35ec1402b4fe36669f53bc3398055c513c8f918090f3,pos_0008,"Puas banget, perlengkapan olahraga sangat bagus."
+495,0,NEGATIF,e52602786813ef114a1d3611272bff9af17c2c29a4ca5ba6b837b6211d8d281e,neg_0012,"Penjual peralatan rumah tidak responsif, sangat mengecewakan."
+496,1,POSITIF,6b78038f66a6429ad752940a39087827ad2d51c4cac7204a62cad7c3b97a7e93,pos_0012,"Penjual mainan anak profesional, cepat dan aman."
+497,0,NEGATIF,fcfa9e985e217ba8a1fa9be008cb568ae03fc2359dd0904f4ce3086fd5f7d7e2,neg_0012,"Penjual minuman tidak responsif, susah digunakan."
+498,0,NEGATIF,b621ab9f8369056499175ad8631e25b212f17693dca996cef462f329b73544e6,neg_0008,"Sangat kecewa, mainan anak tidak sesuai foto."
+499,0,NEGATIF,09154ed408c5b0648d98f6cba10e9af86bff6d3f806404c6fede9bf2451a9a08,neg_0001,"mainan anak pengiriman terlambat, saya gagal."
+500,0,NEGATIF,d211afbdbad0d2ee24972730bd200c287f9fe21fff2eb003a164ce0cd1fbe3b2,neg_0004,"peralatan rumah ini tidak ada respon CS, menyesal beli."
+501,0,NEGATIF,b814ebc495fd1c6fed227b8eb83a85c69d607f54d2eb16233bf6bc23115e5d4d,neg_0012,"Penjual aplikasi ini tidak responsif, harga mahal tidak sepadan."
+502,0,NEGATIF,af61ff322128b9ae9c79d189082bb3d6d0c88caf28ebef6ca61a599b9bcbba1e,neg_0007,Order perlengkapan olahraga kedua kali tapi sangat mengecewakan.
+503,0,NEGATIF,16905311613f83a23649e8d6fb3337f83d0aaad38bb27726a46c653699e8dfe0,neg_0009,"Nilai produk elektronik jauh di bawah ekspektasi, pengiriman terlambat."
+504,0,NEGATIF,25015e4a3870d529f023251704c92868ec42c4c65afa6d5075cd089e2e9201eb,neg_0003,Jangan beli layanan kurir karena susah digunakan.
+507,1,POSITIF,ce3c40e06844c6f7496189fd9cd3d832fbcc43841d756b2debe8933b716503bb,pos_0000,Saya puas dengan aplikasi ini. tampilan menarik.
+508,0,NEGATIF,3601e5c0f6ce0516de89b45aecacb84f70158cce1c9cf33e33618fde63c0e570,neg_0001,"peralatan rumah rusak saat sampai, saya tidak recommended."
+509,1,POSITIF,6636ace1da4f1977ab186ef25fb78f86310ca29eeb70e65fe577350e6dfb73d9,pos_0003,Rekomendasi buku karena memuaskan.
+510,0,NEGATIF,fb1eeee972e970fbbb300a57cee4f1997cc16d2d70950baeb22a195664e900d4,neg_0013,"Pengiriman mainan anak telat, sangat mengecewakan."
+511,1,POSITIF,db38b4ace381d98bf7ab15678658c19bc737bf06f593af77139f1189751e5b12,pos_0012,"Penjual perlengkapan olahraga profesional, mudah digunakan."
+512,0,NEGATIF,5a88e30ba8de770d786d2f0a2288bd81ba61d2261281223e7d9fbb32c4c6a7f8,neg_0012,"Penjual produk elektronik tidak responsif, pelayanan lambat."
+514,1,POSITIF,8aeed450fe83c250d6543e659bfb89064d7c82eafd891f2c34756158020fd630,pos_0002,Pengalaman mantap beli pakaian. kualitas premium.
+515,1,POSITIF,73b7288b7ba478c067bc52ee765eacd9205acd56ff06be5d858eb3a47ac90c09,pos_0000,Saya mantap dengan mainan anak. mudah digunakan.
+516,0,NEGATIF,b9e0abaae26b4fc892036271c43d827218b1823c4f5c7f3a04ec53c4fd4f8d33,neg_0004,"makanan ini sangat mengecewakan, menyesal beli."
+517,1,POSITIF,c44c9746e216260ecd58e0d240809baacb7cf40e9f72686bb7d2f4f94a188d9f,pos_0006,Setelah pakai makanan saya merasa recommended. kualitas premium.
+518,0,NEGATIF,381dc7028aad3a0ee80cdc4c7abfb7b991facc2209914ec4ae4adb43eb38ee42,neg_0010,"Baru pakai perlengkapan olahraga, ternyata kualitas buruk."
+520,0,NEGATIF,a6e4255b140906a8c0881143767d8069d0652f5451c3ed28c7216529ad54ed27,neg_0012,"Penjual makanan tidak responsif, tidak sesuai foto."
+521,1,POSITIF,c3fffc8254ee8bf7d9024c9d4c2eef601476779790a2d9d07df7a07f7d3290a4,pos_0007,Order produk elektronik kedua kali karena mudah digunakan.
+522,0,NEGATIF,6e707c882db535807e4f1fd11dcd272bc1fbd6499c46aecc36c282875700d188,neg_0003,Jangan beli minuman karena tidak ada respon CS.
+523,0,NEGATIF,59791c8bc69cd2f7ef9f299732e14faca34b233cb26e511f502980f3386d70fd,neg_0008,"Sangat kecewa, perlengkapan olahraga bahan terasa murahan."
+524,1,POSITIF,8b239ed5b81d5492a81632402ab6c65a9bce87c38b97bee27fd8a374f8d12e6e,pos_0001,"mainan anak pengiriman tepat waktu, saya puas."
+527,0,NEGATIF,a6a815e5d0037d2094530eba52da77b04dfe749bde0486cbfcb92a6f5edec259,neg_0012,"Penjual perlengkapan olahraga tidak responsif, tidak ada respon CS."
+528,1,POSITIF,1ec4b8f3d98e3efdf991667fc299087f9d65b3856511a3a647bb77ea86802c16,pos_0000,Saya senang dengan peralatan rumah. sangat bagus.
+529,0,NEGATIF,2ace526a14310ce47a2daf0ac2a3f31fc31df9cf441a5aa18aa6f3e72f6e7e43,neg_0002,Pengalaman gagal beli perlengkapan olahraga. tidak sesuai foto.
+531,0,NEGATIF,77f0b2b863c7ab285f4a9aed4fdce6309943090b34c4e4d9a75b32067b157b19,neg_0013,"Pengiriman makanan telat, tidak ada respon CS."
+532,0,NEGATIF,3a29206ccf06701fc79a4e660763376629d4b6dbf423ac987803ca24887f7cb6,neg_0011,Banyak review negatif untuk buku dan memang bahan terasa murahan.
+533,0,NEGATIF,3cf372f4ccfef645d8448a9c08c62bb33fce7091d5adb49e4efc61fffec7dc73,neg_0008,"Sangat kecewa, perlengkapan olahraga pengiriman terlambat."
+534,0,NEGATIF,95214a88997a6f3077aebd725131989c94e1fc0ee9971e6dac50d92cd82625c5,neg_0009,"Nilai buku jauh di bawah ekspektasi, bahan terasa murahan."
+535,1,POSITIF,a8f02c5edf730b31a0d33571421281336aeabda8f5ca628bd2edac73eee2a7fe,pos_0008,"Puas banget, minuman pengiriman tepat waktu."
+536,0,NEGATIF,b03c6d7722d4e5cc5788226621f6d3d9bbd93eca18a9852630a25e2c736ace8d,neg_0002,Pengalaman kecewa beli pakaian. tidak ada respon CS.
+537,1,POSITIF,acf731913f00359f8d3d83f57284c7d2340034b7c38fa4e47cbffe12038124df,pos_0002,Pengalaman senang banget beli peralatan rumah. luar biasa.
+538,1,POSITIF,c0721249ec382a83dd9e07a077111cdd151889fc46ed01d8b6539bea04b37462,pos_0003,Rekomendasi buku karena pelayanan ramah.
+539,1,POSITIF,0ee0d51206753d62bf7ac66a14f8ce4be3e4061895bd0066f5c455e90148bc21,pos_0007,Order aplikasi ini kedua kali karena luar biasa.
+540,0,NEGATIF,cf57023d4e55c55d00ae29afa449c83c7a908bc027db8b45a9ab521725f9422d,neg_0009,"Nilai produk elektronik jauh di bawah ekspektasi, tidak ada respon CS."
+541,0,NEGATIF,875b9a08c08bb3414684a88d34a12360806435e81f1d4839795a9c09147a5a1e,neg_0006,Setelah pakai peralatan rumah saya merasa gagal. susah digunakan.
+542,1,POSITIF,e8bc6395371f85cd8f2f2a9c829745c8c5b8b2c936a98c08df93e91776ac8c68,pos_0000,Saya recommended dengan minuman. mudah digunakan.
+543,1,POSITIF,1378620e6ceea96fada9f2e4fd1425dbd241dbd25e4ca2feda4aa40d938615e2,pos_0012,"Penjual mainan anak profesional, harga terjangkau."
+544,0,NEGATIF,9ca4fb4dfee0cdbafb18d276b285e789f146fb0f23507d8bd692e0a440c61a0d,neg_0012,"Penjual produk elektronik tidak responsif, harga mahal tidak sepadan."
+545,1,POSITIF,352cd917e4376d4c96c75564676f7b3a7b66ed271bea476c6cd335ca02994764,pos_0005,Terima kasih aplikasi ini tampilan menarik.
+546,0,NEGATIF,fc5e2a11971474f3aa787a256e1c48730d436b7b25edc22416c981691a82cd76,neg_0002,Pengalaman menyesal beli aplikasi ini. pengiriman terlambat.
+547,1,POSITIF,30ec16ae245d2015beaad7d302991088ecc095ef750a721c7afb2dc084d045f0,pos_0013,"Pengiriman mainan anak cepat, mudah digunakan."
+548,1,POSITIF,b143b30c0459659e6049a238754c53684ef9044f7c1ce54444ec47a650d9815c,pos_0001,"peralatan rumah pelayanan ramah, saya senang."
+549,0,NEGATIF,6ab590344cc44d9481c98f0a2f419167614cbb07ee181edcb9a3e0c22639d689,neg_0007,Order perlengkapan olahraga kedua kali tapi tidak sesuai foto.
+550,1,POSITIF,fe869232b505fc4d45157bb230bbd9bb6eaca2b98a350cbb7dff887940dd4b9f,pos_0012,"Penjual mainan anak profesional, pengiriman tepat waktu."
+552,1,POSITIF,b36040979da309d068849324dabfd113afc3b0cb12ac57f13f36badeace5cbda,pos_0011,Banyak review positif untuk aplikasi ini dan memang luar biasa.
+554,0,NEGATIF,3102c1d3db99d0307de944b315f20ea4d2e28e9df3901efa70b7e36675e75962,neg_0001,"aplikasi ini bahan terasa murahan, saya gagal."
+555,1,POSITIF,fc1d9183d073747d7cab38dfdf6f46e44c502f012734a8df6810925d8b22516c,pos_0006,Setelah pakai minuman saya merasa senang banget. mudah digunakan.
+556,1,POSITIF,037e53d0a60dc1f1ced57f0a2b4b861f92b6bc4cd21f6f501ff69fcbca957b8f,pos_0012,"Penjual buku profesional, harga terjangkau."
+557,0,NEGATIF,c3e4314c8cbbdcd0006d8e33e18ba9274388408db8800e053f27735dccb8e8bb,neg_0007,Order perlengkapan olahraga kedua kali tapi harga mahal tidak sepadan.
+558,0,NEGATIF,a25541f4b2ef272b08a0c55c623142ffb3cd893b25d160303f70051f5134c807,neg_0001,"mainan anak bahan terasa murahan, saya gagal."
+559,0,NEGATIF,4092facfbe6b4c83a605ee2d6662274058c1949db16f6049f7b2839b126f95d7,neg_0012,"Penjual pakaian tidak responsif, rusak saat sampai."
+560,0,NEGATIF,9d13492299899de4b3c78f3fbdafce6eb844b83ac3a1a9562f0c6d10bd959119,neg_0009,"Nilai layanan kurir jauh di bawah ekspektasi, bahan terasa murahan."
+561,1,POSITIF,3a8d7fb7dbd5a24d3d22b570f9a1627cadbb140585100fe3b3b5e9f0983f9463,pos_0006,Setelah pakai mainan anak saya merasa puas. memuaskan.
+562,0,NEGATIF,92641d74771621a5aaf8e139550f773db04f96caae8242f04aa8933207d66f09,neg_0011,Banyak review negatif untuk peralatan rumah dan memang tidak ada respon CS.
+563,0,NEGATIF,efebf84b9c98a86434bab8ced809e2e6cf055d9ed7f70af1b1e28419d4756a9b,neg_0010,"Baru pakai buku, ternyata bahan terasa murahan."
+565,0,NEGATIF,33cab1f4d7e7f5a034c4a89944002555ad39faff4be68504fbe210a559092baa,neg_0007,Order layanan kurir kedua kali tapi rusak saat sampai.
+566,0,NEGATIF,67125e7c88981fcce816bee0819e711364acff7b04071d0233d96e910a0dbe5a,neg_0003,Jangan beli pakaian karena rusak saat sampai.
+567,0,NEGATIF,e3bf0167102ae96d620e772e6101e9369ed5d50d5b9d127c24a5ad1b3f714fb0,neg_0006,Setelah pakai minuman saya merasa gagal. rusak saat sampai.
+568,0,NEGATIF,e88fd76f0ff2cd8ec3c48b4a57acea96206e135c80e6d3179536f0fcbfbe59dd,neg_0010,"Baru pakai minuman, ternyata susah digunakan."
+570,0,NEGATIF,b934f68d79afd13085269fc19c9dea777bb02aac2e74100bfb99155218a11ea1,neg_0008,"Sangat kecewa, layanan kurir susah digunakan."
+571,0,NEGATIF,099cd49db9d90511f47f5b6aabd5d83edcb7e6eae5299a0de4e6f42d3d2d2b11,neg_0013,"Pengiriman peralatan rumah telat, sangat mengecewakan."
+572,1,POSITIF,61ed53894f5d49584a37459bfb80479ce69095243449a73787a3087f2572d907,pos_0013,"Pengiriman pakaian cepat, memuaskan."
+573,1,POSITIF,db85cff04128bf68eba7c4ef05dd78af48a158ce7f538bc22b3ade61d1a4e81f,pos_0003,Rekomendasi produk elektronik karena kualitas premium.
+574,0,NEGATIF,e9b00f50ce26fb3c011ac8a3a313f9fb1ba47994da55dafca8839d2f03d311b7,neg_0010,"Baru pakai perlengkapan olahraga, ternyata sangat mengecewakan."
+575,1,POSITIF,75fdec6101a7f799a7b9e5e22c76c3ac98f2496a80eb3aa4f4b9e3822fdf013d,pos_0011,Banyak review positif untuk pakaian dan memang luar biasa.
+577,0,NEGATIF,1169f590b78cda5ac87edd330889349ea6789b9b7f6efd7edec0a5a66488d808,neg_0002,Pengalaman tidak recommended beli makanan. pelayanan lambat.
+578,1,POSITIF,48c7606cc5d6210a47500fa7c0cb6cfb08fc1a154dc6c748a464224eac619733,pos_0013,"Pengiriman layanan kurir cepat, mudah digunakan."
+579,1,POSITIF,5d923a6741741becf13aa795dc802af2685077a2fd660cebf4787c0e585934ab,pos_0007,Order perlengkapan olahraga kedua kali karena memuaskan.
+580,0,NEGATIF,60556cfde27a54134018c1c25f4cad1a510dac5df2428bd154eaf2401a8da632,neg_0006,Setelah pakai buku saya merasa gagal. pelayanan lambat.
+581,1,POSITIF,27de2678fa3945a4bbc6424dc239ff3fdc2a2204ebf24199b547d06eae88f8d3,pos_0012,"Penjual pakaian profesional, pengiriman tepat waktu."
+582,0,NEGATIF,59b344e9b36431953a059df802d33e1091c4b25ac80cdcd6ed5f54d3232106a7,neg_0004,"pakaian ini kualitas buruk, menyesal beli."
+583,1,POSITIF,09ed4bdd91d8c52100f3820a24f346fe3433a9c61a2cd87b613a18125fcddbcf,pos_0001,"pakaian tampilan menarik, saya puas."
+584,1,POSITIF,70548a604b4b68496c3595097278cfd042d3b0555ff96b7658ee52422a55beec,pos_0005,Terima kasih pakaian pengiriman tepat waktu.
+585,0,NEGATIF,0f747a100043aecb878005cbf79d442c6868e4ce35c9ee2f3a729494e15cfda6,neg_0008,"Sangat kecewa, peralatan rumah susah digunakan."
+586,0,NEGATIF,98aaa2804f872055e6356f045d6d3732b5a9ba81dbec7406518ed9ba990272a5,neg_0008,"Sangat kecewa, perlengkapan olahraga harga mahal tidak sepadan."
+587,0,NEGATIF,0587c8f521eace3c9e39e975fce16202bac9e667f58090d4e7d927d6687626c2,neg_0002,Pengalaman tidak recommended beli buku. kualitas buruk.
+588,1,POSITIF,abc71d3a0cc5c70f52457849f91f9fae62ec1183db7ab21e75f3750d5d52c109,pos_0012,"Penjual layanan kurir profesional, mudah digunakan."
+589,1,POSITIF,41ae6fecf73a36fbf4103ade1f0b04350e8c6b31a19f96f66aabb7a422d6eeee,pos_0013,"Pengiriman aplikasi ini cepat, cepat dan aman."
+590,0,NEGATIF,df782a5469cc99db712566692c0f049004fe04f35a49f4b4297b34e3a8dff8fb,neg_0006,Setelah pakai layanan kurir saya merasa kecewa. pelayanan lambat.
+592,1,POSITIF,7afc8a2fed973813f7cbec88de740d145332dfa499ef5e952b5ee8caef53caf4,pos_0011,Banyak review positif untuk layanan kurir dan memang harga terjangkau.
+594,1,POSITIF,56950fb8a73c82bbe57f27f47954de4d996a738ba3282959479e925c135fb189,pos_0000,Saya recommended dengan peralatan rumah. sangat bagus.
+596,1,POSITIF,ddaf67ce0107008c6dbc6d58e2d44fa3625676e65c39282232becb619e32a843,pos_0012,"Penjual perlengkapan olahraga profesional, pelayanan ramah."
+597,1,POSITIF,bd7bd4990c64946f03bf67e050cd7c6b27b3a7ff7eedeac35ae83b92e9b62747,pos_0009,"Nilai minuman exceeded ekspektasi, pengiriman tepat waktu."
+599,0,NEGATIF,d6cd4a8493cc1e9509d9b6fa145c31991f84ab72811045e089472e522bb62d61,neg_0007,Order perlengkapan olahraga kedua kali tapi pelayanan lambat.
+600,1,POSITIF,ee517e7ee96536f5a84564567d1834761883eb7579a257f8eed2ae802c06f075,pos_0011,Banyak review positif untuk produk elektronik dan memang tampilan menarik.
+601,0,NEGATIF,618d36f81c5d7cc7751bbd03dcdcf8a9ac3882554f36221a0848ae29afc96ff6,neg_0001,"peralatan rumah kualitas buruk, saya menyesal."
+602,0,NEGATIF,d6cd4a8493cc1e9509d9b6fa145c31991f84ab72811045e089472e522bb62d61,neg_0007,Order perlengkapan olahraga kedua kali tapi pelayanan lambat.
+603,1,POSITIF,7b1c4de9b4521dda193c61acfc1c11b27c04994b3ef670519e9b165932622262,pos_0006,Setelah pakai produk elektronik saya merasa senang banget. tampilan menarik.
+604,1,POSITIF,92e772ccee8e56575100b1b5a60986104c205b2a8247073f1a48b0a496dc9f67,pos_0011,Banyak review positif untuk mainan anak dan memang pengiriman tepat waktu.
+605,1,POSITIF,2ac50bb38c15229681ed0ead26092bb0b028bcbd645406979cd1895af90892ed,pos_0009,"Nilai perlengkapan olahraga exceeded ekspektasi, cepat dan aman."
+606,1,POSITIF,b2b72d9e9eae318fcb8f8e69f9e2a59db278728274df6d6ec8ea4748ea687b5b,pos_0011,Banyak review positif untuk mainan anak dan memang memuaskan.
+607,1,POSITIF,4b46943b2f95d4e5481457843ab1c4f75275df3b5e8bb1919d763ddf76ad8f1d,pos_0008,"Puas banget, buku sangat bagus."
+608,1,POSITIF,cacf881f9b46d531ffb3399057e8873c251ea99bd2b30e35825f963926e168d2,pos_0002,Pengalaman mantap beli perlengkapan olahraga. mudah digunakan.
+609,1,POSITIF,59305b9ae69d6d442de4685804d998dfd2f0d17fa822059ffe520dd67b124a15,pos_0009,"Nilai buku exceeded ekspektasi, kualitas premium."
+611,0,NEGATIF,c63abe3090a9d7c826fb26d4a94130ce54ef3f26712ec25d4a8563892f578d8f,neg_0011,Banyak review negatif untuk perlengkapan olahraga dan memang rusak saat sampai.
+613,0,NEGATIF,bef015140f7b010b8d94fd99e6c4766321d6c90b03925ec65a01fd167f2e2f11,neg_0013,"Pengiriman pakaian telat, rusak saat sampai."
+614,1,POSITIF,88ca8f0b344c6d68956aad2c8397643e8cbeb12f3506499c1fbeb17714e90be6,pos_0013,"Pengiriman produk elektronik cepat, mudah digunakan."
+615,0,NEGATIF,3f76a1f3f99ae5314597e2846b677a86b752c1a7fdafbb5634782b1ccd0fa35a,neg_0003,Jangan beli layanan kurir karena tidak ada respon CS.
+616,1,POSITIF,eb3217451fe6a7a625a278bbc27f472abfd422161516aab382760c8cb5cb1a7e,pos_0007,Order mainan anak kedua kali karena pelayanan ramah.
+618,0,NEGATIF,ff21940767c8cbadb086a132906050e739a6929f2535c7c58646b5d24eed7371,neg_0003,Jangan beli buku karena harga mahal tidak sepadan.
+619,0,NEGATIF,e907e263d1136923e7283b1f64f52f27332f0e62c995e82896ead503cbf69394,neg_0010,"Baru pakai pakaian, ternyata tidak sesuai foto."
+621,0,NEGATIF,81c2949121fac549562cd0020d502120c13b27736294d8903fbb9443fef37e6b,neg_0002,Pengalaman menyesal beli perlengkapan olahraga. kualitas buruk.
+622,1,POSITIF,2e1f8376416e6c2cb16a08426b2651631aa951d67b7e788f9ccf7956fbb73371,pos_0009,"Nilai peralatan rumah exceeded ekspektasi, harga terjangkau."
+623,1,POSITIF,e54e7fed685c0fe0623a3f1b3a8a9f953fe70a020e56b9a092fd7db12e337f5d,pos_0001,"perlengkapan olahraga kualitas premium, saya senang banget."
+624,1,POSITIF,0acaa062f2a03c9313b773266f523822afb412c3284cbef121ae7df6f6e21c63,pos_0003,Rekomendasi aplikasi ini karena memuaskan.
+625,1,POSITIF,510d76a630c7bb90449b6b97fdc41bfe8c55bc82382f73d21aea08a18837d69f,pos_0012,"Penjual produk elektronik profesional, cepat dan aman."
+626,0,NEGATIF,78b6d4cc37499e652f361e8dc4a2573182eb6bcae5f9c1bb06d6547a7381aa73,neg_0007,Order produk elektronik kedua kali tapi pelayanan lambat.
+627,0,NEGATIF,716aa7ff7027ae86100837d93d247b346651c19eb8d1f38bb170eac2b41257e2,neg_0003,Jangan beli mainan anak karena susah digunakan.
+629,0,NEGATIF,c1bdeef3a6e4d1c51d938e5c26cc1516e246fa2d2047891875c49a544e05a896,neg_0003,Jangan beli pakaian karena kualitas buruk.
+631,1,POSITIF,68815a8e8333a2abc665d9aae6ac6889b7df0b0313c259ffa91b3c3691f8d303,pos_0008,"Puas banget, makanan pengiriman tepat waktu."
+632,0,NEGATIF,2b57bd76f9eea1bf39ca6b23bbb251e6a251a6b2ecd485826bf4c5c7367ca282,neg_0011,Banyak review negatif untuk pakaian dan memang pelayanan lambat.
+633,0,NEGATIF,5deb193dd4022af5dc71e40e40a4eef2c52c75756266f01e7d9fd5ce91bce372,neg_0001,"perlengkapan olahraga pelayanan lambat, saya gagal."
+634,0,NEGATIF,2860ead78477d8f3d40be1b522b5acc468d8cd35d516cbfc2b528cd4942256b7,neg_0006,Setelah pakai peralatan rumah saya merasa menyesal. tidak ada respon CS.
+637,1,POSITIF,a1dae53b4fdf8a6ef201cb1e5f64e7ae202aca66d15a6a5acde74b87192f8798,pos_0001,"buku memuaskan, saya senang banget."
+638,0,NEGATIF,c665bdf3269a047b03f50460a35d0df5f11ec09c0771c3a9716164866c353677,neg_0008,"Sangat kecewa, perlengkapan olahraga sangat mengecewakan."
+639,1,POSITIF,0e3b19b1c676db056ff43962467fca2d94efd7d2cebcca171f11ea28461e851f,pos_0002,Pengalaman senang beli peralatan rumah. pengiriman tepat waktu.
+640,0,NEGATIF,8d9ecefea1d4d8462c3f0daffaeacfeeb458f80f9766d93bf184f97ccafe5428,neg_0010,"Baru pakai mainan anak, ternyata rusak saat sampai."
+641,1,POSITIF,c63fe4b8a0947af7573c30a6f540f7ae989b282a115622ebed0a349c2e00d51c,pos_0013,"Pengiriman perlengkapan olahraga cepat, mudah digunakan."
+643,0,NEGATIF,4e3fa2d75b14388c9cf2f01aa9dfd91e10d39ce4b35d2b8a20c6fecb789142d0,neg_0001,"peralatan rumah tidak sesuai foto, saya tidak puas."
+644,0,NEGATIF,bdcc20f4adb203a3737788f8ce2736bd81e01e55d7d18f17f73fdecfd0c513f5,neg_0012,"Penjual produk elektronik tidak responsif, sangat mengecewakan."
+645,0,NEGATIF,d16c15f0af15a3323a00fab63febf725a2e8137447070cf642382a063d40d2da,neg_0013,"Pengiriman peralatan rumah telat, tidak ada respon CS."
+646,0,NEGATIF,2096ec1b81775537358df304b5c17ed9d18ee0812c1bdf1d5713980e66a104bf,neg_0004,"mainan anak ini rusak saat sampai, menyesal beli."
+647,0,NEGATIF,a5d92efb2e42022e9e6772fdcce6b856ec4dd813a93d2014a1c32d38c1d7c2ee,neg_0004,"peralatan rumah ini susah digunakan, menyesal beli."
+648,0,NEGATIF,26396a49b92cbd34418338a1ec43027b28a4d25fdba77494d2f9e89a6019f8c6,neg_0013,"Pengiriman perlengkapan olahraga telat, susah digunakan."
+649,0,NEGATIF,9d13492299899de4b3c78f3fbdafce6eb844b83ac3a1a9562f0c6d10bd959119,neg_0009,"Nilai layanan kurir jauh di bawah ekspektasi, bahan terasa murahan."
+650,0,NEGATIF,dbeca82949ac5d17b90105f3c6fa8cfe0744f15d18ef10a99344241cc64fc4a1,neg_0008,"Sangat kecewa, aplikasi ini kualitas buruk."
+651,1,POSITIF,18e3cdd5d30e0736cca07a7adf781415db34bb5574fd38fce205eda9bbfe2062,pos_0006,Setelah pakai layanan kurir saya merasa puas. harga terjangkau.
+652,0,NEGATIF,6d11e144850cd43164b2e23fa99a330e1a38cb8eeee728940a3c72cfea1a099b,neg_0012,"Penjual makanan tidak responsif, rusak saat sampai."
+653,1,POSITIF,2da4af793dcb167feb99f71914c46edbff667df40432f5f96a914c11f833ada7,pos_0008,"Puas banget, mainan anak pengiriman tepat waktu."
+654,0,NEGATIF,3c933ef4525cbb2adbecbabef7bcd5771fd897cbde84867381092d5ec03dae0c,neg_0010,"Baru pakai mainan anak, ternyata kualitas buruk."
+655,0,NEGATIF,5e63861a5c3d569461e96dabca01c88245d00aba4370eccd20ca3ba11c3553c0,neg_0001,"pakaian bahan terasa murahan, saya kecewa."
+656,0,NEGATIF,e35fb547109a82f68c1a2b76afa24024296d092ee5ee83759817020f6d796e2f,neg_0004,"minuman ini tidak sesuai foto, menyesal beli."
+657,1,POSITIF,1bd71d21797db95f14e1883cffeaeeb5311c1ea5a63550a86a6c806803e573a1,pos_0011,Banyak review positif untuk makanan dan memang kualitas premium.
+658,1,POSITIF,56ec8cb0ddc706cd4d5f8f63077876a9dfe2ea0bc707e1025940e7827b6344b9,pos_0001,"layanan kurir mudah digunakan, saya recommended."
+659,0,NEGATIF,c0f898553c16a9d09894faf7194883622d6269dbc4f3891c0590986b17d38ac6,neg_0002,Pengalaman tidak puas beli produk elektronik. sangat mengecewakan.
+660,1,POSITIF,e5b00766ea7efd3765323b0a267b6f028068a48840f149005fda6c09d049b403,pos_0013,"Pengiriman pakaian cepat, cepat dan aman."
+661,0,NEGATIF,03de0df40352a4a15f3b2bf900710e212451589274576e44017232f6e3322e66,neg_0006,Setelah pakai perlengkapan olahraga saya merasa tidak puas. sangat mengecewakan.
+662,1,POSITIF,c0721249ec382a83dd9e07a077111cdd151889fc46ed01d8b6539bea04b37462,pos_0003,Rekomendasi buku karena pelayanan ramah.
+663,1,POSITIF,c3fffc8254ee8bf7d9024c9d4c2eef601476779790a2d9d07df7a07f7d3290a4,pos_0007,Order produk elektronik kedua kali karena mudah digunakan.
+664,0,NEGATIF,e35fb547109a82f68c1a2b76afa24024296d092ee5ee83759817020f6d796e2f,neg_0004,"minuman ini tidak sesuai foto, menyesal beli."
+665,1,POSITIF,8b169f2290e33b9ce2d15f3a6c2801b9638a77fa2a206e76b64dbea8ecce658e,pos_0007,Order produk elektronik kedua kali karena cepat dan aman.
+666,0,NEGATIF,8f9bee2d6ec77df53500c7b4424c31a92aaec398eeb75fad4747bb6561ff8e88,neg_0004,"makanan ini bahan terasa murahan, menyesal beli."
+667,1,POSITIF,68d0117768bf1ec13f8f2ad00e7c553dc7ad1c8a66c1d2001df58407fe65ec22,pos_0011,Banyak review positif untuk layanan kurir dan memang memuaskan.
+668,0,NEGATIF,35b78fd117de9fc865ffbdc88a1514bdee2ab48f0bb67b6e8909ef99a1be1317,neg_0010,"Baru pakai produk elektronik, ternyata harga mahal tidak sepadan."
+670,0,NEGATIF,7ab021fcd542ae36aac00906879c7396c4c917818e7b327f508ab4e63571a497,neg_0008,"Sangat kecewa, peralatan rumah kualitas buruk."
+671,1,POSITIF,7cb60680a3ffd01cb63b9aaa1530629ef9e7ee10cf0d1edff7c2a9b7cb459802,pos_0001,"mainan anak harga terjangkau, saya senang."
+672,1,POSITIF,d5f6d3af4196c68969fdd11539ff1214bb83b3bffd0813885d6e9d451fb54956,pos_0000,Saya mantap dengan produk elektronik. memuaskan.
+673,0,NEGATIF,389edd3442751057b9ba1244700a7f56fdb5be18d671e8e8e81b146544e0442b,neg_0004,"aplikasi ini ini rusak saat sampai, menyesal beli."
+674,1,POSITIF,96fb78748a8f1db48ec4bb6f4308ca4de42ec167d8b1cb302a5ee2fb9cf6c2b3,pos_0001,"pakaian memuaskan, saya recommended."
+675,1,POSITIF,da1c9101f5ababa17325904490a66a315110dbd8758752acc3009e35e9bcdb29,pos_0003,Rekomendasi peralatan rumah karena cepat dan aman.
+676,0,NEGATIF,7b763849a9882b295aa40d6f4221591a001795490fb57582a0889a55eb5a019a,neg_0007,Order peralatan rumah kedua kali tapi susah digunakan.
+677,0,NEGATIF,cb9f805f46a19097202e05bfc97a37bd6c4de8556f5fbc32063ff22139f2794f,neg_0001,"peralatan rumah tidak ada respon CS, saya menyesal."
+678,1,POSITIF,b49c7753d350e6ad3d15dc01446bac4e7fc0a600f4f17b5413677e6c02028178,pos_0007,Order makanan kedua kali karena luar biasa.
+679,1,POSITIF,1e58fdbb3518cea7f34163279e6e0802e06fb200cf9975090bb5cce6e15e0b20,pos_0002,Pengalaman senang beli peralatan rumah. sangat bagus.
+680,1,POSITIF,bbcced18f3086c092bafb3bdac977a07e6be0cf13b31fb3c154aceffa34b5c48,pos_0000,Saya mantap dengan buku. harga terjangkau.
+681,0,NEGATIF,9a6a44875973b51996b8b45eafbb0d64b1dc450665ebd2718bbec6e56c901b76,neg_0009,"Nilai buku jauh di bawah ekspektasi, tidak sesuai foto."
+682,0,NEGATIF,797b7bbed6a68f2b077525a53d1311f8649d480d958c1b14fb548fc0538900e7,neg_0003,Jangan beli minuman karena bahan terasa murahan.
+683,0,NEGATIF,25171732b12b2a0b7aebe22fd179c75402df9cc9d17b311c9725e4564d443601,neg_0013,"Pengiriman peralatan rumah telat, rusak saat sampai."
+684,1,POSITIF,0d0661b57b554e8f921e141b29606e30a0774b21e331317cf48b8d417834023e,pos_0001,"buku cepat dan aman, saya puas."
+685,0,NEGATIF,e3bf0167102ae96d620e772e6101e9369ed5d50d5b9d127c24a5ad1b3f714fb0,neg_0006,Setelah pakai minuman saya merasa gagal. rusak saat sampai.
+686,0,NEGATIF,9601402bd8dda10ff72caf0b0fea39dc46ebfeadd43cae627c0cabd0ac237cef,neg_0009,"Nilai makanan jauh di bawah ekspektasi, susah digunakan."
+687,1,POSITIF,4741340c5410a084578ecf2e06603983846fd2c01564fba4273e0068c9690193,pos_0008,"Puas banget, mainan anak cepat dan aman."
+688,1,POSITIF,b1494684c1681414dd55c7408c56374cc2426a260d0479cd4731760d0ff1ea5a,pos_0005,Terima kasih peralatan rumah pengiriman tepat waktu.
+690,0,NEGATIF,609827e1b4afdd3332827fab66ac6e5d9ff4f10cb032366f3519dfdc61ddd909,neg_0007,Order minuman kedua kali tapi pengiriman terlambat.
+692,0,NEGATIF,a5e22d8dc8227ffd3a66f6b4287f1fffe141319b9ee0ec47ee7fb4c10f2c7647,neg_0010,"Baru pakai aplikasi ini, ternyata tidak sesuai foto."
+693,1,POSITIF,80c12833ac1e7a0258d78d9017d99cefe5947959164b75c7134187220b2189a2,pos_0005,Terima kasih layanan kurir cepat dan aman.
+695,0,NEGATIF,d6d215b09b93630ea775b0a718d246a7aea4e3e15669e2c7bfb0779d87bbd883,neg_0012,"Penjual peralatan rumah tidak responsif, tidak ada respon CS."
+696,0,NEGATIF,9b8cb2abff6177b146fc5e45a7e0fd19127b5372f1061151d74832f90f793fb1,neg_0001,"makanan tidak sesuai foto, saya kecewa."
+698,0,NEGATIF,62d5972a27bef501044a5cfc1aadfc069f396caf6eaa6c70858a6886d4c5371e,neg_0012,"Penjual aplikasi ini tidak responsif, pengiriman terlambat."
+699,1,POSITIF,33870a40146eb7e7ef1c09ba61a55d28cca3a69f64951726b2e5df8cd0be3e7a,pos_0006,Setelah pakai makanan saya merasa recommended. memuaskan.
+700,0,NEGATIF,85b4a0d0ecf0508f3cc91c366518cfc306e3b98771384d03872365ecb3718570,neg_0013,"Pengiriman makanan telat, rusak saat sampai."
+701,1,POSITIF,95c9839ecf5ce4140ae97108bab4352c5bbf02e45c5e436cec12cf79918ebc15,pos_0002,Pengalaman mantap beli makanan. pelayanan ramah.
+702,0,NEGATIF,9bcea3615055bf6eac5473b05675ec0d884159e08c2ee49ca05cfcc5d01bca49,neg_0011,Banyak review negatif untuk aplikasi ini dan memang bahan terasa murahan.
+703,1,POSITIF,a84214f1f65044682f51a274bb327f1b52a4ee470c1ffefcc28a0365da8a8168,pos_0001,"buku memuaskan, saya recommended."
+707,1,POSITIF,9f4327d5b476cf33b94e1b7bb945321b2756f93f35cdb63858a682e2cb9d9d6d,pos_0005,Terima kasih produk elektronik pengiriman tepat waktu.
+708,0,NEGATIF,df194c2c7789bc6f0e2975f82ef9ae7ffdcdabedf4190247528a561bcab7f161,neg_0011,Banyak review negatif untuk buku dan memang pelayanan lambat.
+709,0,NEGATIF,9fe42868726203a98cbd81c1bdaa736ae0e591d78043ecc75a361359e35a0586,neg_0003,Jangan beli produk elektronik karena rusak saat sampai.
+710,1,POSITIF,a6f9bffbfab804c757c65a4172dce65dd027f4b7beb5d7d04c8450d3133519a9,pos_0012,"Penjual layanan kurir profesional, memuaskan."
+711,1,POSITIF,71e43c1fd638cf789c8ce8c84b255b102f77253354f6e13754049c6a6051af3a,pos_0009,"Nilai produk elektronik exceeded ekspektasi, cepat dan aman."
+712,1,POSITIF,e56e9bc7127094899d09734a2c4befae6ada29542c7504566604df99737ce61f,pos_0011,Banyak review positif untuk pakaian dan memang sangat bagus.
+713,1,POSITIF,f870f9b3d084f8413a997fb2ddbe07e461f69bb3d6ceae760e8c11c4ed1bcefe,pos_0001,"mainan anak cepat dan aman, saya senang banget."
+714,0,NEGATIF,e723d5d195c97a00e8802109b673ca3e4796e2c42ac2842f83dd8f28faa73dde,neg_0011,Banyak review negatif untuk peralatan rumah dan memang pengiriman terlambat.
+715,1,POSITIF,157913fca5a1bb9f59896ca9fcb9c5dcf2ada7c4274290745992f9bf37d7a234,pos_0008,"Puas banget, makanan pelayanan ramah."
+717,1,POSITIF,5f9179f9c5f8ca73c9244e863f5ea38e69cb22b3dcb1dd0003875e41f3f48d18,pos_0005,Terima kasih pakaian cepat dan aman.
+718,0,NEGATIF,ba99831ac7a502d4464b4d30ef7081e734934dcebdeb7bda2dce1ce9e9cc683c,neg_0003,Jangan beli produk elektronik karena harga mahal tidak sepadan.
+719,0,NEGATIF,9f9803507940cb88628d54f2f1e5381d55ee812a4ad734a7918780867287f78a,neg_0009,"Nilai mainan anak jauh di bawah ekspektasi, bahan terasa murahan."
+721,1,POSITIF,3d61618978e2ef2b5ac8dc490afddbcd9073e004beca28456834eee1adc2f9fa,pos_0013,"Pengiriman mainan anak cepat, tampilan menarik."
+723,0,NEGATIF,dbeca82949ac5d17b90105f3c6fa8cfe0744f15d18ef10a99344241cc64fc4a1,neg_0008,"Sangat kecewa, aplikasi ini kualitas buruk."
+724,1,POSITIF,630efae8f9edb249feb2be4ea623bb72032d4dc3c9d3c4625bb646e37ab77ec1,pos_0009,"Nilai mainan anak exceeded ekspektasi, harga terjangkau."
+725,1,POSITIF,db85cff04128bf68eba7c4ef05dd78af48a158ce7f538bc22b3ade61d1a4e81f,pos_0003,Rekomendasi produk elektronik karena kualitas premium.
+726,1,POSITIF,74208b60e81db498f627787139cd2d2da8e1528570ac0854af548c4bfcb33ed7,pos_0002,Pengalaman senang banget beli minuman. memuaskan.
+727,1,POSITIF,ec7b408bcc60854328e24dd81ac771ee751e0d0695662655946a0b2b84379fc5,pos_0002,Pengalaman senang beli pakaian. pengiriman tepat waktu.
+729,0,NEGATIF,928602ded588f81baf5026706be382dceab3c37218fb81db2889e18eca1988ca,neg_0009,"Nilai makanan jauh di bawah ekspektasi, rusak saat sampai."
+730,1,POSITIF,e9379e6e6147a42ba55a50863d01823e55eca66c8304434d63feaa16dc328265,pos_0002,Pengalaman mantap beli pakaian. pengiriman tepat waktu.
+731,1,POSITIF,b721704f522b1be5a7e681d47e91d8437c0721b2ef4af42e666298c588952bcc,pos_0007,Order minuman kedua kali karena harga terjangkau.
+732,0,NEGATIF,3d979feb75fa80accd06809bb370e5363260edb978591b18859a0410dfa5c296,neg_0008,"Sangat kecewa, produk elektronik bahan terasa murahan."
+735,0,NEGATIF,7e49c6aa5262d0ff9987f991772e6874cdfe7266b8b64c95d5a1434698ea47da,neg_0009,"Nilai aplikasi ini jauh di bawah ekspektasi, pengiriman terlambat."
+736,0,NEGATIF,b44e0399813a4f5948e60cb2f82c9f2fccc308f56bd2762086fcc0df5d794c73,neg_0003,Jangan beli produk elektronik karena tidak sesuai foto.
+737,0,NEGATIF,a1a4ddc1d6b78d9fb59e9672eda9c01cac5c2c7d9bf55a4e33ed7784abc2d23d,neg_0010,"Baru pakai buku, ternyata pengiriman terlambat."
+738,0,NEGATIF,ead54399945f60813e3ffea2a1fd1f86ca84d01e7ee527a148a36a9c3e316672,neg_0001,"produk elektronik pelayanan lambat, saya kecewa."
+739,0,NEGATIF,fb811f073297a279a5c8c47c492bc9c401a686abffc52feb1a6ca6a557e436b2,neg_0011,Banyak review negatif untuk mainan anak dan memang rusak saat sampai.
+740,0,NEGATIF,6ac077aab3b2dbbc9eb809afd8644b4dc831a7c70f359437d407b963c57ecd24,neg_0001,"produk elektronik tidak ada respon CS, saya kecewa."
+741,0,NEGATIF,8878d7fc15e3a5f858b4e45a076a3b6e3986af98a16a2b7b466a69346906034f,neg_0012,"Penjual minuman tidak responsif, pelayanan lambat."
+744,1,POSITIF,a8d9026465f8c08da7d12f4c3d654195d0a4ac449f96e694b53380091afbc92a,pos_0012,"Penjual makanan profesional, luar biasa."
+745,0,NEGATIF,7a92c26242ca5392cf12dc80822a4558913dbd13435ea36dfe2cded99c706b23,neg_0001,"perlengkapan olahraga pelayanan lambat, saya menyesal."
+746,0,NEGATIF,97da6b24b46d889cefc99cf78a4c4ea8542623e6807b07e398f952e4d560f308,neg_0008,"Sangat kecewa, buku rusak saat sampai."
+747,0,NEGATIF,1ba4a93871ec0d3055a87eee4877fcea1dc1d3b448a511feb864dc48c23bd0cf,neg_0010,"Baru pakai minuman, ternyata kualitas buruk."
+748,1,POSITIF,ba3acd2f427fbceabb1d3a3fa1dfc04cf1e3abb15eaa66ff4b0e1c0878ffbe88,pos_0006,Setelah pakai pakaian saya merasa puas. luar biasa.
+749,0,NEGATIF,2ab065e9c90db707048b5ae73eb5e1744d8a0a76906eaaf8531cd822ea7ad0f6,neg_0013,"Pengiriman minuman telat, rusak saat sampai."
+750,0,NEGATIF,074e4ec9b4b05cba2e4ec7d11e92cbff4c76443fc08ef806eb5cc1097f8f6d25,neg_0007,Order makanan kedua kali tapi harga mahal tidak sepadan.
+752,1,POSITIF,f5b590e4c650bd3877e3bf4ba5f21f070e3fe36c5b176ec3917cc6ba7191b877,pos_0008,"Puas banget, peralatan rumah sangat bagus."
+754,1,POSITIF,504ab910c22238a1f5a91e7b35704c0c78cf60cef8024b9b93f2a2d188aed41e,pos_0000,Saya recommended dengan aplikasi ini. luar biasa.
+755,1,POSITIF,92198a1afa08405a988c679cb6131d047b1a0f314aaa60889170dffaeb7b21e2,pos_0002,Pengalaman mantap beli produk elektronik. cepat dan aman.
+756,1,POSITIF,731eb0c5a26373b3692cd22d49646ea1ed37b32a2e6f52ab87a3374b65095e0a,pos_0006,Setelah pakai minuman saya merasa senang. luar biasa.
+759,0,NEGATIF,4a0ff15d7d018271c6d0fcbc0d8b6e326e296b41ba48d742424553dce886fe9c,neg_0011,Banyak review negatif untuk produk elektronik dan memang sangat mengecewakan.
+760,0,NEGATIF,e58a9d974ae96dcb7f7805420d4ccbae1e145435ed29fe6aed6b11bba7337bae,neg_0004,"peralatan rumah ini pelayanan lambat, menyesal beli."
+761,0,NEGATIF,0e652e0d1e0013507d42dc2997caa65f08a941fbc7c192010724baa7c57ba705,neg_0007,Order mainan anak kedua kali tapi susah digunakan.
+762,0,NEGATIF,2c903409dcee6bf4647c29bb11b63cf81bada878027d8d3c8cde74e23096572f,neg_0003,Jangan beli layanan kurir karena pengiriman terlambat.
+764,1,POSITIF,d98e169d14f230407729c6dfd6f3849c204a8688dcd800288547a021be814fe3,pos_0009,"Nilai produk elektronik exceeded ekspektasi, memuaskan."
+765,1,POSITIF,5d92c3a1a203e0429a06f752554160db86ae2911cb4aeab15560141108fc9c3f,pos_0013,"Pengiriman pakaian cepat, pengiriman tepat waktu."
+767,1,POSITIF,c4acf5b9b4764bd3175bfb23a4ba0d632b1453cf008ce84002e098df5d6eb3a2,pos_0003,Rekomendasi aplikasi ini karena harga terjangkau.
+768,1,POSITIF,432ee3330b9aa24356d287f52658e2a9c179faed0cec43486966a9a0fc973811,pos_0007,Order minuman kedua kali karena luar biasa.
+769,1,POSITIF,6235cc2e876a93de8f9dae334b712ac15d46e862b4e65f62fa378aef54682e32,pos_0000,Saya puas dengan minuman. luar biasa.
+773,0,NEGATIF,381dc7028aad3a0ee80cdc4c7abfb7b991facc2209914ec4ae4adb43eb38ee42,neg_0010,"Baru pakai perlengkapan olahraga, ternyata kualitas buruk."
+776,0,NEGATIF,579db05eb1bfecbaf909c1bfd2ec93dedb9e2511a1c888f45ea5de2165df8bb3,neg_0013,"Pengiriman minuman telat, pelayanan lambat."
+777,0,NEGATIF,f6999361aa6328078514d6b22acb88a101b409f832963979d0c0589c2ffe9ac4,neg_0011,Banyak review negatif untuk perlengkapan olahraga dan memang bahan terasa murahan.
+778,1,POSITIF,d87d0caf21edbce231f7f8e4f6c84ee07fbd0c47dede756d18e18a90c33c30a7,pos_0008,"Puas banget, peralatan rumah pelayanan ramah."
+779,0,NEGATIF,05e98be9ba4bc7ff9f5b94f44464765617b66b1b2faa331e10a92751d02a8db0,neg_0012,"Penjual makanan tidak responsif, harga mahal tidak sepadan."
+780,0,NEGATIF,6b9e042dee5f87e0a27eec12e70d5befd69a8d735239d21b30218a2112fead89,neg_0012,"Penjual pakaian tidak responsif, kualitas buruk."
+783,1,POSITIF,792166a2dc18bb56e5435c249b1469209bd3dfbf8cd27ba6548e9012b4e79220,pos_0001,"makanan kualitas premium, saya senang banget."
+784,1,POSITIF,f08ee37d63b9fc56229d0b3d1ec35c6e60e6b0632a2aa67cfb973c25f7b7e1f5,pos_0006,Setelah pakai produk elektronik saya merasa puas. luar biasa.
+785,0,NEGATIF,e2703adca76453ea2dedd7c843ad28523dae3e788a0817cf0fc0be0f43255207,neg_0001,"aplikasi ini harga mahal tidak sepadan, saya menyesal."
+787,1,POSITIF,ce5a8d855968f7c92b1651a26c6993e1f551a0acb059ba9c758199a8fd605949,pos_0011,Banyak review positif untuk minuman dan memang memuaskan.
+788,1,POSITIF,68eb4b3c314a159b3cb4a9c505715c51d8ef8cb7bafb2a221ccf914479b62621,pos_0006,Setelah pakai layanan kurir saya merasa senang banget. memuaskan.
+789,1,POSITIF,83a5be0e8a55e921d1e1eef827f8dee4ae546e9df904b064c9ebd7470dd291ef,pos_0007,Order minuman kedua kali karena tampilan menarik.
+791,0,NEGATIF,62199f087f14899eca911030e76584b35b30bd4e573a96a5ed41055458701935,neg_0003,Jangan beli makanan karena bahan terasa murahan.
+792,0,NEGATIF,4acf88ae4c4158d316105c3e3838d75aae1ef9a6b5084cd1dd559d7859526a6e,neg_0001,"buku pelayanan lambat, saya menyesal."
+793,1,POSITIF,ed615bdcc9ea987d5b6caf4f394b9b234a65bb71d3f4254811d7442c15e17baf,pos_0007,Order pakaian kedua kali karena luar biasa.
+795,1,POSITIF,305a7898ccd559f3da1a0ea2ae3bf889c8f3d84b1d6c9417cdb04d00e0b344ea,pos_0008,"Puas banget, mainan anak pelayanan ramah."
+796,0,NEGATIF,4d27a28a36045b03bf4b123386bb8f1279b28a7551024a2ac87029fdc5dcdebc,neg_0011,Banyak review negatif untuk mainan anak dan memang bahan terasa murahan.
+797,1,POSITIF,66694aae23507014e6c5d52c8b35ceba43bc5b394a027fdce84ae63939210f6c,pos_0003,Rekomendasi pakaian karena luar biasa.
+798,1,POSITIF,3f054c8a837b812d1554664aceeb2716a9d2d9b91d059b042b089414d4edad50,pos_0003,Rekomendasi perlengkapan olahraga karena memuaskan.
+799,1,POSITIF,a4fda19fc640c54591a0283cc4487fa3be39b17afe6bb33c1f3e5b6520921b72,pos_0007,Order peralatan rumah kedua kali karena luar biasa.
+800,1,POSITIF,5a2c490a9c6f45711eac93e879a3928d038b901e09303b51666893d7deca9733,pos_0013,"Pengiriman perlengkapan olahraga cepat, sangat bagus."
+801,0,NEGATIF,da001c815f14a393bc79e0d37c8709895cee4e36666259b181c726d06df9cc75,neg_0008,"Sangat kecewa, minuman pelayanan lambat."
+802,1,POSITIF,85eaea4cc9462d7e2fa75775f3e058167a4ac3d21e17485e43abdd955b314ddc,pos_0009,"Nilai makanan exceeded ekspektasi, kualitas premium."
+803,1,POSITIF,5fd11cee3d00138947817b1b7a986ec86244755aadfc55caa0c08323b03c0754,pos_0013,"Pengiriman makanan cepat, tampilan menarik."
+804,1,POSITIF,6cd9d43e5e6bb074e560c665779289a7008089583a7327f77e668e71943038de,pos_0005,Terima kasih peralatan rumah kualitas premium.
+805,1,POSITIF,ec80182e5bb22636dd577a8c8e72a38cb667b2944481750d7d272aa9ea1ea4e5,pos_0007,Order pakaian kedua kali karena harga terjangkau.
+806,0,NEGATIF,97077d9ed1e088ef1c75c7c4e17dcb613a3835938d2e31d16521b067f997d611,neg_0010,"Baru pakai peralatan rumah, ternyata pengiriman terlambat."
+807,0,NEGATIF,b37696c24fd4994f0a01cbdf9e7e08db36379402d05b08dcb13ccfc6375a94f2,neg_0011,Banyak review negatif untuk buku dan memang harga mahal tidak sepadan.
+809,0,NEGATIF,b4996861c79e13169a77a36f68322960775b104f7bce6596ca46a9a1ce4d92fc,neg_0002,Pengalaman kecewa beli produk elektronik. pengiriman terlambat.
+810,1,POSITIF,b5d3f24d76d4935ca68133f8d3ad79d3671f0b60ebe1e72df9339303981259e5,pos_0007,Order minuman kedua kali karena kualitas premium.
+811,0,NEGATIF,fa70dc93eafdce23b8be6a2f753412763811daf14183742cbaadb682183426e0,neg_0013,"Pengiriman minuman telat, sangat mengecewakan."
+812,1,POSITIF,5ea5904a24fa7cf1c44cda6744f1f39987841ddcf594bd213e14980b5908c35c,pos_0000,Saya senang banget dengan mainan anak. harga terjangkau.
+813,0,NEGATIF,2fdd15bb16aaa6af4e62a018fab1587f188e2e237f34b8072f161048a0a60f78,neg_0001,"perlengkapan olahraga kualitas buruk, saya tidak recommended."
+814,0,NEGATIF,4b3bea22f82276ef09da515fe3593f1a8cbde04accfdf2a1b45395566bbb7455,neg_0001,"produk elektronik susah digunakan, saya tidak puas."
+815,0,NEGATIF,2473bdf9e13731ccfc927aa318c0c730a43c15a8343121e97d129d1e823107af,neg_0012,"Penjual perlengkapan olahraga tidak responsif, pelayanan lambat."
+817,1,POSITIF,19dafaa98213115f35a3c6f8486a116d0b4d3eafc4658a9c310ff5ad6864934e,pos_0008,"Puas banget, produk elektronik kualitas premium."
+818,0,NEGATIF,1485304f47f0fc643e34e029f0a2cb7cc1bd490a40d12fecc5172aeb2db63713,neg_0001,"buku bahan terasa murahan, saya menyesal."
+819,1,POSITIF,acd22dc7ef03cf0873f3aaa006e479b5c255d92d97ee4f99ec3a7a06ca638c1d,pos_0007,Order aplikasi ini kedua kali karena mudah digunakan.
+820,0,NEGATIF,8e89720b7f5c088088dc65a516c738e4c70ab7126e7dafd2acb0c46e8b5bc5be,neg_0010,"Baru pakai buku, ternyata rusak saat sampai."
+821,1,POSITIF,41f386b621474ddd28e8385e5b9f30337b64939f9608f2cafd39dac07661d060,pos_0012,"Penjual mainan anak profesional, kualitas premium."
+822,1,POSITIF,7dae0f3252207078c7128dbc9cf8efbadad4ac9c08047656368424d9b8e999b7,pos_0011,Banyak review positif untuk peralatan rumah dan memang cepat dan aman.
+823,1,POSITIF,9e5f7b41236720d0bad086dcda28e906ab3f200c9e9032ec61c2339308ecc608,pos_0008,"Puas banget, buku tampilan menarik."
+824,1,POSITIF,ada79287c1e477f5c18ca058e8f06d8eb50bd281a755442f18cd02329ea5c969,pos_0002,Pengalaman recommended beli pakaian. luar biasa.
+825,0,NEGATIF,a67da93a0fdfbee1af55ba437db8cc0b8800dac7ba222bdcf2346ccc64fda6b6,neg_0004,"produk elektronik ini pengiriman terlambat, menyesal beli."
+826,0,NEGATIF,062b350db26cbf9fe4842c6f49da7155afd62a88501f3d6aa0b3445588831b76,neg_0007,Order mainan anak kedua kali tapi harga mahal tidak sepadan.
+827,0,NEGATIF,6967cc44ad9e4a635a9984933b9ace4fc71568179377fe088779fb1d83ef42ab,neg_0003,Jangan beli makanan karena harga mahal tidak sepadan.
+828,1,POSITIF,60d6c8df82ac1403f1ffb6674d8b182ac08fb7e12e6165bd36b44522e5126bf4,pos_0013,"Pengiriman layanan kurir cepat, tampilan menarik."
+829,0,NEGATIF,c82791dc8b4c09ed473ca5e226816383b211639e292c64afa8f0eab5ffcf5018,neg_0002,Pengalaman kecewa beli aplikasi ini. tidak ada respon CS.
+831,0,NEGATIF,d6fe8db47887313d9c89c88086339466eb5b06e83f3d80f8d11eb49b92c3617d,neg_0011,Banyak review negatif untuk buku dan memang sangat mengecewakan.
+832,1,POSITIF,121dbe9fcf08b488d97b021ba6a89a265bbaa9d351ac6528c55c93917a3e4ff0,pos_0008,"Puas banget, peralatan rumah kualitas premium."
+833,0,NEGATIF,105e8d9ebe6db9d5057dd06273c68a4653041e77f0d1edbbfaa460933b46b4f5,neg_0007,Order minuman kedua kali tapi rusak saat sampai.
+834,1,POSITIF,b9c8a0c092889b8883ce787d01cc71fcc0f2625e86100874aa017c46e91541be,pos_0011,Banyak review positif untuk makanan dan memang tampilan menarik.
+836,0,NEGATIF,ea4223f20d77f8358d56390fe6db89be83605788b9cb1ed04301535ed3c2bce4,neg_0006,Setelah pakai peralatan rumah saya merasa tidak puas. pelayanan lambat.
+837,0,NEGATIF,d3b17b8710bc766645996a26dd3c2e3e3e1486855acc4e8b5e9ded85f2819e4e,neg_0013,"Pengiriman produk elektronik telat, kualitas buruk."
+838,1,POSITIF,f249711c4100ba6b84404d2c434f7693768827f43d10febe15f8713dcc5fd04c,pos_0000,Saya senang banget dengan peralatan rumah. mudah digunakan.
+840,0,NEGATIF,0207bc62c01d99c204f77fa7249190b7c423313ae4252f2c24b818653d0157f6,neg_0004,"makanan ini tidak ada respon CS, menyesal beli."
+841,1,POSITIF,1c84f0c99207416c0097df686a7c020c1a25793c4c283b6cff7362e201e36363,pos_0002,Pengalaman recommended beli aplikasi ini. cepat dan aman.
+842,1,POSITIF,0ee0d51206753d62bf7ac66a14f8ce4be3e4061895bd0066f5c455e90148bc21,pos_0007,Order aplikasi ini kedua kali karena luar biasa.
+843,0,NEGATIF,b88101f2d13e79a2cdad4c55f66820e804e4b48b6b840e363145185c012a0fbf,neg_0010,"Baru pakai produk elektronik, ternyata tidak sesuai foto."
+844,1,POSITIF,2cb7ebb17d27bdfe42541d952994a90d2fa42527eb0ca1d847921f195e4cde61,pos_0001,"aplikasi ini tampilan menarik, saya recommended."
+845,0,NEGATIF,48ddf50b518332b8a4e9f9fb7bc94606971662e1abbd86e2e473441d72fe6655,neg_0011,Banyak review negatif untuk produk elektronik dan memang harga mahal tidak sepadan.
+846,1,POSITIF,850c99dc1775b9b6be5d7a994ff5b3697ceb0cd158927f6f9040d8f4c27356f1,pos_0005,Terima kasih layanan kurir kualitas premium.
+847,1,POSITIF,2d6cc3253a06a271bcb09a0e405436355f5f67d4e283f654be4bdd54ec2c9f11,pos_0002,Pengalaman puas beli pakaian. sangat bagus.
+848,1,POSITIF,53e501f32d14ecaec1c7b68984c5d85b1708102555cd159735463fa44ad2af6a,pos_0002,Pengalaman puas beli peralatan rumah. memuaskan.
+849,1,POSITIF,9d636aa71cf02eafbb09d2d2b53d5f93954bd5bad86fa98740d5676b8f9e0392,pos_0003,Rekomendasi produk elektronik karena pengiriman tepat waktu.
+850,1,POSITIF,483ca8e1b2f000d838ee87a35acdd73d70650ea45ac6aeeaa1aa304a8dffeb3b,pos_0000,Saya senang banget dengan buku. pengiriman tepat waktu.
+851,1,POSITIF,73a203f91be58f8a1e314b5559cb505ee307e801a66661a36b5bae21e3eebd98,pos_0008,"Puas banget, layanan kurir luar biasa."
+852,1,POSITIF,5a6f8d7d30ec28740aa21c791422573d72e357e65bdc2b25fd008125ec7784d3,pos_0009,"Nilai makanan exceeded ekspektasi, luar biasa."
+854,0,NEGATIF,6ddc2ccc010af7a0c497332843e9f6ab519761a10608b3ce0754cb26410f18f4,neg_0011,Banyak review negatif untuk perlengkapan olahraga dan memang pengiriman terlambat.
+855,1,POSITIF,f449be6f0aac98f4923e0d9b5b03ed1450ba9e8a7f8ec7d4c46bea6df5cc9d5e,pos_0012,"Penjual peralatan rumah profesional, cepat dan aman."
+856,1,POSITIF,fe00c176a9070230fc8435054d463d842e34c9bb24eac57dc7acda0bd90da7c7,pos_0000,Saya recommended dengan makanan. kualitas premium.
+857,1,POSITIF,d0703e434d854737a194d3598b7c57b306365b99d985404eb29ca323b86e9787,pos_0013,"Pengiriman minuman cepat, sangat bagus."
+858,0,NEGATIF,47909673e025e00df6fe00bc751e7f53472ca99eeb7ddada88b4d1d5c1fa7f5a,neg_0001,"perlengkapan olahraga rusak saat sampai, saya menyesal."
+859,1,POSITIF,bf6ff48b1b5204eb3eef12652f35a44c1d4d8400da434c067ca4cfa14de32d04,pos_0007,Order perlengkapan olahraga kedua kali karena mudah digunakan.
+860,0,NEGATIF,96d6a7b04e005b4ffdbeaadd10e68dec8061a9f0f55d3633aeb2c978e2c537bb,neg_0003,Jangan beli makanan karena kualitas buruk.
+861,1,POSITIF,ed252b99f74207d4910fbe2843e1a4f8ce5faf064f24d8d0092f85387244fc80,pos_0005,Terima kasih buku mudah digunakan.
+862,1,POSITIF,a8d9026465f8c08da7d12f4c3d654195d0a4ac449f96e694b53380091afbc92a,pos_0012,"Penjual makanan profesional, luar biasa."
+863,0,NEGATIF,6766994ed6e71c1b6e45cfcdc3f69766ff2f85048979fb824f2300aeaafb5d92,neg_0007,Order pakaian kedua kali tapi pelayanan lambat.
+864,1,POSITIF,143894f95767e8d3452112b8d5b460c391b9251a1cee9972a03a5d3fa661b335,pos_0003,Rekomendasi produk elektronik karena luar biasa.
+867,0,NEGATIF,5a58514b02ddd15cd3e6cdc446bd025a9c57aa8b578099d44cbfcc8fb64f9273,neg_0009,"Nilai aplikasi ini jauh di bawah ekspektasi, kualitas buruk."
+870,1,POSITIF,031afb1bb625e09e958278a50b5228016a93d59c70e2a0a7f57ecfbd5903c8ca,pos_0005,Terima kasih peralatan rumah harga terjangkau.
+872,1,POSITIF,ab9eb2d10a864420fedaf95ddafd465e2dba4aefa14c1caeb30fe1e11254d364,pos_0011,Banyak review positif untuk peralatan rumah dan memang harga terjangkau.
+874,0,NEGATIF,a0de01dc531ac711ce0cbb1bec46bf12724bf15ea9ddff64b8fb73403fac9f30,neg_0008,"Sangat kecewa, produk elektronik pengiriman terlambat."
+876,1,POSITIF,50b85a1d2f567d0adf93cc1dda1c5fa16ad2333d92148d597e13f1348a94e11a,pos_0006,Setelah pakai layanan kurir saya merasa mantap. pengiriman tepat waktu.
+877,0,NEGATIF,d622693b895b246535ba3c3e17c754d155a6cfde2d9cb945e1d38ef5ab90e028,neg_0013,"Pengiriman pakaian telat, kualitas buruk."
+878,0,NEGATIF,144e8e929cd7c938e52d762a2cb4f2eb6f8e94050fcb54fb0ca50b986a935b83,neg_0007,Order buku kedua kali tapi tidak ada respon CS.
+879,0,NEGATIF,405bd9cdbd475fb85b6fd3007345acad619f859f84dbe8b09e44ed6cf46831ef,neg_0003,Jangan beli aplikasi ini karena tidak ada respon CS.
+880,1,POSITIF,d2364eb6c0c0c60dcf77f9146744fccfe43a1c43caa3785ac7c02733adea8fa8,pos_0002,Pengalaman senang banget beli aplikasi ini. tampilan menarik.
+881,0,NEGATIF,0207bc62c01d99c204f77fa7249190b7c423313ae4252f2c24b818653d0157f6,neg_0004,"makanan ini tidak ada respon CS, menyesal beli."
+882,0,NEGATIF,c1d2a1ed2b6e83f09cfe8b79dde3f0a12802b8445363460828ff6ece4b15fa79,neg_0011,Banyak review negatif untuk makanan dan memang kualitas buruk.
+883,0,NEGATIF,da001c815f14a393bc79e0d37c8709895cee4e36666259b181c726d06df9cc75,neg_0008,"Sangat kecewa, minuman pelayanan lambat."
+884,0,NEGATIF,f2509674e1828c53971fc43ac4b1c4846d668136d838a4bc6b8a9389479cd30e,neg_0008,"Sangat kecewa, produk elektronik rusak saat sampai."
+885,0,NEGATIF,50ca6f1a06825b6f3155b4521ef2257403f6ee6f4a8fdb66cd5073e4143d00df,neg_0001,"makanan bahan terasa murahan, saya tidak puas."
+886,1,POSITIF,5fc3209098dbef5f746934cf38b27b28a1facfe77ca2799b31e95be14605a622,pos_0012,"Penjual produk elektronik profesional, mudah digunakan."
+887,1,POSITIF,7022ca356188849cb9aed30acd9010184122a08e4f1f5e6c325f33a50cba898a,pos_0006,Setelah pakai aplikasi ini saya merasa mantap. kualitas premium.
+888,0,NEGATIF,9773f9bc9637ecde60a646ecf32ceb87f8b7dc4b845fcd983ad0f05febf17125,neg_0013,"Pengiriman buku telat, susah digunakan."
+889,0,NEGATIF,beaf9dbc252ea74ecfbbcb37e16ddc88832d9346ad585ff3f02e884265610aca,neg_0008,"Sangat kecewa, minuman bahan terasa murahan."
+890,0,NEGATIF,5466b58da4dd5c4e3f66282b7bd79ac05937a99473386f6b8c501783ad0950e6,neg_0011,Banyak review negatif untuk layanan kurir dan memang bahan terasa murahan.
+891,0,NEGATIF,523cae91fdc7c480f2b0e63e08684a4a484856af668889463219b123f08d6f05,neg_0013,"Pengiriman peralatan rumah telat, pelayanan lambat."
+892,0,NEGATIF,58cd76d0e50ba4cfd88d5f1812205ef2dd3a2bb89e8dbe13d2ca4fc0d1e7c1c5,neg_0009,"Nilai mainan anak jauh di bawah ekspektasi, rusak saat sampai."
+893,0,NEGATIF,ff7d92bb090afc6bd8b5a2c29dbeb1290dec4e7e60add36fe78210f04cf673dc,neg_0004,"minuman ini pelayanan lambat, menyesal beli."
+894,0,NEGATIF,339ec02021b7550d8b357befd789d86d91efe8e0340901bb15679d9525a04bfd,neg_0004,"layanan kurir ini rusak saat sampai, menyesal beli."
+895,1,POSITIF,0540b9154df01b8d6ff08101cbc7efa9e5df577105e42a1ef65334b8d228da5c,pos_0008,"Puas banget, pakaian pelayanan ramah."
+896,1,POSITIF,eb3217451fe6a7a625a278bbc27f472abfd422161516aab382760c8cb5cb1a7e,pos_0007,Order mainan anak kedua kali karena pelayanan ramah.
+897,0,NEGATIF,135a9dee2f8671ff34bb23d0629ab325051ae4c04ff2b08006e8498f3b14fa62,neg_0012,"Penjual pakaian tidak responsif, pelayanan lambat."
+898,0,NEGATIF,9773f9bc9637ecde60a646ecf32ceb87f8b7dc4b845fcd983ad0f05febf17125,neg_0013,"Pengiriman buku telat, susah digunakan."
+899,1,POSITIF,7c90e1ffd0749d7908395bfe82d0c171a4f6c8ab7225675650b5fdbd0868121e,pos_0011,Banyak review positif untuk buku dan memang cepat dan aman.
+900,1,POSITIF,6fbc141a60f92ca2fa8d45f4caaa85bbf04a45fea85f12fecd815ab01ebb6fb5,pos_0013,"Pengiriman peralatan rumah cepat, harga terjangkau."
+901,0,NEGATIF,0cb88ae229c40d8d3b7bf4e0bdb89f4cf7911b9833600e438e591c7599a201ed,neg_0013,"Pengiriman perlengkapan olahraga telat, tidak sesuai foto."
+903,0,NEGATIF,11b43378e818dc53dad0d84babe8c0d9e21909d0023ddd718b25ae7ac6d65e57,neg_0013,"Pengiriman produk elektronik telat, bahan terasa murahan."
+904,1,POSITIF,7bb4939a6b83d7a4fc0d0c6e5cfd2cf95454bb32d6779e72cd1e3f4c066db51b,pos_0011,Banyak review positif untuk makanan dan memang memuaskan.
+905,1,POSITIF,bf5a8c1862bae8a0449f78490375d7ae7c44e0ac926e3f1760e5f72a1769b935,pos_0002,Pengalaman senang banget beli minuman. tampilan menarik.
+906,1,POSITIF,74587321242479c6c4d30bfaa5b3ca9cfe1bcbdd98f84335b0eb03bad05cfb4d,pos_0001,"mainan anak pelayanan ramah, saya senang."
+908,1,POSITIF,6e94451be9ace87fe51b1f04e5b1062b72eff5482d3ab03ac35ccae00d28da4b,pos_0003,Rekomendasi aplikasi ini karena kualitas premium.
+909,0,NEGATIF,4869c310c8b8e0b7fecff4336910bf645025c95ca1be755f7763f82edb08507e,neg_0013,"Pengiriman buku telat, pelayanan lambat."
+910,1,POSITIF,e388db62e6635bc32e1691e016abeae538518705cc59d91cd34f16e0b60178be,pos_0009,"Nilai mainan anak exceeded ekspektasi, kualitas premium."
+911,0,NEGATIF,8e73b8fee367f9a498a878180b28357229ee786e0ed1e203da4a1c766130e873,neg_0008,"Sangat kecewa, produk elektronik kualitas buruk."
+912,1,POSITIF,09c709dc35725cc89be87f75c41c13ca66f000318c3c2e3adc792a18cdcf9101,pos_0013,"Pengiriman produk elektronik cepat, memuaskan."
+913,0,NEGATIF,a300521bd570576c619b0a633f3f80612b0e3d76a7c3247bee5154d26abc5901,neg_0011,Banyak review negatif untuk aplikasi ini dan memang susah digunakan.
+915,1,POSITIF,d516b522f34747768f1fe9e876186620d093d0f267c8a88d8cb36f5c39e98a96,pos_0009,"Nilai produk elektronik exceeded ekspektasi, kualitas premium."
+917,0,NEGATIF,4c007309fe60315c57328b3544f9539b47ebbc6400b5dfb9d9b49f8ccc15660f,neg_0004,"layanan kurir ini kualitas buruk, menyesal beli."
+920,0,NEGATIF,310c680310dd48014a349c8204d29a18f1460a90e97cd99fc5718b816ff88d86,neg_0001,"layanan kurir tidak sesuai foto, saya tidak puas."
+921,1,POSITIF,ba3acd2f427fbceabb1d3a3fa1dfc04cf1e3abb15eaa66ff4b0e1c0878ffbe88,pos_0006,Setelah pakai pakaian saya merasa puas. luar biasa.
+922,1,POSITIF,ce3559b19b22dc6636c630964449fb0bf3502666f5cbd43ef948417c00b37c14,pos_0012,"Penjual pakaian profesional, luar biasa."
+923,0,NEGATIF,b23493d080f6bbc2222a78e344a2d9ab314a9f8e62cf856be6d9499294c9e54e,neg_0009,"Nilai aplikasi ini jauh di bawah ekspektasi, tidak ada respon CS."
+924,1,POSITIF,0cfaf889bc13f37908a48a098f1b2ed52505edfb3c4f3c5b96a812e7b413f3ed,pos_0003,Rekomendasi layanan kurir karena pengiriman tepat waktu.
+925,0,NEGATIF,4c007309fe60315c57328b3544f9539b47ebbc6400b5dfb9d9b49f8ccc15660f,neg_0004,"layanan kurir ini kualitas buruk, menyesal beli."
+926,1,POSITIF,0e46f3b8a184505c82a01440a9a5a4aeb526bf65f9a4ea5975d2d284e66b4ed6,pos_0001,"minuman cepat dan aman, saya puas."
+927,1,POSITIF,0b7f6c2946bd91d49dca5350667643baabed960e670db2ce36a0ad45d942a0f2,pos_0013,"Pengiriman peralatan rumah cepat, memuaskan."
+928,0,NEGATIF,a92c3c15aed76c1a36560f590dd6202410940a84440edbae22fb228637461836,neg_0003,Jangan beli aplikasi ini karena tidak sesuai foto.
+929,1,POSITIF,f077e3666775d2b1ca077191e31f026fca7bcadd99fe673228b647671829052b,pos_0007,Order pakaian kedua kali karena tampilan menarik.
+930,1,POSITIF,305a7898ccd559f3da1a0ea2ae3bf889c8f3d84b1d6c9417cdb04d00e0b344ea,pos_0008,"Puas banget, mainan anak pelayanan ramah."
+931,0,NEGATIF,a2daa2fed7392d5c2502ba8d35ec105b1b52954ced592f4943d838ebe631f410,neg_0006,Setelah pakai layanan kurir saya merasa tidak recommended. harga mahal tidak sepadan.
+932,1,POSITIF,87bdafec0da45906b6b2767044ef02948ed634e608ce4b6307884815fe925034,pos_0012,"Penjual aplikasi ini profesional, mudah digunakan."
+933,1,POSITIF,18a6f5a594d93ed7b032f22e977bab1ab269ea5daedaf7121ebfcc9eae392f60,pos_0001,"aplikasi ini mudah digunakan, saya senang banget."
+934,1,POSITIF,b1f5cef9c83e8bfd50eda46a30aaae90a4ae7fbc0c9306716cfb3aa6be0aa12a,pos_0009,"Nilai perlengkapan olahraga exceeded ekspektasi, luar biasa."
+935,0,NEGATIF,10c4ef64c18589da1afcb7b8678cecd350d8f7c70a8b125fc4d5eed6b177263d,neg_0003,Jangan beli buku karena tidak sesuai foto.
+936,0,NEGATIF,e3bf0167102ae96d620e772e6101e9369ed5d50d5b9d127c24a5ad1b3f714fb0,neg_0006,Setelah pakai minuman saya merasa gagal. rusak saat sampai.
+937,0,NEGATIF,e52602786813ef114a1d3611272bff9af17c2c29a4ca5ba6b837b6211d8d281e,neg_0012,"Penjual peralatan rumah tidak responsif, sangat mengecewakan."
+938,1,POSITIF,56375d2379e14eaa3193f0e549b0293b7e9cf9916d86e9adf8d0323067a2bb71,pos_0009,"Nilai perlengkapan olahraga exceeded ekspektasi, sangat bagus."
+939,1,POSITIF,f70b52aa7888ae3f2c3f5b3383d5ea581e1a4bf18be89864515cf602a040f15f,pos_0011,Banyak review positif untuk aplikasi ini dan memang sangat bagus.
+940,0,NEGATIF,a5e22d8dc8227ffd3a66f6b4287f1fffe141319b9ee0ec47ee7fb4c10f2c7647,neg_0010,"Baru pakai aplikasi ini, ternyata tidak sesuai foto."
+941,0,NEGATIF,f4a04a188d139a7404ee878c301d518db226a3583d356069d1afb81e6a54128c,neg_0004,"mainan anak ini harga mahal tidak sepadan, menyesal beli."
+942,0,NEGATIF,3d59971a78243346c27ac7beb71e553045303a1af53376b2823d74aecd943da7,neg_0008,"Sangat kecewa, minuman kualitas buruk."
+943,1,POSITIF,1db7abbefd0ccf2829c978c13bd0714ce2914d54a33faa970d4a2d0c77f353ee,pos_0008,"Puas banget, perlengkapan olahraga harga terjangkau."
+944,1,POSITIF,a6b72ccfb70884b005d22589b940bd7394c900821f30cf9533100692f00f4109,pos_0012,"Penjual makanan profesional, harga terjangkau."
+948,0,NEGATIF,d5a2a86fbc8b4f49a4a7707e29dc9e85ad24b4b26f029c8a54eb32853fc96669,neg_0004,"perlengkapan olahraga ini rusak saat sampai, menyesal beli."
+951,1,POSITIF,21994117f765385c59a4fe09bbd5c8ac98bd20efcf3f718ef472db39995c4888,pos_0006,Setelah pakai aplikasi ini saya merasa senang banget. harga terjangkau.
+953,0,NEGATIF,8af1925ad602eb7c2fdf66242d59db4cf0324f0f8f8ca4b081432832fa409380,neg_0003,Jangan beli peralatan rumah karena susah digunakan.
+955,1,POSITIF,46d2531d3b5ac3b74ac3f0ec4a484315d02cfde5d972a17bc4fcafc1a68508b7,pos_0001,"aplikasi ini memuaskan, saya mantap."
+956,1,POSITIF,458f83fd74d38e4290a7130ba5ecb525bd3d6c5b85baeca1c2de4a788774667f,pos_0013,"Pengiriman buku cepat, memuaskan."
+957,1,POSITIF,44da4688e5aac4adc7d5488be5bd0393dcf88c874a37ca66b8800baedb1e3b02,pos_0007,Order layanan kurir kedua kali karena harga terjangkau.
+958,0,NEGATIF,04db5acd6a12aef1b717c7b4f36e2284438668dd85fddd5776f410fe821991f1,neg_0009,"Nilai layanan kurir jauh di bawah ekspektasi, susah digunakan."
+959,0,NEGATIF,47a806ab2b144b8776b5e9e4f72e37fd74d1717c9cb7863c338c5258c4655a54,neg_0002,Pengalaman gagal beli makanan. bahan terasa murahan.
+960,1,POSITIF,34c6040424a676c8739fde07f9af1137b1d24deaefb005080dbe6fef2c901864,pos_0012,"Penjual produk elektronik profesional, pengiriman tepat waktu."
+962,0,NEGATIF,6766994ed6e71c1b6e45cfcdc3f69766ff2f85048979fb824f2300aeaafb5d92,neg_0007,Order pakaian kedua kali tapi pelayanan lambat.
+963,1,POSITIF,2b03d48cd78b380ea5d700d9c6c32281131100dc63026cf1278d675f2fecd4ff,pos_0005,Terima kasih layanan kurir harga terjangkau.
+964,0,NEGATIF,67125e7c88981fcce816bee0819e711364acff7b04071d0233d96e910a0dbe5a,neg_0003,Jangan beli pakaian karena rusak saat sampai.
+965,0,NEGATIF,f7609b5ef2171e55e448e5a92fa164e1d37f3c5898c5d22d7c13414ccd58b958,neg_0008,"Sangat kecewa, produk elektronik sangat mengecewakan."
+966,1,POSITIF,6e94451be9ace87fe51b1f04e5b1062b72eff5482d3ab03ac35ccae00d28da4b,pos_0003,Rekomendasi aplikasi ini karena kualitas premium.
+967,1,POSITIF,ce128d7e4b53291cfae13b0e424c004c09626ab9db79b2c8a4f637275160864e,pos_0006,Setelah pakai pakaian saya merasa senang banget. tampilan menarik.
+968,1,POSITIF,edea901a634938469735415533a666dcb361235052f316f1e23c95c7f6cc590c,pos_0008,"Puas banget, buku pelayanan ramah."
+969,1,POSITIF,cba4bc39f3b14a10a43d6716777ccdc5c4c88f0728e31256fa4cd9370fff6ae1,pos_0000,Saya mantap dengan pakaian. pengiriman tepat waktu.
+970,1,POSITIF,e95ba6fbe313af10795ce6b8bd8fa629ba26edf735c0702e72a6f9af8edda516,pos_0005,Terima kasih layanan kurir memuaskan.
+971,1,POSITIF,f4f8a3bb6a0c01112a32322df311a77ca85da97d283ea859307035434bcbd58b,pos_0009,"Nilai pakaian exceeded ekspektasi, luar biasa."
+972,0,NEGATIF,a74d359c5f6acb58e29c6c43ccd751b4607de4f477b34e17a4ce86a84f3eb759,neg_0010,"Baru pakai buku, ternyata sangat mengecewakan."
+973,0,NEGATIF,a3b8fe6dd9777e905463a1d2f3ec04b1c8e0a0b70f094d0a590db1bbcbdac10f,neg_0001,"peralatan rumah pelayanan lambat, saya tidak recommended."
+974,0,NEGATIF,8455bd0889199869bf61e21590639455269feca7ebee3d6d1770dbfe54268de3,neg_0007,Order produk elektronik kedua kali tapi tidak ada respon CS.
+975,1,POSITIF,6cd9d43e5e6bb074e560c665779289a7008089583a7327f77e668e71943038de,pos_0005,Terima kasih peralatan rumah kualitas premium.
+976,0,NEGATIF,013b9049f86e436cb735aff349747032307d1b36fb3f0aab42a1f14cc0eec233,neg_0002,Pengalaman kecewa beli peralatan rumah. rusak saat sampai.
+977,0,NEGATIF,2d3efeea146d3f37f6b686e2a99a949ffccff916911608bbc63797a43b830718,neg_0009,"Nilai makanan jauh di bawah ekspektasi, bahan terasa murahan."
+978,1,POSITIF,992896cd22baec083a54e5bc9711a7974427d2fe23ff3cf3e224f473a79b4f9c,pos_0001,"produk elektronik harga terjangkau, saya senang."
+979,1,POSITIF,8bbc2856cc42aa396fb9d40c697d8d85567e3c876ca6a811b77cf7c9ec6cdbfa,pos_0001,"pakaian pelayanan ramah, saya senang banget."
+980,0,NEGATIF,7a49f60f358fa47cdf9c1482b027d0587b5d38387acd40ebf9e7dfb96fb73cb1,neg_0003,Jangan beli makanan karena pengiriman terlambat.
+982,0,NEGATIF,bb78b357f84301e13cac6aef263dd222e487d302b2f03055eec51255c37b2132,neg_0007,Order mainan anak kedua kali tapi sangat mengecewakan.
+984,1,POSITIF,c3fffc8254ee8bf7d9024c9d4c2eef601476779790a2d9d07df7a07f7d3290a4,pos_0007,Order produk elektronik kedua kali karena mudah digunakan.
+985,0,NEGATIF,2e63088b465e2d6b53c556074ced7a54eec0b93db1a9f4e9dab9c748c51764c0,neg_0001,"produk elektronik pengiriman terlambat, saya tidak recommended."
+986,0,NEGATIF,9e8d7c7fb533c53500b4cea5da2d5e4dc241209d4c2b41b0f7dfd2eb6e8f64a8,neg_0001,"peralatan rumah pengiriman terlambat, saya gagal."
+987,1,POSITIF,e1c555a56e6c8272f503f5c45757486f544410af788e70851a1a94461709c63d,pos_0002,Pengalaman puas beli mainan anak. harga terjangkau.
+988,1,POSITIF,2fe1cd86226f0c1ab33dfe9b1d1209000c962db5fd8f65a935b3b5fcb334616b,pos_0011,Banyak review positif untuk perlengkapan olahraga dan memang pelayanan ramah.
+989,0,NEGATIF,1496b8227ffe0363bb38ac8058a6d36448da5042a4e7b160e3705b248de4adf0,neg_0013,"Pengiriman pakaian telat, sangat mengecewakan."
+990,0,NEGATIF,2082d416ccae36bedb891de901db4695531b9a39ca6eaa1b925d9f94d49093ab,neg_0001,"makanan susah digunakan, saya menyesal."
+991,1,POSITIF,7afc8a2fed973813f7cbec88de740d145332dfa499ef5e952b5ee8caef53caf4,pos_0011,Banyak review positif untuk layanan kurir dan memang harga terjangkau.
+992,1,POSITIF,da97b632b525a382b1d3f9489c59e2d1d741717adfb1ac2d9297795185286d53,pos_0008,"Puas banget, mainan anak luar biasa."
+994,0,NEGATIF,a7e4b955040382d0a52d3b1f084990c39bf7307f241601b4da021098243c2a33,neg_0007,Order aplikasi ini kedua kali tapi tidak ada respon CS.
+995,0,NEGATIF,17aa454de5a2a575778c70badb23d6b975c1e6bc02300e4ee794788f41202df3,neg_0013,"Pengiriman minuman telat, bahan terasa murahan."
+996,1,POSITIF,fa1a9a210bf60cd48b0aff432f164a0e68b3fe1ff027bbef897292d5335a3bd4,pos_0012,"Penjual makanan profesional, mudah digunakan."
+998,1,POSITIF,e82769afb8486df96f5c2af1862d5cc45eee2dbbcface8e1fac3d8d7950c8d7a,pos_0006,Setelah pakai peralatan rumah saya merasa senang banget. pelayanan ramah.
+999,0,NEGATIF,517eebd7ffbbb6547dd8de600481a55b1ee289b3fbb6ac823c4256370ab5dd66,neg_0009,"Nilai mainan anak jauh di bawah ekspektasi, harga mahal tidak sepadan."
+1000,0,NEGATIF,35a17602f9a2965d24cf3fe1d81122b676efac0e7047a50c95bafe4fa18f1e81,neg_0003,Jangan beli makanan karena tidak ada respon CS.
+1001,0,NEGATIF,9ef69889d799b3773931758ac886ebeecbadace2455ff3ea3f35cd7e57bfb038,neg_0008,"Sangat kecewa, mainan anak susah digunakan."
+1002,1,POSITIF,a614ce41cdc12a52178e55d31b9f63f750c333ce6a1cd358b1aa8a2b3f694f9a,pos_0011,Banyak review positif untuk perlengkapan olahraga dan memang luar biasa.
+1004,1,POSITIF,0acaa062f2a03c9313b773266f523822afb412c3284cbef121ae7df6f6e21c63,pos_0003,Rekomendasi aplikasi ini karena memuaskan.
+1005,0,NEGATIF,32813ecfffdadec8750295cb263fb6f1b4f2d9f1ca5fb0a152cb581fa939c6e3,neg_0003,Jangan beli perlengkapan olahraga karena harga mahal tidak sepadan.
+1006,0,NEGATIF,418a4d7866bbd355ad9f33864f75151fa792da6f458f57d82b4f75fb5e46fc5e,neg_0012,"Penjual perlengkapan olahraga tidak responsif, kualitas buruk."
+1007,0,NEGATIF,c62709d7e7113c902ba87b559aef809d25e6941999504d5b6fa11fcbc2ccc694,neg_0010,"Baru pakai mainan anak, ternyata pengiriman terlambat."
+1008,0,NEGATIF,75004afc63adcc6bc13c2b67aa0fd88eb9bc3c5e7ed015e511d62b26b2a561e9,neg_0006,Setelah pakai buku saya merasa tidak puas. pengiriman terlambat.
+1009,1,POSITIF,54372a02fac8f93966f5b17b9c52cc6ddae57d9683bcdce14753354bb61c5dd5,pos_0009,"Nilai pakaian exceeded ekspektasi, tampilan menarik."
+1010,1,POSITIF,ef3bdfe19e2ec0515ed2b9ac2ec42a35633a908d41bef888279feda9d0201cea,pos_0011,Banyak review positif untuk produk elektronik dan memang pengiriman tepat waktu.
+1011,1,POSITIF,387eb0c00cc9ea6462000a9e93267473c4c8eb97eb9a16df583bb1eb8d84a0b4,pos_0012,"Penjual perlengkapan olahraga profesional, luar biasa."
+1013,0,NEGATIF,d2baf9dbe0b3c93964da96d7f362d633200a31a626f11e135649a3675bc15a23,neg_0004,"minuman ini harga mahal tidak sepadan, menyesal beli."
+1014,1,POSITIF,897c6659f0566bce0ee0f8c83ef34c41a73028b0c1c9be3115f8f76755e2be4a,pos_0013,"Pengiriman minuman cepat, cepat dan aman."
+1015,0,NEGATIF,824306afb384a7d379a308d5a6084122229396719e7f557a96cef2721d1a8afe,neg_0013,"Pengiriman perlengkapan olahraga telat, rusak saat sampai."
+1016,1,POSITIF,22d7d1a89991b2e08c67eff345f91d1a64073ec5294006f857a93a7b251761cd,pos_0000,Saya puas dengan mainan anak. tampilan menarik.
+1017,1,POSITIF,91d4482a394c7e86c0cb44f7d28c2ef99c3e12fe348db8645ba3c7c68339b9dd,pos_0012,"Penjual mainan anak profesional, luar biasa."
+1018,1,POSITIF,f02f1ea2eb4706a9010a9d3852351d8b5363cdd551072708926db7702a31ca06,pos_0011,Banyak review positif untuk minuman dan memang tampilan menarik.
+1020,1,POSITIF,f1e453e4a837dd22fcb71a3d167efcb9cdfd072c9411a88fc8a4da1e60474871,pos_0005,Terima kasih buku luar biasa.
+1021,0,NEGATIF,253b7c6e3cc55d8a2a1e1cec1fcfc3601be26bdcaee6143fcc798f8a218acdea,neg_0011,Banyak review negatif untuk layanan kurir dan memang pelayanan lambat.
+1022,1,POSITIF,dd9d97ba8eea7253d2028928cfb3d76a9de2079f904c98af643a0a461176c1f8,pos_0006,Setelah pakai produk elektronik saya merasa senang banget. pengiriman tepat waktu.
+1023,1,POSITIF,c4acf5b9b4764bd3175bfb23a4ba0d632b1453cf008ce84002e098df5d6eb3a2,pos_0003,Rekomendasi aplikasi ini karena harga terjangkau.
+1024,0,NEGATIF,2911553beae7ccb1c91e47ccb4cd79f65a4690cd85d78b97a9b3d84d67d6185b,neg_0011,Banyak review negatif untuk perlengkapan olahraga dan memang sangat mengecewakan.
+1025,1,POSITIF,e89bb2db56219767e0da2eae6ab0b0921c22baff3bf44a0b91b9499289eaf91c,pos_0003,Rekomendasi mainan anak karena pengiriman tepat waktu.
+1026,0,NEGATIF,97077d9ed1e088ef1c75c7c4e17dcb613a3835938d2e31d16521b067f997d611,neg_0010,"Baru pakai peralatan rumah, ternyata pengiriman terlambat."
+1027,0,NEGATIF,62782dfd6cf12a6df0b45a690f66c205f6b3d649d44b2be8a7a9119fa733ad27,neg_0006,Setelah pakai layanan kurir saya merasa gagal. sangat mengecewakan.
+1028,0,NEGATIF,f0492ef09c32f0d770fc13866fbd92f1462d75c360da4d04abcaa26ec3c6e39c,neg_0004,"perlengkapan olahraga ini kualitas buruk, menyesal beli."
+1029,1,POSITIF,9af1581f118f1aee11766f8c99334563cdc54d012795f2b950315a020fd4009a,pos_0012,"Penjual perlengkapan olahraga profesional, cepat dan aman."
+1030,1,POSITIF,294a30ab69cc0a01778fa98701f6d22dae169716aaa74186cdc827b059bd7224,pos_0009,"Nilai aplikasi ini exceeded ekspektasi, memuaskan."
+1032,0,NEGATIF,0f747a100043aecb878005cbf79d442c6868e4ce35c9ee2f3a729494e15cfda6,neg_0008,"Sangat kecewa, peralatan rumah susah digunakan."
+1033,0,NEGATIF,a8d220cdc2415e90e6d75ea4a4dfcc3940119bd629a4dbff89b23e66a989eeab,neg_0001,"pakaian rusak saat sampai, saya tidak puas."
+1034,1,POSITIF,a95930c254439ac1d467b0abefbfc374dfe9f8a56ef783f1dba1644cc46e15a9,pos_0005,Terima kasih peralatan rumah pelayanan ramah.
+1036,1,POSITIF,7e43c208c86daab643f0639c13736902168662955555cdebd68abd1c3e88668a,pos_0003,Rekomendasi perlengkapan olahraga karena luar biasa.
+1037,0,NEGATIF,fe9f889968592bce4aa140a22175c1848eda8b861c57bc7e2e6a13b14b417b5e,neg_0009,"Nilai aplikasi ini jauh di bawah ekspektasi, susah digunakan."
+1038,1,POSITIF,19543689c3220e4ca008eaf324bbf9561e8130fc113e09e58821765d1640fd01,pos_0009,"Nilai buku exceeded ekspektasi, tampilan menarik."
+1041,1,POSITIF,b227ddb5df4e93f00ee57fb55e641c27f04040ea5bdd55a4bd682bf5cd44f1f2,pos_0000,Saya senang banget dengan makanan. pelayanan ramah.
+1043,1,POSITIF,4a406904c7474c46a58e835a809f7a03069ee49ed5cc669d00e387888c28f9d4,pos_0005,Terima kasih pakaian harga terjangkau.
+1044,0,NEGATIF,967a755a098b1581b7d64aec80788dc21b67c6c953312667f49da364db3748cd,neg_0012,"Penjual minuman tidak responsif, tidak sesuai foto."
+1045,0,NEGATIF,3d34be3f9192aa6a3ae346133cd8b244cd02bfa7ee289768e5016a78b58972fd,neg_0010,"Baru pakai mainan anak, ternyata bahan terasa murahan."
+1046,1,POSITIF,f4bf891cf2731dc1486908428fbe351cb2dbca6a1715bba3bd9ea40ef9220b22,pos_0001,"buku sangat bagus, saya puas."
+1047,0,NEGATIF,381dc7028aad3a0ee80cdc4c7abfb7b991facc2209914ec4ae4adb43eb38ee42,neg_0010,"Baru pakai perlengkapan olahraga, ternyata kualitas buruk."
+1048,1,POSITIF,e0b61d116ff297d3d72eebceb875fef26d675e377dd52b4be05fda0e36f00f41,pos_0007,Order mainan anak kedua kali karena tampilan menarik.
+1049,0,NEGATIF,62aae800e5e6db778851c37d47c7fa5521f5bf6940b0728239a8d8ea5b4c22ab,neg_0003,Jangan beli buku karena kualitas buruk.
+1050,0,NEGATIF,9b4ca8f9ab76c5440ec3c0a8d784c71d59e9e84bf2fc0468c3d636dc7a243134,neg_0004,"pakaian ini pengiriman terlambat, menyesal beli."
+1051,1,POSITIF,c172f53699aeb192066f56bdb1b4ac9bd6197931f2973a6ce484fbb49a382a7d,pos_0007,Order layanan kurir kedua kali karena mudah digunakan.
+1052,0,NEGATIF,a8f649d0042bd87aaa4040e738f5e465c38327e04317099832ee1b3ba45c7c3b,neg_0010,"Baru pakai layanan kurir, ternyata tidak sesuai foto."
+1053,1,POSITIF,c67dadfecb31f8325e62c529ea1bd0847d4b81196f8fc04940af90214af8be08,pos_0011,Banyak review positif untuk pakaian dan memang memuaskan.
+1054,1,POSITIF,1228a92faf012609caedb1f0fc9d59552b62e42251397b3e899ca7968c9f234e,pos_0002,Pengalaman senang banget beli makanan. memuaskan.
+1056,1,POSITIF,54372a02fac8f93966f5b17b9c52cc6ddae57d9683bcdce14753354bb61c5dd5,pos_0009,"Nilai pakaian exceeded ekspektasi, tampilan menarik."
+1057,0,NEGATIF,9792f5df0a5506098392d01f77eddfb289cb5182b6f544efc4be3c2099464c9e,neg_0004,"perlengkapan olahraga ini susah digunakan, menyesal beli."
+1058,0,NEGATIF,2037ffde75874dd7c5f9fe9868581fe1d84ae40841444211a6261095cca023d0,neg_0012,"Penjual makanan tidak responsif, pelayanan lambat."
+1060,1,POSITIF,ccfce454c36d03abda241854a3c0ff482607553f6064fe7a2e658898296984ee,pos_0001,"minuman memuaskan, saya mantap."
+1061,1,POSITIF,9eb76ba9f175325390c5917aa16b0b3974eeede9342c431affc7ad53218b8f20,pos_0008,"Puas banget, layanan kurir mudah digunakan."
+1063,1,POSITIF,ead9b55eee7f7a84d05108ec85455b594e4dbc811e8c1d4c5dcb1345656d23b3,pos_0011,Banyak review positif untuk aplikasi ini dan memang pengiriman tepat waktu.
+1065,1,POSITIF,60d6c8df82ac1403f1ffb6674d8b182ac08fb7e12e6165bd36b44522e5126bf4,pos_0013,"Pengiriman layanan kurir cepat, tampilan menarik."
+1066,0,NEGATIF,3d320e87aca4e570acc771b8be0a1c76d35aab84dbcf06901baf9c234ac965f3,neg_0011,Banyak review negatif untuk peralatan rumah dan memang harga mahal tidak sepadan.
+1067,0,NEGATIF,b00e5e2f4632822c5d30d8be6baf3af751c12fc3b92cc58e15c9ef5ba58a571a,neg_0011,Banyak review negatif untuk makanan dan memang sangat mengecewakan.
+1068,0,NEGATIF,cb4bbde442bc78504936c20faf23e97d8b74b6728d46474f7e8542a5ab319417,neg_0001,"layanan kurir bahan terasa murahan, saya menyesal."
+1069,1,POSITIF,6c771468f65575398900b0a09de273f9300a1fe478f754cb3f78fcc10f279f8f,pos_0006,Setelah pakai peralatan rumah saya merasa puas. cepat dan aman.
+1070,1,POSITIF,18cbbceacc71afd2ef81775a80fbbde6a311335a0e23607094ee50c0a1be7d28,pos_0013,"Pengiriman minuman cepat, pengiriman tepat waktu."
+1071,1,POSITIF,a8ea4d04bdf340d31607474c32f72bfd191fa09f62ebcbaff646edaf72ef0cd5,pos_0011,Banyak review positif untuk pakaian dan memang kualitas premium.
+1072,1,POSITIF,dea4bafc819235d1e7372b077cda9ffcd91237cfea25bd18bade2f79f9222b75,pos_0012,"Penjual minuman profesional, sangat bagus."
+1074,0,NEGATIF,123bf1903a0a552433fac5c9c891f5fe4177ab28e0f8957533869cb04a35363d,neg_0002,Pengalaman kecewa beli mainan anak. pengiriman terlambat.
+1075,0,NEGATIF,b50746f29bdffe72e2ace24c1991f6becd08887e441128ac2a6f9c53eed28ecf,neg_0002,Pengalaman kecewa beli produk elektronik. susah digunakan.
+1077,1,POSITIF,7c6959b4088eaf6d1045c7d93dc96483f1e9643c5d27e16be5b0f63b2335c26d,pos_0005,Terima kasih buku harga terjangkau.
+1078,1,POSITIF,c2e739f5a195ed75a54bc41157aefb51bfa6f389df9be2e89f47ddfe36772cca,pos_0000,Saya recommended dengan mainan anak. pengiriman tepat waktu.
+1079,1,POSITIF,55c9eb194cbc0e647e70f288fce2db2deb5bfeb7576ce2ec03fe35719e8759b4,pos_0001,"makanan pengiriman tepat waktu, saya puas."
+1080,0,NEGATIF,6828a2c43b1c7b5ac56aa76bb9ba79ed11c78b883e24501b28188acb232ee4a8,neg_0002,Pengalaman gagal beli aplikasi ini. harga mahal tidak sepadan.
+1081,0,NEGATIF,797b7bbed6a68f2b077525a53d1311f8649d480d958c1b14fb548fc0538900e7,neg_0003,Jangan beli minuman karena bahan terasa murahan.
+1082,0,NEGATIF,99d22e5c89b5465fe7842ee69ed1aac6f854c99e868c0072f5fd2dd906165bfb,neg_0003,Jangan beli minuman karena tidak sesuai foto.
+1083,1,POSITIF,78eac4206629c425e2e034cd355679a2c03d16063d4d41d6ec634e9fbdd0ada2,pos_0013,"Pengiriman mainan anak cepat, sangat bagus."
+1084,1,POSITIF,665633aaeda805af4d14666967e8c44122a982296000d1d6b5dc9ca372994b8a,pos_0006,Setelah pakai layanan kurir saya merasa recommended. harga terjangkau.
+1086,0,NEGATIF,97a59dec0b6b06818bf403c6f4c166c06d94ad9797f306295b45ed3b36394b9d,neg_0002,Pengalaman menyesal beli layanan kurir. kualitas buruk.
+1087,1,POSITIF,b94f082ff65510c45f20353fa165aa134dfb03dd687b75558e9ab4d0a8e9096d,pos_0006,Setelah pakai produk elektronik saya merasa recommended. tampilan menarik.
+1088,1,POSITIF,d0ece0e69c71f34dc84f580cabc5cea3b8a5a3370b009117eedd746a8b0f20b7,pos_0002,Pengalaman recommended beli produk elektronik. cepat dan aman.
+1089,0,NEGATIF,021743ffb79cb2424acbe571d9a982216ae562afdb8966ce4ed9384eef2ce9b8,neg_0003,Jangan beli layanan kurir karena pelayanan lambat.
+1090,0,NEGATIF,fda1f6816d84386167e0c43e71fdfc17c768cefa92e54b37b21837c9291ad91f,neg_0012,"Penjual produk elektronik tidak responsif, pengiriman terlambat."
+1092,1,POSITIF,c614e83245064ca316e42d2f728aeb6e8f0d1c1f187dd6f84f52c38e7cfd41ee,pos_0009,"Nilai buku exceeded ekspektasi, luar biasa."
+1093,0,NEGATIF,89a7d318bd3ed290321c1d77db1ada5d4c387ad4a19475c5e74085b9c23d8097,neg_0009,"Nilai peralatan rumah jauh di bawah ekspektasi, kualitas buruk."
+1094,1,POSITIF,b6aac5db15de58959e6c0be8d70a29a42a7ce60e6d39b44358c9958a1f5a65aa,pos_0013,"Pengiriman aplikasi ini cepat, mudah digunakan."
+1095,0,NEGATIF,2096ec1b81775537358df304b5c17ed9d18ee0812c1bdf1d5713980e66a104bf,neg_0004,"mainan anak ini rusak saat sampai, menyesal beli."
+1096,1,POSITIF,f3c9fe8b3a85b82495e63ac1a2e031c9295aa30e43eb5a574d489907b2cb322e,pos_0002,Pengalaman puas beli peralatan rumah. pelayanan ramah.
+1099,1,POSITIF,d54fe652a8605993f9dfca5c42fb29868aae3e3e3dd85cfce0af34b031d491ce,pos_0006,Setelah pakai pakaian saya merasa recommended. pengiriman tepat waktu.
+1100,0,NEGATIF,71bffba653f408825e0cd577fc8b75cc3d552a75d291a9ebbf3c52c76bb7789d,neg_0001,"minuman harga mahal tidak sepadan, saya kecewa."
+1101,0,NEGATIF,b7ff2ae3c200bc2be918bb6b02d5121fcce027da6e58bf214247104ecfd4b353,neg_0003,Jangan beli aplikasi ini karena harga mahal tidak sepadan.
+1103,1,POSITIF,ce3559b19b22dc6636c630964449fb0bf3502666f5cbd43ef948417c00b37c14,pos_0012,"Penjual pakaian profesional, luar biasa."
+1104,0,NEGATIF,8d5fe6b0ba872b4b7bad436475d9a713039191ea6db58a23804217324bb84325,neg_0009,"Nilai pakaian jauh di bawah ekspektasi, harga mahal tidak sepadan."
+1105,0,NEGATIF,972d49879a06c9bfe8b5c01d8c94d77a181ee7b9463dee1fd14a90fca031428b,neg_0012,"Penjual minuman tidak responsif, sangat mengecewakan."
+1106,0,NEGATIF,a2359965bff29ea4b48cc4bb1d5924165c9a94d850af9959e7ea1bd1370d2e76,neg_0002,Pengalaman gagal beli makanan. harga mahal tidak sepadan.
+1107,1,POSITIF,a94838213bdfadad0b3e7aa284bc4ae0a2a6d95e8a6b5db200f39365bbcdea6f,pos_0001,"perlengkapan olahraga pelayanan ramah, saya mantap."
+1108,0,NEGATIF,ee851190cfe2668e3188baa6acc21c75a5d922aee303f3f5a69e24eef92a21e7,neg_0010,"Baru pakai minuman, ternyata pelayanan lambat."
+1111,1,POSITIF,2781be5f3b9f3522071da4d924ca0a9e65dfd4414098cb84c9f943d088217b3c,pos_0003,Rekomendasi pakaian karena sangat bagus.
+1112,0,NEGATIF,1860fa5dcf4e4578a34bf3ad560988822ec7ecd21521391b62a57265f9506746,neg_0011,Banyak review negatif untuk aplikasi ini dan memang kualitas buruk.
+1113,0,NEGATIF,f97310ac22c63a7d13339932e6a942787622db37b345b2c74fbe44bf4369051e,neg_0004,"peralatan rumah ini kualitas buruk, menyesal beli."
+1114,1,POSITIF,6b10554f53941fab8087694c84de1a9c88553e581aff7d364d543a8df807e6b2,pos_0005,Terima kasih makanan pengiriman tepat waktu.
+1115,0,NEGATIF,cdd689de133a7ec2105d7c93c742a743f82e8f9f4d057167b0ef8ca99aab06e2,neg_0006,Setelah pakai aplikasi ini saya merasa tidak puas. harga mahal tidak sepadan.
+1117,0,NEGATIF,1475a0ca91d3b7ca27fff447ea6d689fbd39c2f03111d23426468983510d5b17,neg_0006,Setelah pakai layanan kurir saya merasa tidak recommended. kualitas buruk.
+1118,0,NEGATIF,5f89555241ba215abab53be64ee84498c8c16b84da6374b52a34c752433c4334,neg_0002,Pengalaman kecewa beli makanan. pelayanan lambat.
+1120,0,NEGATIF,ddf0dffa832e06c1953475bc9ea1c729591ecac6e99c43b3364aded0bdcc487e,neg_0011,Banyak review negatif untuk mainan anak dan memang sangat mengecewakan.
+1122,0,NEGATIF,d36382681e45be219b1b80e14fed3df925784420621accba83a289819fb6c244,neg_0009,"Nilai produk elektronik jauh di bawah ekspektasi, sangat mengecewakan."
+1123,0,NEGATIF,2fa87ba2ae735c2c535c36bddc28e079c268a45cb545df38a252ef9a5cb90e5d,neg_0002,Pengalaman menyesal beli mainan anak. pelayanan lambat.
+1125,0,NEGATIF,4734ea2d9c64746671d315be6bc49dc953ce507dd92e328541152eded12ef7f4,neg_0006,Setelah pakai aplikasi ini saya merasa kecewa. pelayanan lambat.
+1126,0,NEGATIF,165eac3968bd3438c46ca55ca26f7329b34e9b052936d95e09ca097bc82c6996,neg_0008,"Sangat kecewa, layanan kurir tidak sesuai foto."
+1127,0,NEGATIF,fda1f6816d84386167e0c43e71fdfc17c768cefa92e54b37b21837c9291ad91f,neg_0012,"Penjual produk elektronik tidak responsif, pengiriman terlambat."
+1128,1,POSITIF,d3fbb197895120921184b02571ecdf00c09e8e1fd96be72dc1a4e410b8b1c145,pos_0002,Pengalaman recommended beli peralatan rumah. tampilan menarik.
+1130,0,NEGATIF,d2f851346e112f88ee0e747c9c1af9df73ddc55320468596508e2cae317232cf,neg_0012,"Penjual makanan tidak responsif, sangat mengecewakan."
+1133,0,NEGATIF,3162e68b64821017173bfef3e52eae1ecde60fcc93d02a5df1d82c66f09cbada,neg_0008,"Sangat kecewa, aplikasi ini pelayanan lambat."
+1134,0,NEGATIF,b0f24fedba731c38b61a46703ef9d3e4b928fe2a49e021b12922171e093e3bb1,neg_0003,Jangan beli peralatan rumah karena bahan terasa murahan.
+1135,0,NEGATIF,914da7c6a256db20bf9694e9f3657979e4d4e34c57d8186f8baa8e22c517cba5,neg_0004,"layanan kurir ini susah digunakan, menyesal beli."
+1136,1,POSITIF,881a1416ec99a865a2fcb8ab80ebde2837833e5be696a8de7cb6880bac7f229f,pos_0006,Setelah pakai aplikasi ini saya merasa puas. harga terjangkau.
+1137,1,POSITIF,e36706bb41138d53d3d0a93dcdcc2c471cd2a362a84a523c87389121abc52cc0,pos_0003,Rekomendasi perlengkapan olahraga karena sangat bagus.
+1138,1,POSITIF,47f0162f36a492a4b6f27746afd4268f8b17d6efdc2b4319711971cfd960f0c4,pos_0011,Banyak review positif untuk peralatan rumah dan memang luar biasa.
+1139,0,NEGATIF,eb22d7e57d2b1fe89cea8ed80dc75d6879b8939436bcf9b0f6ec88266465ba55,neg_0006,Setelah pakai peralatan rumah saya merasa gagal. tidak sesuai foto.
+1140,0,NEGATIF,85b4a0d0ecf0508f3cc91c366518cfc306e3b98771384d03872365ecb3718570,neg_0013,"Pengiriman makanan telat, rusak saat sampai."
+1142,1,POSITIF,0b7f6c2946bd91d49dca5350667643baabed960e670db2ce36a0ad45d942a0f2,pos_0013,"Pengiriman peralatan rumah cepat, memuaskan."
+1143,0,NEGATIF,68986ecff59390e6d8453dbabf2b1e2c34ec1fcb833b48a742b45c64cc8de61c,neg_0006,Setelah pakai mainan anak saya merasa menyesal. pengiriman terlambat.
+1145,1,POSITIF,64b1ea15a8e7a69ad1c345a976085a425fd0756ba1790ae4665e64f0395e1a90,pos_0001,"peralatan rumah kualitas premium, saya senang banget."
+1146,1,POSITIF,3203575bfe25b0efba091660d1f0cad980fb1590b6eaf5ffda6a27234af06c7b,pos_0009,"Nilai buku exceeded ekspektasi, pelayanan ramah."
+1147,1,POSITIF,28e8e52a66a722d4c0645c6c98cc78106fc6e4f06d1c9c24321f9d292de38176,pos_0003,Rekomendasi pakaian karena harga terjangkau.
+1149,0,NEGATIF,b774efb6f21bae0d92ce9a29d8ea0156bb470cdddfc09e1f92ad33465aa35fa9,neg_0009,"Nilai minuman jauh di bawah ekspektasi, kualitas buruk."
+1151,0,NEGATIF,b1e38b3960f63c4ab1eebd4671ff0f9de32d438eede6ec292e0b39396fe19b80,neg_0009,"Nilai makanan jauh di bawah ekspektasi, kualitas buruk."
+1153,0,NEGATIF,a66dc83a85d3564bce6406db1da90faba49bd83214495a7b04d99e2aaf338238,neg_0011,Banyak review negatif untuk aplikasi ini dan memang harga mahal tidak sepadan.
+1154,1,POSITIF,f0ca98da2ed1cef58428caa83d5a9cd7ca97d83ceb0a24aa66a33409e4bea93c,pos_0009,"Nilai aplikasi ini exceeded ekspektasi, harga terjangkau."
+1155,0,NEGATIF,675e465a9fe314c4862137d00b2d3ae4d2492ad14106629db0de095d9b2d72da,neg_0002,Pengalaman tidak puas beli buku. rusak saat sampai.
+1157,1,POSITIF,54423e7a2db7e3edc8db7959635a4d934b6993613cd7fad1dc0a373b4752f2a2,pos_0008,"Puas banget, perlengkapan olahraga mudah digunakan."
+1159,0,NEGATIF,0d7ebbe00ef96f1b950af472a2c12a084c83a8cd5c607f90d68e224081aae972,neg_0002,Pengalaman kecewa beli minuman. pengiriman terlambat.
+1160,1,POSITIF,1e40b7824a42a3293d8143dac2fa20859e1ef4953fbcb912c02b62d300a4a69f,pos_0006,Setelah pakai perlengkapan olahraga saya merasa senang. harga terjangkau.
+1162,0,NEGATIF,05810fd7497dc48e3105f1950e5161e7a4032694433ab61815899e688d9ec639,neg_0012,"Penjual aplikasi ini tidak responsif, tidak ada respon CS."
+1163,1,POSITIF,8ccfa37dec27793eec6e99c44d276f48823957a91ffa24c04b4dd68bbd68e8dd,pos_0013,"Pengiriman aplikasi ini cepat, harga terjangkau."
+1165,1,POSITIF,5d4d644d957b2caa9b19220ffbd68cb248143e191fc6f725a8e02dca4e29a7b1,pos_0012,"Penjual produk elektronik profesional, kualitas premium."
+1166,1,POSITIF,5abae00465ceb6974b0f657c1240f263924225bcf12f832b848a1e20dd68bcbe,pos_0003,Rekomendasi minuman karena cepat dan aman.
+1167,1,POSITIF,9d0867f7f5b20992cdf8e94dc14ae7b5ac5d72c4d294309dcad50e0715c7745d,pos_0008,"Puas banget, aplikasi ini pelayanan ramah."
+1168,0,NEGATIF,a57a35539ce60ce1ed5dcf8f29db8e3029770ee898bc9899c1a2cb769f57f113,neg_0008,"Sangat kecewa, layanan kurir tidak ada respon CS."
+1171,0,NEGATIF,6b9e3b9d1047efb255aa8ee1166c212504dde1efc2166a8a4901d82da0600e06,neg_0011,Banyak review negatif untuk perlengkapan olahraga dan memang tidak sesuai foto.
+1172,0,NEGATIF,566732f02a571b59d08347ed425c3fc2383f662211d0951a63b74b7184f6fd36,neg_0011,Banyak review negatif untuk minuman dan memang sangat mengecewakan.
+1173,1,POSITIF,48794a5c72fbc7d799399e631375db1d67799bb97f7f73d2f80e135d01555cb0,pos_0002,Pengalaman mantap beli minuman. pengiriman tepat waktu.
+1175,0,NEGATIF,52a45a0bdd341b62b18b778e6226c9d40b2f53d03e14526b32ecbffb1fdd5187,neg_0007,Order buku kedua kali tapi kualitas buruk.
+1176,0,NEGATIF,4a81268b3b5b0d97ac944b848c52f92ff2d789c1ebfb6bc2b8f49cde033c3586,neg_0007,Order perlengkapan olahraga kedua kali tapi kualitas buruk.
+1177,0,NEGATIF,8e601fa59682cdb96b444659b323d5ef69cb543040771cf138b29fee9e9db287,neg_0002,Pengalaman menyesal beli peralatan rumah. tidak ada respon CS.
+1179,0,NEGATIF,3f9448328b78f5debc8ecc6349f979daa3e745f99e74156003f295d8c63f1fef,neg_0011,Banyak review negatif untuk mainan anak dan memang tidak ada respon CS.
+1180,0,NEGATIF,a93f4de0134b6a508f30a41e8fb94290290641c3911ff135098937df930a9e3a,neg_0001,"pakaian susah digunakan, saya tidak puas."
+1181,0,NEGATIF,c70dcab4ae56f11820afebe0d01699afa44026447f785b85342f79456422dfbc,neg_0008,"Sangat kecewa, buku pelayanan lambat."
+1183,0,NEGATIF,659289b4be92ff46504b8b3458494510928e223cb550f76b497851c999e59329,neg_0013,"Pengiriman layanan kurir telat, harga mahal tidak sepadan."
+1184,0,NEGATIF,8878d7fc15e3a5f858b4e45a076a3b6e3986af98a16a2b7b466a69346906034f,neg_0012,"Penjual minuman tidak responsif, pelayanan lambat."
+1185,0,NEGATIF,8a4f9c3cb21be2be48e92294c9469f602e2dd110e8497c6720e533fe14612580,neg_0011,Banyak review negatif untuk peralatan rumah dan memang kualitas buruk.
+1186,0,NEGATIF,3c933ef4525cbb2adbecbabef7bcd5771fd897cbde84867381092d5ec03dae0c,neg_0010,"Baru pakai mainan anak, ternyata kualitas buruk."
+1187,1,POSITIF,b8cc86bb52b993acdb5bf272341147e9acd499709bbb409db08a4fbec0406bb8,pos_0013,"Pengiriman buku cepat, pengiriman tepat waktu."
+1188,0,NEGATIF,adbca2971cea69aa9a7e3f4506d1ce475d216719994d494b8f2b1e1e35b565c4,neg_0012,"Penjual produk elektronik tidak responsif, kualitas buruk."
+1189,1,POSITIF,11a4a6d922bd5dcefc72b900e4f4e4d1ab6ae421b619372621b4989cf3c82512,pos_0002,Pengalaman mantap beli mainan anak. tampilan menarik.
+1190,0,NEGATIF,77fcb67d34871d377588d8d3a9a9f9f324a4244ba4aae9ac50526ca8c0b3c6ae,neg_0003,Jangan beli aplikasi ini karena kualitas buruk.
+1191,0,NEGATIF,0da3c203a05b025e93546ddbd7af3b541f7b308ca0dda49a6026a86c8c052e7a,neg_0001,"pakaian tidak sesuai foto, saya tidak puas."
+1193,1,POSITIF,c614e83245064ca316e42d2f728aeb6e8f0d1c1f187dd6f84f52c38e7cfd41ee,pos_0009,"Nilai buku exceeded ekspektasi, luar biasa."
+1194,1,POSITIF,b1494684c1681414dd55c7408c56374cc2426a260d0479cd4731760d0ff1ea5a,pos_0005,Terima kasih peralatan rumah pengiriman tepat waktu.
+1195,1,POSITIF,4339985dd5dbf398c6c40922be482e1756052b1c52a9a11b391a1e4fdc50926e,pos_0013,"Pengiriman peralatan rumah cepat, pengiriman tepat waktu."
+1197,0,NEGATIF,5b1895fca34f79ea1b6e755560f05e05d9d4f3f945c0c7e2265e2a47baa1246d,neg_0006,Setelah pakai aplikasi ini saya merasa menyesal. bahan terasa murahan.
+1198,0,NEGATIF,fa70dc93eafdce23b8be6a2f753412763811daf14183742cbaadb682183426e0,neg_0013,"Pengiriman minuman telat, sangat mengecewakan."
+1200,0,NEGATIF,c1bdeef3a6e4d1c51d938e5c26cc1516e246fa2d2047891875c49a544e05a896,neg_0003,Jangan beli pakaian karena kualitas buruk.

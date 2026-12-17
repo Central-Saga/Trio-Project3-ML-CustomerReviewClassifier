@@ -1,0 +1,8 @@
+# Python ML pipeline dependencies (pinned == untuk reproduktibilitas)
+# Install via: python -m venv ml-venv && ml-venv/bin/pip install -r requirements.txt
+numpy==2.5.5
+scikit-learn==1.10.0
+scipy==1.18.1
+onnx==1.23.2
+onnxruntime==1.32.0
+tokenizers==1.0.0

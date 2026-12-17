@@ -1,236 +1,221 @@
 # Customer Review Classification
 
-An Android application for classifying Indonesian customer reviews into positive and negative sentiment using IndoBERT and ONNX Runtime.
+Aplikasi Android untuk klasifikasi sentimen review pelanggan Indonesia (positif/negatif) menggunakan IndoBERT dan ONNX Runtime.
 
-The application performs model inference locally on the Android device after the application and model have been installed. No FastAPI prediction API is required for sentiment inference.
+Inferensi berjalan **lokal di perangkat Android** setelah aplikasi dan model di-install. Tidak butuh API FastAPI untuk prediksi sentimen.
 
-## Features
+---
 
-- Classifies customer reviews into positive or negative sentiment.
-- Displays the predicted sentiment and confidence score.
-- Uses an IndoBERT model exported to ONNX and quantized to INT8.
-- Runs sentiment inference locally on the Android device.
-- Displays prediction results through the application's analysis feature.
+## Fitur
 
-## Application Screenshots
+- Klasifikasi review pelanggan menjadi sentimen **Positif** atau **Negatif**.
+- Tampilkan sentimen prediksi dan **confidence score**.
+- Model IndoBERT diekspor ke ONNX dan dikwantisasi ke INT8.
+- Inferensi sentimen berjalan **lokal di perangkat Android**.
+- Hasil prediksi ditampilkan melalui fitur analisis aplikasi.
 
-### Positive Sentiment Prediction
+---
 
-![Positive sentiment prediction](docs/screenshots/02-positive-prediction.png)
+## Prasyarat
 
-### Negative Sentiment Prediction
+### Android (Build & Jalankan Aplikasi)
+- **Android Studio** (Koala 2024.1.1 atau lebih baru)
+- **Android SDK** API level 36 (compileSdk 36), minSdk 24
+- **JDK 17** (Gradle toolchain 17)
+- **Git** + **Git LFS** (untuk model IndoBERT 120 MB)
+  ```bash
+  git lfs install
+  git lfs pull
+  ```
+- Perangkat/emulator Android API 24+
 
-![Negative sentiment prediction](docs/screenshots/03-negative-prediction.png)
+### Python (Pipeline ML: data, latih, evaluasi, ekspor kontrak)
+- **Python 3.10+** (venv direkomendasikan)
+- Dependencies di `requirements.txt` (pinned `==`):
+  ```bash
+  python -m venv ml-venv
+  ml-venv/bin/pip install -r requirements.txt
+  ```
 
-## Technology Stack
+---
 
-- Kotlin and Android SDK
-- Android Studio
-- Gradle Kotlin DSL
-- IndoBERT
-- ONNX Runtime for Android
-- Git LFS for large model files
+## Build
 
-## Project Structure
+### Android (Gradle)
+```bash
+# Linux/macOS (dari root repo)
+cd android
+./gradlew assembleDebug
+
+# Windows PowerShell
+Set-Location android
+.\gradlew.bat assembleDebug
+```
+Output APK: `android/app/build/outputs/apk/debug/app-debug.apk`
+
+Install ke device/emulator:
+```bash
+./gradlew installDebug
+```
+
+### Python ML Pipeline (reproduksi kontrak `ml-contract/`)
+```bash
+# 1. Aktifkan venv & install deps
+python -m venv ml-venv
+ml-venv/bin/pip install -r requirements.txt
+
+# 2. Generate split data (data/splits/{train,val,test}.csv)
+ml-venv/bin/python -m ml.prepare
+
+# 3. Latih model baseline + simpan history (reports/history.json)
+ml-venv/bin/python -m ml.train
+
+# 4. Evaluasi pada test split + baseline comparison (reports/metrics.json, predictions.csv)
+ml-venv/bin/python -m ml.evaluate
+
+# 5. Ekspor ONNX + manifest + golden cases + labels + tokenizer config (ml-contract/)
+ml-venv/bin/python -m ml.export
+```
+
+Output kontrak (`ml-contract/`):
+- `model.onnx` â€” model baseline ringan (signature sama dengan model produksi)
+- `model_manifest.json` â€” manifest lengkap (hash, shape, dtype, semantik, preprocessing, thresholds)
+- `labels.txt` â€” urutan label (baris 1 = id 0)
+- `tokenizer/config.json` + `vocab.txt` â€” konfigurasi tokenizer WordPiece
+- `golden/cases.jsonl` â€” kasus golden dengan `expected_output` untuk validasi kontrak
+
+---
+
+## Test
+
+### Unit Test Android
+```bash
+cd android
+./gradlew testDebugUnitTest
+```
+83 test lulus (mencakup ML contract, tokenizer, ViewModel, HistoryStore).
+
+### Validasi Kontrak ML (Python)
+```bash
+# Cek manifest & file ML-contract
+ls ml-contract/ && sha256sum ml-contract/model.* ml-contract/labels.txt
+
+# Cek model card & dataset card
+python -c "import json;print(json.load(open('ml/model_card.json')).keys())"
+python -c "import json;print(json.load(open('ml/dataset_card.json')).keys())"
+
+# Cek split CSV
+head -3 data/splits/test.csv
+
+# Cek history loss (ML-06.07: val_loss akhir â‰¤ 1.5Ã— minimum, no NaN/Inf)
+python -c "import json;h=json.load(open('reports/history.json'));print('ratio:', h['final_val_loss']/h['min_val_loss'])"
+```
+
+---
+
+## Demo
+
+Lihat [`docs/demo-scenario.md`](docs/demo-scenario.md) untuk alur demonstrasi, contoh review, ringkasan ML, dan checklist demo.
+
+### Skenario Cepat
+1. Buka aplikasi di emulator/device.
+2. Masukkan review contoh:
+   - **Positif**: `"Saya sangat puas dengan produk ini. Kualitas premium dan pengiriman cepat."`
+   - **Negatif**: `"Saya kecewa. Produk rusak saat sampai dan tidak ada respon CS."`
+3. Tekan **Analisis** â†’ lihat sentimen + confidence.
+4. Lihat riwayat prediksi di tab **Riwayat**.
+
+Screenshot:
+| Positif | Negatif |
+|---------|---------|
+| ![Positif](docs/screenshots/02-positive-prediction.png) | ![Negatif](docs/screenshots/03-negative-prediction.png) |
+
+---
+
+## Lisensi
+
+Kode sumber: **Apache-2.0** (lihat `LICENSE` atau header file).
+
+### Aset & Dependensi Pihak Ketiga
+Detail lengkap di [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+| Komponen | Lisensi | Catatan |
+|---|---|---|
+| IndoBERT base (`indobenchmark/indobert-base-p1`) | Apache-2.0 | Bobot pretrained; model produksi INDONESIA |
+| ONNX Runtime Android | MIT | `android/app/build.gradle.kts` dependency |
+| AndroidX / Jetpack libraries | Apache-2.0 | Core, Lifecycle, Material, Compose (jika dipakai) |
+| Kotlin stdlib | Apache-2.0 | Bundled via Gradle |
+| Python: numpy, scikit-learn, scipy, onnx, onnxruntime, tokenizers | BSD / Apache-2.0 / MIT | `requirements.txt` (pinned) |
+
+---
+
+## Struktur Proyek
 
 ```text
 CustomerReviewClassifier/
 +-- android/
-¦   +-- app/
-¦   ¦   +-- src/main/
-¦   ¦       +-- assets/
-¦   ¦       ¦   +-- model.onnx
-¦   ¦       ¦   +-- config.json
-¦   ¦       ¦   +-- deployment_info.json
-¦   ¦       ¦   +-- labels.json
-¦   ¦       ¦   +-- tokenizer.json
-¦   ¦       ¦   +-- tokenizer_config.json
-¦   ¦       ¦   +-- special_tokens_map.json
-¦   ¦       ¦   +-- vocab.txt
-¦   ¦       +-- java/com/trio/customerreview/
-¦   ¦           +-- MainActivity.kt
-¦   ¦           +-- OnnxPredictor.kt
-¦   ¦           +-- TextTokenizer.kt
-¦   +-- gradle/
-¦   ¦   +-- libs.versions.toml
-¦   +-- build.gradle.kts
-¦   +-- settings.gradle.kts
+|   +-- app/
+|   |   +-- src/main/
+|   |   |   +-- assets/
+|   |   |   |   +-- model.onnx                # Model IndoBERT INT8 (Git LFS)
+|   |   |   |   +-- config.json
+|   |   |   |   +-- deployment_info.json
+|   |   |   |   +-- labels.json
+|   |   |   |   +-- tokenizer.json
+|   |   |   |   +-- tokenizer_config.json
+|   |   |   |   +-- special_tokens_map.json
+|   |   |   |   +-- vocab.txt
+|   |   |   +-- java/com/trio/customerreview/
+|   |   |       +-- core/AppLogger.kt
+|   |   |       +-- ml/OnnxReviewClassifier.kt
+|   |   |       +-- ml/TextTokenizer.kt
+|   |   |       +-- ml/ReviewClassifier.kt
+|   |   |       +-- ui/ReviewViewModel.kt
+|   |   |       +-- ui/ReviewViewModelFactory.kt
+|   |   |       +-- MainActivity.kt
+|   |   |       +-- HistoryActivity.kt
+|   |   |       +-- HistoryStore.kt
+|   |   +-- build.gradle.kts
+|   +-- gradle/libs.versions.toml
+|   +-- settings.gradle.kts
+|   +-- build.gradle.kts
++-- ml/
+|   +-- common.py
+|   +-- prepare.py
+|   +-- train.py
+|   +-- evaluate.py
+|   +-- export.py
+|   +-- model_card.json
+|   +-- dataset_card.json
+|   +-- artifacts/model.npz
++-- ml-contract/
+|   +-- model.onnx
+|   +-- model_manifest.json
+|   +-- labels.txt
+|   +-- tokenizer/config.json
+|   +-- tokenizer/vocab.txt
+|   +-- golden/cases.jsonl
++-- data/splits/
+|   +-- train.csv
+|   +-- val.csv
+|   +-- test.csv
++-- reports/
+|   +-- history.json
+|   +-- metrics.json
+|   +-- predictions.csv
++-- ml_training/notebooks/
+|   +-- customer_review_classification_ml_pipeline.ipynb
 +-- docs/
-¦   +-- demo-scenario.md
-¦   +-- screenshots/
-¦       +-- 02-positive-prediction.png
-¦       +-- 03-negative-prediction.png
-+-- ml_training/
-¦   +-- notebooks/
-¦   ¦   +-- customer_review_classification_ml_pipeline.ipynb
-¦   +-- README.md
-+-- .gitattributes
-+-- .gitignore
+|   +-- demo-scenario.md
+|   +-- screenshots/
++-- requirements.txt
++-- THIRD_PARTY_NOTICES.md
++-- LICENSE
 +-- README.md
 ```
 
-## Machine Learning Pipeline
+---
 
-The training notebook documents the following workflow:
-
-1. Exploratory Data Analysis (EDA).
-2. Baseline text classification using TF-IDF and Logistic Regression.
-3. Fine-tuning `indobenchmark/indobert-base-p1`.
-4. Model evaluation using classification metrics.
-5. Exporting the model to ONNX and quantizing it to INT8.
-6. Preparing the model and tokenizer for Android deployment.
-
-### Dataset
-
-The training workflow uses `labeledReview.datasetFix.json`, a labeled customer review dataset.
-
-The EDA notebook reports 11,606 rows. For details about dataset preparation, preprocessing, training, and evaluation, see the ML training notebook and [`ml_training/README.md`](ml_training/README.md).
-
-### Sentiment Labels
-
-| Label | Sentiment |
-| --- | --- |
-| 0 | Negative |
-| 1 | Positive |
-
-### ONNX INT8 Evaluation Results
-
-The deployed model's `deployment_info.json` records the following evaluation metrics:
-
-| Metric | Result |
-| --- | ---: |
-| Accuracy | 93.36% |
-| Precision | 94.20% |
-| Recall | 92.41% |
-| F1-score | 93.30% |
-
-The evaluation used 1,160 test samples: 580 negative reviews and 580 positive reviews.
-
-These metrics describe the model's reported performance on the test dataset. They do not guarantee that every individual prediction made by the application will be correct.
-
-For further experiment details, see [`ml_training/notebooks/customer_review_classification_ml_pipeline.ipynb`](ml_training/notebooks/customer_review_classification_ml_pipeline.ipynb).
-
-### Deployed Model Details
-
-The following information is recorded in `android/app/src/main/assets/deployment_info.json` and the Gradle version catalog.
-
-| Property | Value |
-| --- | --- |
-| Model name | IndoBERT Customer Review Sentiment |
-| Base model | `indobenchmark/indobert-base-p1` |
-| Model format | ONNX |
-| Quantization | Dynamic INT8 Quantization |
-| Model file | `model.onnx` |
-| Model size | 119.83 MiB (125,654,812 bytes) |
-| Maximum sequence length | 128 tokens |
-| Number of labels | 2 |
-| ONNX Runtime Android | `1.30.0` |
-
-Label mapping:
-
-- `0`: NEGATIF
-- `1`: POSITIF
-
-The model and tokenizer files are bundled in the Android application's assets. `TextTokenizer.kt` prepares review text, and `OnnxPredictor.kt` runs inference through an ONNX Runtime session.
-
-The inference result is used by the application's analysis interface to display sentiment and confidence.## Android Application
-
-### Requirements
-
-- Android Studio
-- Android SDK compatible with the project configuration
-- Git
-- Git LFS for downloading the model files
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/Central-Saga/Trio-Project3-ML-CustomerReviewClassifier.git
-cd Trio-Project3-ML-CustomerReviewClassifier
-git lfs install
-git lfs pull
-```
-
-Git LFS must be installed to retrieve the large model files tracked by Git LFS. Make sure the model files are downloaded before running the application.
-
-### Run Using Android Studio
-
-1. Open Android Studio.
-2. Select **Open** and choose the repository's `android/` directory.
-3. Wait for Gradle Sync to finish.
-4. Start an Android emulator or connect a compatible Android device.
-5. Select the `app` run configuration.
-6. Click **Run**.
-
-### Build Using PowerShell
-
-From the repository root, enter the Android project directory:
-
-```powershell
-Set-Location android
-.\gradlew.bat assembleDebug
-```
-
-To install the debug build on a connected device or running emulator:
-
-```powershell
-.\gradlew.bat installDebug
-```
-
-The debug APK is normally generated at:
-
-```text
-android/app/build/outputs/apk/debug/app-debug.apk
-```
-
-### How Inference Works
-
-```text
-Customer Review
-      |
-      v
-TextTokenizer.kt
-      |
-      v
-input_ids, attention_mask, token_type_ids
-      |
-      v
-OnnxPredictor.kt
-      |
-      v
-ONNX INT8 Model
-      |
-      v
-Positive / Negative Sentiment
-      |
-      v
-Prediction Result and Confidence
-      |
-      v
-Analysis UI and Prediction History
-```
-
-The application prepares the review text using the tokenizer and runs inference with ONNX Runtime. The resulting sentiment and confidence are used by the analysis interface.
-
-Sentiment prediction runs locally on the Android device and does not require FastAPI.
-
-## Git LFS
-
-The ONNX model is stored using Git LFS because of its file size.
-
-After cloning the repository, run:
-
-```bash
-git lfs install
-git lfs pull
-```
-
-Verify that `android/app/src/main/assets/model.onnx` contains the actual model file rather than a Git LFS pointer before building or running the application.
-
-## Demo Scenario
-
-See [`docs/demo-scenario.md`](docs/demo-scenario.md) for the demonstration flow, example reviews, machine learning overview, and demo checklist.
-
-## Repository
+## Repositori
 
 [Central-Saga/Trio-Project3-ML-CustomerReviewClassifier](https://github.com/Central-Saga/Trio-Project3-ML-CustomerReviewClassifier)
