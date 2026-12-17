@@ -20,12 +20,22 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
+import com.trio.customerreview.core.AppLogger
+import com.trio.customerreview.domain.SentimentLabel
+import com.trio.customerreview.ml.OnnxReviewClassifier
+import com.trio.customerreview.ml.TextTokenizer
+import com.trio.customerreview.ui.PredictionUiState
+import com.trio.customerreview.ui.ReviewViewModel
+import com.trio.customerreview.ui.ReviewViewModelFactory
+import kotlinx.coroutines.launch
 import java.text.SimpleDateFormat
 import java.util.Calendar
 import java.util.Date
 import java.util.Locale
-import java.util.concurrent.ExecutorService
-import java.util.concurrent.Executors
 
 class MainActivity : AppCompatActivity() {
 
@@ -74,14 +84,14 @@ class MainActivity : AppCompatActivity() {
 
     private lateinit var tokenizer: TextTokenizer
     private var tokenizerReady = false
-    private var onnxPredictor: OnnxPredictor? = null
+    private var classifier: OnnxReviewClassifier? = null
+    private lateinit var reviewViewModel: ReviewViewModel
     private var selectedHistoryItem: HistoryItem? = null
     private var detailReturnScreen: String = SCREEN_HISTORY
     private var currentScreen: String = SCREEN_HOME
     private var screenTransitionToken = 0
     private var hasShownInitialScreen = false
 
-    private val executor: ExecutorService = Executors.newSingleThreadExecutor()
     private var loadingDialog: AlertDialog? = null
 
     override fun attachBaseContext(newBase: Context) {
@@ -100,8 +110,7 @@ class MainActivity : AppCompatActivity() {
         try {
             tokenizer = TextTokenizer(
                 context = this,
-                vocabFileName = "vocab.txt",
-                maxLength = 128
+                vocabFileName = "vocab.txt"
             )
             tokenizerReady = true
         } catch (e: Exception) {
@@ -109,13 +118,78 @@ class MainActivity : AppCompatActivity() {
             btnPredict.isEnabled = false
             tvSentiment.text = getString(R.string.error_label)
             tvConfidence.text = getString(R.string.tokenizer_failed)
-            android.util.Log.e(TAG, "Failed to initialize tokenizer", e)
+            AppLogger.error(TAG, "Gagal menginisialisasi tokenizer", e)
         }
+
+        reviewViewModel = ViewModelProvider(
+            this,
+            ReviewViewModelFactory(
+                classifierProvider = { buildClassifier() }
+            )
+        )[ReviewViewModel::class.java]
+
+        observePredictionState()
 
         showScreen(savedInstanceState?.getString(STATE_SCREEN) ?: SCREEN_HOME)
         handleSelectedReview(intent)
         renderHomeSummary()
         renderHistory()
+    }
+
+    /**
+     * Bangun adapter inferensi lazily.
+     *
+     * Model 120 MB tidak dimuat sebelum pengguna benar-benar menekan tombol.
+     */
+    private fun buildClassifier(): OnnxReviewClassifier {
+        val existing = classifier
+        if (existing != null) return existing
+
+        val created = OnnxReviewClassifier(
+            context = this,
+            tokenizer = tokenizer
+        )
+        classifier = created
+        return created
+    }
+
+    /**
+     * Amati state UI dari ViewModel. Semua update UI terjadi di main thread.
+     */
+    private fun observePredictionState() {
+        lifecycleScope.launch {
+            repeatOnLifecycle(Lifecycle.State.STARTED) {
+                reviewViewModel.uiState.collect { state ->
+                    when (state) {
+                        is PredictionUiState.Idle -> Unit
+
+                        is PredictionUiState.Loading -> {
+                            btnPredict.isEnabled = false
+                            btnPredict.text = getString(R.string.processing_button)
+                            tvSentiment.text = getString(R.string.processing_title)
+                            tvSentiment.setTextColor(getColor(R.color.text_primary))
+                            tvConfidence.text = getString(R.string.processing_message)
+                            pbConfidence.progress = 0
+                            pbConfidence.visibility = View.GONE
+                            showLoadingDialog()
+                        }
+
+                        is PredictionUiState.Success -> {
+                            dismissLoadingDialog()
+                            applyPredictionResult(state.label, state.confidence)
+                        }
+
+                        is PredictionUiState.Failed -> {
+                            dismissLoadingDialog()
+                            showPredictionFailure(
+                                message = getString(R.string.prediction_failed),
+                                reason = state.reason
+                            )
+                        }
+                    }
+                }
+            }
+        }
     }
 
     private fun applySystemBarInsets() {
@@ -414,8 +488,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     /**
-     * Validate input before checking model readiness so an empty review always gets feedback.
-     * All prediction work runs on the background executor; UI state is updated on the main thread.
+     * Delegasikan ke ViewModel. State UI di-amati via observePredictionState().
      */
     private fun predictReview() {
         val review = etReview.text?.toString()?.trim().orEmpty()
@@ -431,83 +504,66 @@ class MainActivity : AppCompatActivity() {
             return
         }
 
-        // Clear the previous validation hint once the user has supplied text.
         etReview.error = null
 
         if (!tokenizerReady) {
             showPredictionFailure(
                 message = getString(R.string.tokenizer_failed),
-                error = IllegalStateException("Tokenizer is not ready")
+                reason = "TOKENIZER_UNAVAILABLE"
             )
             return
         }
 
-        btnPredict.isEnabled = false
-        btnPredict.text = getString(R.string.processing_button)
-        tvSentiment.text = getString(R.string.processing_title)
-        tvSentiment.setTextColor(getColor(R.color.text_primary))
-        tvConfidence.text = getString(R.string.processing_message)
-        pbConfidence.progress = 0
-        // pbConfidence is the determinate confidence meter, not the loading indicator.
-        // Keep it hidden while the model is running and display a dedicated spinner dialog.
+        reviewViewModel.predict(review)
+    }
+
+    /**
+     * Terapkan hasil prediksi sukses ke UI.
+     */
+    private fun applyPredictionResult(label: SentimentLabel, confidence: Float) {
+        val negative = isNegativeLabel(label)
+        tvSentiment.text = localizedSentiment(label)
+        val resultColor = getColor(
+            if (negative) R.color.sentiment_negative else R.color.sentiment_positive
+        )
+        tvSentiment.setTextColor(resultColor)
+        pbConfidence.progressTintList = ColorStateList.valueOf(resultColor)
+
+        val percent = (confidence * 100f).coerceIn(0f, 100f)
+        tvConfidence.text = getString(R.string.confidence_format, percent)
+        pbConfidence.progress = percent.toInt()
+        pbConfidence.visibility = View.VISIBLE
+
+        HistoryStore.add(
+            this,
+            HistoryItem(
+                review = etReview.text.toString(),
+                label = label.storageValue,
+                confidence = confidence,
+                timestamp = System.currentTimeMillis()
+            )
+        )
+
+        btnPredict.isEnabled = true
+        btnPredict.text = getString(R.string.analyze_button)
+        renderHomeSummary()
+        renderHistory()
+    }
+
+    /**
+     * Tampilkan state gagal.
+     */
+    private fun showPredictionFailure(message: String, reason: String) {
+        dismissLoadingDialog()
+        AppLogger.error(TAG, "Prediksi gagal: $reason", null)
+
+        tvSentiment.text = getString(R.string.error_label)
+        tvSentiment.setTextColor(getColor(R.color.sentiment_negative))
+        tvConfidence.text = message
         pbConfidence.visibility = View.GONE
-        showLoadingDialog()
-
-        executor.execute {
-            try {
-                val predictor = onnxPredictor ?: synchronized(this) {
-                    onnxPredictor ?: OnnxPredictor(context = this).also { onnxPredictor = it }
-                }
-                val encoded = tokenizer.encode(review)
-                val result = predictor.predict(
-                    inputIds = encoded.inputIds,
-                    attentionMask = encoded.attentionMask,
-                    tokenTypeIds = encoded.tokenTypeIds
-                )
-
-                runOnUiThread {
-                    if (isFinishing || isDestroyed) return@runOnUiThread
-                    dismissLoadingDialog()
-
-                    val negative = isNegativeLabel(result.label)
-                    tvSentiment.text = localizedSentiment(result.label)
-                    val resultColor = getColor(
-                        if (negative) R.color.sentiment_negative else R.color.sentiment_positive
-                    )
-                    tvSentiment.setTextColor(resultColor)
-                    pbConfidence.progressTintList = ColorStateList.valueOf(resultColor)
-
-                    val percent = (result.confidence * 100f).coerceIn(0f, 100f)
-                    tvConfidence.text = getString(R.string.confidence_format, percent)
-                    pbConfidence.progress = percent.toInt()
-                    pbConfidence.visibility = View.VISIBLE
-
-                    HistoryStore.add(
-                        this,
-                        HistoryItem(
-                            review = review,
-                            label = result.label,
-                            confidence = result.confidence,
-                            timestamp = System.currentTimeMillis()
-                        )
-                    )
-
-                    btnPredict.isEnabled = true
-                    btnPredict.text = getString(R.string.analyze_button)
-                    renderHomeSummary()
-                    renderHistory()
-                }
-            } catch (e: Exception) {
-                android.util.Log.e(TAG, "Prediction failed", e)
-                runOnUiThread {
-                    if (isFinishing || isDestroyed) return@runOnUiThread
-                    showPredictionFailure(
-                        message = getString(R.string.prediction_failed),
-                        error = e
-                    )
-                }
-            }
-        }
+        btnPredict.isEnabled = true
+        btnPredict.text = getString(R.string.analyze_button)
+        android.widget.Toast.makeText(this, message, android.widget.Toast.LENGTH_LONG).show()
     }
 
     /**
@@ -556,25 +612,23 @@ class MainActivity : AppCompatActivity() {
         loadingDialog = null
     }
 
-    /** Show a user-friendly error and always restore the prediction button/loading state. */
-    private fun showPredictionFailure(message: String, error: Throwable? = null) {
-        dismissLoadingDialog()
-        error?.let { android.util.Log.e(TAG, message, it) }
-        tvSentiment.text = getString(R.string.error_label)
-        tvSentiment.setTextColor(getColor(R.color.sentiment_negative))
-        tvConfidence.text = message
-        pbConfidence.visibility = View.GONE
-        btnPredict.isEnabled = true
-        btnPredict.text = getString(R.string.analyze_button)
-        android.widget.Toast.makeText(this, message, android.widget.Toast.LENGTH_LONG).show()
+    private fun isNegativeLabel(label: String): Boolean {
+        return SentimentLabel.fromStorageValue(label)?.isNegative == true
     }
 
-    private fun isNegativeLabel(label: String): Boolean {
-        val normalized = label.lowercase(Locale.ROOT)
-        return normalized.contains("negatif") || normalized.contains("negative")
+    private fun isNegativeLabel(label: SentimentLabel): Boolean {
+        return label.isNegative
     }
 
     private fun localizedSentiment(label: String): String {
+        return if (isNegativeLabel(label)) {
+            getString(R.string.sentiment_negative)
+        } else {
+            getString(R.string.sentiment_positive)
+        }
+    }
+
+    private fun localizedSentiment(label: SentimentLabel): String {
         return if (isNegativeLabel(label)) {
             getString(R.string.sentiment_negative)
         } else {
@@ -823,9 +877,8 @@ class MainActivity : AppCompatActivity() {
 
     override fun onDestroy() {
         dismissLoadingDialog()
-        executor.shutdownNow()
-        onnxPredictor?.close()
-        onnxPredictor = null
+        classifier?.close()
+        classifier = null
         super.onDestroy()
     }
 

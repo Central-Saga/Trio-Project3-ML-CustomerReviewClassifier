@@ -50,10 +50,11 @@ class HistoryStoreInstrumentedTest {
         val actual = HistoryStore.load(context).firstOrNull()
 
         assertTrue("Riwayat harus berisi satu item", actual != null)
-        assertEquals(expected.review, actual!!.review)
-        assertEquals(expected.label, actual.label)
-        assertEquals(expected.confidence, actual.confidence, 0.0001f)
-        assertEquals(expected.timestamp, actual.timestamp)
+        val stored = requireNotNull(actual) { "Riwayat harus berisi satu item" }
+        assertEquals(expected.review, stored.review)
+        assertEquals(expected.label, stored.label)
+        assertEquals(expected.confidence, stored.confidence, 0.0001f)
+        assertEquals(expected.timestamp, stored.timestamp)
     }
 
     @Test

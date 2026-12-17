@@ -11,7 +11,23 @@ data class HistoryItem(
     val label: String,
     val confidence: Float,
     val timestamp: Long
-)
+) {
+    fun toJson(): JSONObject = JSONObject().apply {
+        put("review", review)
+        put("label", label)
+        put("confidence", confidence.toDouble())
+        put("timestamp", timestamp)
+    }
+
+    companion object {
+        fun fromJson(obj: JSONObject): HistoryItem = HistoryItem(
+            review = obj.optString("review", ""),
+            label = obj.optString("label", ""),
+            confidence = obj.optDouble("confidence", 0.0).toFloat(),
+            timestamp = obj.optLong("timestamp", 0L)
+        )
+    }
+}
 
 object HistoryStore {
 
@@ -43,6 +59,18 @@ object HistoryStore {
         return base.createConfigurationContext(configuration)
     }
 
+    /** Pure function: trim to max history, newest first. Testable without Android. */
+    fun trimToLimit(items: List<HistoryItem>): List<HistoryItem> {
+        return items
+            .sortedByDescending { it.timestamp }
+            .take(MAX_HISTORY)
+    }
+
+    /** Pure function: merge new items with existing, keep max, newest first. */
+    fun mergeAndTrim(newItems: List<HistoryItem>, existing: List<HistoryItem>): List<HistoryItem> {
+        return trimToLimit(newItems + existing)
+    }
+
     fun load(context: Context): List<HistoryItem> {
         val raw = preferences(context).getString(KEY_HISTORY, "[]") ?: "[]"
         return try {
@@ -50,23 +78,16 @@ object HistoryStore {
             val items = ArrayList<HistoryItem>()
             for (index in 0 until array.length()) {
                 val obj = array.optJSONObject(index) ?: continue
-                items.add(
-                    HistoryItem(
-                        review = obj.optString("review", ""),
-                        label = obj.optString("label", ""),
-                        confidence = obj.optDouble("confidence", 0.0).toFloat(),
-                        timestamp = obj.optLong("timestamp", 0L)
-                    )
-                )
+                items.add(HistoryItem.fromJson(obj))
             }
-            items.sortedByDescending { it.timestamp }.take(MAX_HISTORY)
+            trimToLimit(items)
         } catch (_: Exception) {
             emptyList()
         }
     }
 
     fun add(context: Context, item: HistoryItem) {
-        save(context, (listOf(item) + load(context)).take(MAX_HISTORY))
+        save(context, mergeAndTrim(listOf(item), load(context)))
     }
 
     fun remove(context: Context, item: HistoryItem) {
@@ -78,14 +99,8 @@ object HistoryStore {
 
     private fun save(context: Context, items: List<HistoryItem>) {
         val array = JSONArray()
-        items.take(MAX_HISTORY).forEach { item ->
-            array.put(
-                JSONObject()
-                    .put("review", item.review)
-                    .put("label", item.label)
-                    .put("confidence", item.confidence.toDouble())
-                    .put("timestamp", item.timestamp)
-            )
+        trimToLimit(items).forEach { item ->
+            array.put(item.toJson())
         }
         preferences(context).edit().putString(KEY_HISTORY, array.toString()).apply()
     }
