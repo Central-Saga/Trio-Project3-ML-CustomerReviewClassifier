@@ -251,7 +251,10 @@ class AuditSecurityContractTest {
         val resultSource = readFile("android/app/src/main/java/com/trio/customerreview/domain/ClassificationResult.kt")
 
         // Sealed interface + 3+ branches
-        assertTrue("Harus sealed interface/class", resultSource.contains("sealed interface") || resultSource.contains("sealed class"))
+        assertTrue(
+            "Harus sealed interface/class",
+            resultSource.contains("sealed interface") || resultSource.contains("sealed class")
+        )
 
         val branches = listOf("Success", "EmptyInput", "Failure")
         branches.forEach { branch ->
@@ -272,13 +275,13 @@ class AuditSecurityContractTest {
     fun audit_ML_02_08_tidakAdaPIIDiRepo() {
         val piiPatterns = listOf(
             // NIK 16 digit
-            "NIK_16_DIGIT" to Regex("\\b\\d{16}\\b"),
+            "NIK_16_DIGIT" to Regex("""\b\d{16}\b"""),
             // Phone Indonesia
-            "PHONE_INDONESIA" to Regex("\\b(\\+62|08)[\\d\\s\\-]{8,}\\d\\b"),
+            "PHONE_INDONESIA" to Regex("""\b(\+62|08)[\d\s\-]{8,}\d\b"""),
             // Email
-            "EMAIL" to Regex("[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"),
+            "EMAIL" to Regex("""[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"""),
             // Masked NIK (pola: 3 digit, tanda bintang, 2 digit)
-            "MASKED_NIK" to Regex("\\b\\d{3}\\*{2,}\\d{2}\\b")
+            "MASKED_NIK" to Regex("""\b\d{3}\*{2,}\d{2}\b""")
         )
 
         val allFiles = readMainKtFiles() + readTestKtFiles()
@@ -355,7 +358,13 @@ class AuditSecurityContractTest {
             val content = file.readText(StandardCharsets.UTF_8)
             // Cari pattern: Log.e(..., "..." + review ...) atau string template dengan variabel review
             content.lines().withIndex().forEach { (idx, line) ->
-                if (line.contains("Log.") && (line.contains("review") || line.contains("text") || line.contains("input"))) {
+                val logsUserInput = line.contains("Log.") &&
+                    (
+                        line.contains("review") ||
+                            line.contains("text") ||
+                            line.contains("input")
+                        )
+                if (logsUserInput) {
                     // Exception: di core/AppLogger boleh tapi harus string statis
                     if (!file.path.contains("/core/")) {
                         assertFalse(
@@ -390,11 +399,21 @@ class AuditSecurityContractTest {
      */
     @Test
     fun audit_AND_02_10_alurPrediksiTesTanpaInterpreterAsli() {
-        val fakeSource = readFile("android/app/src/test/java/com/trio/customerreview/ml/FakeReviewClassifier.kt")
-        val classifierInterface = readFile("android/app/src/main/java/com/trio/customerreview/ml/ReviewClassifier.kt")
+        val fakeSource = readFile(
+            "android/app/src/test/java/com/trio/customerreview/ml/FakeReviewClassifier.kt"
+        )
+        val classifierInterface = readFile(
+            "android/app/src/main/java/com/trio/customerreview/domain/ReviewClassifier.kt"
+        )
 
-        assertTrue("FakeReviewClassifier harus implement ReviewClassifier", fakeSource.contains(": ReviewClassifier"))
-        assertTrue("ReviewClassifier harus interface", classifierInterface.contains("interface ReviewClassifier"))
+        assertTrue(
+            "FakeReviewClassifier harus implement ReviewClassifier",
+            fakeSource.contains(": ReviewClassifier")
+        )
+        assertTrue(
+            "ReviewClassifier harus interface",
+            classifierInterface.contains("interface ReviewClassifier")
+        )
     }
 
     /**
@@ -404,7 +423,10 @@ class AuditSecurityContractTest {
     fun audit_DEV_02_05_versiModelDiManifest() {
         val manifestContent = readFile("android/app/src/main/assets/model_manifest.json")
 
-        assertTrue("model_manifest.json harus punya onnxruntime_version", manifestContent.contains("onnxruntime_version"))
+        assertTrue(
+            "model_manifest.json harus punya onnxruntime_version",
+            manifestContent.contains("onnxruntime_version")
+        )
         assertTrue("model_manifest.json harus punya max_length", manifestContent.contains("max_length"))
     }
 
@@ -418,7 +440,8 @@ class AuditSecurityContractTest {
 
         assertTrue(
             "TextTokenizer.encode harus terima maxLength dari caller (metadata)",
-            tokenizerSource.contains("fun encode(text: String, maxLength: Int")
+            tokenizerSource.contains("fun encode(") &&
+                tokenizerSource.contains("maxLength: Int")
         )
     }
 
@@ -460,7 +483,10 @@ class AuditSecurityContractTest {
 
         assertTrue("Harus cancel job sebelumnya: predictionJob?.cancel()", vmSource.contains("predictionJob?.cancel()"))
         assertTrue("Harus pakai viewModelScope.launch", vmSource.contains("viewModelScope.launch"))
-        assertTrue("Harus override onCleared cancel job", vmSource.contains("onCleared") && vmSource.contains("predictionJob?.cancel()"))
+        assertTrue(
+            "Harus override onCleared cancel job",
+            vmSource.contains("onCleared") && vmSource.contains("predictionJob?.cancel()")
+        )
     }
 
     /**
@@ -484,8 +510,14 @@ class AuditSecurityContractTest {
     fun audit_AND_05_10_selesaiNormalTanpaDeadlock() {
         val classifierSource = readFile("android/app/src/main/java/com/trio/customerreview/ml/OnnxReviewClassifier.kt")
 
-        assertTrue("Harus pakai Mutex.withLock untuk serialisasi", classifierSource.contains("sessionMutex.withLock"))
-        assertTrue("Mutex wajib di-import kotlinx.coroutines.sync.Mutex", classifierSource.contains("import kotlinx.coroutines.sync.Mutex"))
+        assertTrue(
+            "Harus pakai Mutex.withLock untuk serialisasi",
+            classifierSource.contains("sessionMutex.withLock")
+        )
+        assertTrue(
+            "Mutex wajib di-import kotlinx.coroutines.sync.Mutex",
+            classifierSource.contains("import kotlinx.coroutines.sync.Mutex")
+        )
     }
 
     /**
@@ -553,7 +585,11 @@ class AuditSecurityContractTest {
     fun audit_AND_07_05_inputDitolakDipotongSesuaiKontrak() {
         val tokenizerSource = readFile("android/app/src/main/java/com/trio/customerreview/ml/TextTokenizer.kt")
 
-        assertTrue("Tokenizer harus truncate jika > maxLength", tokenizerSource.contains("take(availableTokens)") || tokenizerSource.contains("availableTokens"))
+        assertTrue(
+            "Tokenizer harus truncate jika > maxLength",
+            tokenizerSource.contains("take(availableTokens)") ||
+                tokenizerSource.contains("availableTokens")
+        )
     }
 
     /**
@@ -564,8 +600,14 @@ class AuditSecurityContractTest {
     fun audit_AND_07_06_layarTetapBisaDigunakanTanpaErrorPalsu() {
         val mainSource = readFile("android/app/src/main/java/com/trio/customerreview/MainActivity.kt")
 
-        assertTrue("onCreate harus try-catch tokenizer init", mainSource.contains("try") && mainSource.contains("tokenizer = TextTokenizer"))
-        assertTrue("tokenizerReady=false harus disable tombol", mainSource.contains("tokenizerReady = false"))
+        assertTrue(
+            "onCreate harus try-catch tokenizer init",
+            mainSource.contains("try") && mainSource.contains("tokenizer = TextTokenizer")
+        )
+        assertTrue(
+            "tokenizerReady=false harus disable tombol",
+            mainSource.contains("tokenizerReady = false")
+        )
     }
 
     /**
@@ -666,7 +708,11 @@ class AuditSecurityContractTest {
     fun audit_AND_10_06_uiTetapBerfungsiJelaskanTindakanBerikutnya() {
         val mainSource = readFile("android/app/src/main/java/com/trio/customerreview/MainActivity.kt")
 
-        assertTrue("Toast/error message untuk user", mainSource.contains("Toast.makeText") || mainSource.contains("showPredictionFailure"))
+        assertTrue(
+            "Toast/error message untuk user",
+            mainSource.contains("Toast.makeText") ||
+                mainSource.contains("showPredictionFailure")
+        )
     }
 
     /**
@@ -928,7 +974,10 @@ class AuditSecurityContractTest {
     @Test
     fun audit_TXT_02_04_tokenizerTerimaMaxLengthDariMetadata() {
         val tokenizerSource = readFile("android/app/src/main/java/com/trio/customerreview/ml/TextTokenizer.kt")
-        assertTrue(tokenizerSource.contains("fun encode(text: String, maxLength: Int"))
+        assertTrue(
+            tokenizerSource.contains("fun encode(") &&
+                tokenizerSource.contains("maxLength: Int")
+        )
     }
 
     @Test
@@ -940,7 +989,10 @@ class AuditSecurityContractTest {
     @Test
     fun audit_TXT_02_06_tokenizerPadKeMaxLength() {
         val tokenizerSource = readFile("android/app/src/main/java/com/trio/customerreview/ml/TextTokenizer.kt")
-        assertTrue(tokenizerSource.contains("padId") && tokenizerSource.contains("while (tokenIds.size < safeMaxLength)"))
+        assertTrue(
+            tokenizerSource.contains("padId") &&
+                tokenizerSource.contains("while (tokenIds.size < safeMaxLength)")
+        )
     }
 
     @Test

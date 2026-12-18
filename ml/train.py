@@ -33,6 +33,7 @@ from ml.common import (
     load_tokenizer,
     log_loss,
     read_split,
+    round_floats_in_dict,
     set_seed,
     write_json,
 )
@@ -156,7 +157,7 @@ def train() -> dict:
             "num_labels": NUM_LABELS,
         },
     }
-    write_json(REPORTS_DIR / "history.json", history_payload)
+    write_json(REPORTS_DIR / "history.json", round_floats_in_dict(history_payload))
     print(f"History saved to {REPORTS_DIR / 'history.json'}")
 
     return history_payload

@@ -19,10 +19,11 @@ import javax.inject.Singleton
  * tanpa Android runtime.
  */
 @Singleton
-class HistoryStore @Inject constructor(
-    @ApplicationContext private val context: Context
+class HistoryStore
+@Inject
+constructor(
+    @param:ApplicationContext private val context: Context,
 ) {
-
     companion object {
         const val PREFS_NAME = "review_buddy_preferences"
         const val MAX_HISTORY = 100
@@ -30,23 +31,18 @@ class HistoryStore @Inject constructor(
         private const val KEY_HISTORY = "prediction_history"
     }
 
-    private fun preferences() =
-        context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+    private fun preferences() = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
 
     /** Pure function: trim to max history, newest first. */
-    fun trimToLimit(items: List<HistoryItem>): List<HistoryItem> {
-        return items
-            .sortedByDescending { it.timestamp }
-            .take(MAX_HISTORY)
-    }
+    fun trimToLimit(items: List<HistoryItem>): List<HistoryItem> = items
+        .sortedByDescending { it.timestamp }
+        .take(MAX_HISTORY)
 
     /** Pure function: merge new items with existing, keep max, newest first. */
     fun mergeAndTrim(
         newItems: List<HistoryItem>,
-        existing: List<HistoryItem>
-    ): List<HistoryItem> {
-        return trimToLimit(newItems + existing)
-    }
+        existing: List<HistoryItem>,
+    ): List<HistoryItem> = trimToLimit(newItems + existing)
 
     fun load(): List<HistoryItem> {
         val raw = preferences().getString(KEY_HISTORY, "[]") ?: "[]"
@@ -68,9 +64,10 @@ class HistoryStore @Inject constructor(
     }
 
     fun remove(item: HistoryItem) {
-        val updated = load().filterNot {
-            it.timestamp == item.timestamp && it.review == item.review && it.label == item.label
-        }
+        val updated =
+            load().filterNot {
+                it.timestamp == item.timestamp && it.review == item.review && it.label == item.label
+            }
         save(updated)
     }
 
@@ -97,6 +94,6 @@ class HistoryStore @Inject constructor(
         review = obj.optString("review", ""),
         label = obj.optString("label", ""),
         confidence = obj.optDouble("confidence", 0.0).toFloat(),
-        timestamp = obj.optLong("timestamp", 0L)
+        timestamp = obj.optLong("timestamp", 0L),
     )
 }

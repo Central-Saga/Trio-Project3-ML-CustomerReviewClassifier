@@ -1,7 +1,7 @@
 package com.trio.customerreview.di
 
+import com.trio.customerreview.domain.ReviewClassifier
 import com.trio.customerreview.ml.OnnxReviewClassifier
-import com.trio.customerreview.ml.ReviewClassifier
 import dagger.Binds
 import dagger.Module
 import dagger.hilt.InstallIn
@@ -18,7 +18,6 @@ import dagger.hilt.components.SingletonComponent
 @Module
 @InstallIn(SingletonComponent::class)
 abstract class ClassifierModule {
-
     @Binds
     abstract fun bindReviewClassifier(impl: OnnxReviewClassifier): ReviewClassifier
 }

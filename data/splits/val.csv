@@ -1,121 +1,121 @@
 id,label,label_name,sha256,group,template
-4,1,POSITIF,80f4132a0952c874f0f40763ba8b91518d9ccf5994a39c32ff1403fca1a1cb77,pos_0004,"makanan ini cepat dan aman, pasti beli lagi."
-8,1,POSITIF,ec3abf6b71ddb40f979eda6e062176b9b8e1f5a54fad0fa0864e219737d90694,pos_0004,"perlengkapan olahraga ini tampilan menarik, pasti beli lagi."
-13,1,POSITIF,07d4004691aede9b7988fd3fdbeb5771b74e4ad16ed23b21e407da150f3b1544,pos_0004,"mainan anak ini mudah digunakan, pasti beli lagi."
-15,1,POSITIF,4f1b1b3b523185d9b79108fb1aad176e42df6594bc718be75852d944c8ea27f7,pos_0014,"Saya recommended, makanan kualitas premium."
-22,1,POSITIF,12a42649d8501dfe5cf7b9c334aa47820169ac01f3988133a809d74f359c4c98,pos_0004,"peralatan rumah ini pelayanan ramah, pasti beli lagi."
-27,0,NEGATIF,e97c909d50123a0d6c5703542b939a41f6a04f2f705c5e41334d6ec26a309460,neg_0000,Saya menyesal dengan layanan kurir. harga mahal tidak sepadan.
-28,1,POSITIF,932c4395eca829b5c809c13220c703faf01120d23862c2f780bd81054e1c08c9,pos_0004,"buku ini pelayanan ramah, pasti beli lagi."
-35,1,POSITIF,247f953236d65855fcb074fe70bf648ed37aa57f48400d33862811b2434ab501,pos_0014,"Saya puas, aplikasi ini harga terjangkau."
-46,0,NEGATIF,dd2022c53ff60db3055725e9773f46c2ad083c91de4b6bba88dd63065e7a6b01,neg_0000,Saya tidak recommended dengan layanan kurir. bahan terasa murahan.
-47,1,POSITIF,4a0b2786bcb8917ca8e94612cb020477cfd02701af016ef1171f45079cc72253,pos_0014,"Saya puas, pakaian tampilan menarik."
-48,1,POSITIF,4f2ed17d4a8c139c65c9ae2285e09c002fe428ecfec5fb5d78d51da501d2eb5e,pos_0004,"aplikasi ini ini pengiriman tepat waktu, pasti beli lagi."
-49,1,POSITIF,4469326157b846d90ad6699ce0cea8fc59a43c9e458119448b6f3f1a2a39e712,pos_0004,"produk elektronik ini mudah digunakan, pasti beli lagi."
-52,1,POSITIF,a72f541f325c84e5d2b93e23ed67e4c84b2836228abe4d20bead5b303bead93f,pos_0004,"aplikasi ini ini luar biasa, pasti beli lagi."
-69,1,POSITIF,3521ab5ca0bc720c9409cb44908b0610d1d1a4dcf97ab3b19d72e6feb0770c17,pos_0014,"Saya puas, peralatan rumah pelayanan ramah."
-86,0,NEGATIF,0cf55c5a3fab3584386107679fd0a29685c46c54142156659e7c232d7bde021e,neg_0000,Saya menyesal dengan aplikasi ini. rusak saat sampai.
-92,0,NEGATIF,c2c63061a8488aa3e1a55c3ca7cc271e88cabb045460ef3004b74ecc95fddde4,neg_0000,Saya tidak puas dengan mainan anak. kualitas buruk.
-95,0,NEGATIF,075ba1129a1eeb897891ba6c7cd8a6b9e73c97250cff63853f3ac191482cac0d,neg_0000,Saya kecewa dengan aplikasi ini. kualitas buruk.
-100,0,NEGATIF,b3682dc83f716b154da46252727f4dabc0aae538b3e22cef47d7901ba6c3fd19,neg_0000,Saya menyesal dengan mainan anak. pelayanan lambat.
-110,1,POSITIF,2b9b50e1c3ce2ec4d2e82621ee9e2a7b77a2e5574708912a2a4c057f00f989f0,pos_0014,"Saya recommended, peralatan rumah tampilan menarik."
-119,0,NEGATIF,0c6801eb477ed1dc4717d087d116da87089fc864dc434f3cc67c44b1c157a2ae,neg_0000,Saya gagal dengan minuman. pelayanan lambat.
-137,1,POSITIF,5b5ed3e386c0360bc914dc7efe13b92761e7106ee9649bb42958c6b2d45d0bf4,pos_0014,"Saya senang, mainan anak sangat bagus."
-139,0,NEGATIF,892d38e12416e8426f3dc81edcfe18829bb285c157688a2db1b53f790292d868,neg_0000,Saya kecewa dengan minuman. pengiriman terlambat.
-148,0,NEGATIF,8c684e1527d52a61ed1251797b8eb1a096bc3f7720ef216a9e2a5abc47a91f08,neg_0000,Saya gagal dengan produk elektronik. rusak saat sampai.
-162,1,POSITIF,c9979a0c84bf85ae42c6300bfa4ded48a8ee625414be95146b159cc08992cde2,pos_0014,"Saya senang, makanan kualitas premium."
-165,1,POSITIF,c1a8dbdd42023fc39dfc4861780b2262fd3933a61be6f14778ed204c565c17ce,pos_0004,"minuman ini mudah digunakan, pasti beli lagi."
-174,0,NEGATIF,3c049af288d7b40d792718f0d74dee09907c40303233c6b4ca114072421aa81c,neg_0000,Saya gagal dengan buku. harga mahal tidak sepadan.
-178,1,POSITIF,ded5aa5b7b42ec261ed75b817f68ab48ab4e15e91ebd4a83b85a3f3c0f88ecb9,pos_0004,"minuman ini pengiriman tepat waktu, pasti beli lagi."
-180,1,POSITIF,0491344e70c6eead69179c079c0e1dda281d48ecb03e89e24467f7952b1fb4fb,pos_0004,"mainan anak ini memuaskan, pasti beli lagi."
-184,1,POSITIF,5dd2d0bad8d8b58a62a68aebf35312f763c9eeb0ea17057d9b870c17d0d38a69,pos_0014,"Saya senang, makanan tampilan menarik."
-187,0,NEGATIF,ba7c9fde4f6fe4c7e90613c5791eb0b301637577d1e23776ad4f220353cd6e8d,neg_0000,Saya gagal dengan minuman. harga mahal tidak sepadan.
-192,1,POSITIF,74ec86dfafbed1d94f43197acd24c5f54eb4b4489f06a037e04f87a11b8ad389,pos_0014,"Saya senang, produk elektronik kualitas premium."
-208,1,POSITIF,3d91ffba5fc72e302c539a69ea4196c16475a31a1f26cc74e4b6afb22834e384,pos_0004,"makanan ini memuaskan, pasti beli lagi."
-216,1,POSITIF,be9a754240d76a509f3e85f97e2c3b04e432096b5ed29fb2c07aec8bbb320aec,pos_0004,"aplikasi ini ini harga terjangkau, pasti beli lagi."
-257,1,POSITIF,4c372df5afe7d6be42b85e821a6cb2d7415cf9471e09e518cfed9861ec0ad7d6,pos_0004,"minuman ini tampilan menarik, pasti beli lagi."
-267,0,NEGATIF,752634001661a49ef1231a624f445159e1355018679bb8f041dbf88f87db9927,neg_0000,Saya gagal dengan perlengkapan olahraga. bahan terasa murahan.
-273,1,POSITIF,bc04af0d881cf9534632cb35577a6a58b778166b48018cf4313e8bbccae80bbd,pos_0004,"pakaian ini luar biasa, pasti beli lagi."
-275,1,POSITIF,2e2603aa037aacee5d1c697947e9e365b50b017b10774cbe7d5a32c317205734,pos_0004,"perlengkapan olahraga ini luar biasa, pasti beli lagi."
-287,1,POSITIF,a7a0803d2edcfc9caff3fb3fd010173b53fc863a3e3fa972a918aa559e1f193f,pos_0014,"Saya mantap, perlengkapan olahraga pengiriman tepat waktu."
-299,1,POSITIF,5b5ed3e386c0360bc914dc7efe13b92761e7106ee9649bb42958c6b2d45d0bf4,pos_0014,"Saya senang, mainan anak sangat bagus."
-307,0,NEGATIF,3e417a0dcd0e5e7b0401d3ff855d8fba9e8d558eb98f323cde409c4573fdc7bf,neg_0000,Saya tidak puas dengan mainan anak. bahan terasa murahan.
-314,1,POSITIF,bf53e84c71961c83de886055a5dfda8e90673ebc2a5c9fc7e57910711cef6a40,pos_0014,"Saya puas, layanan kurir pengiriman tepat waktu."
-317,1,POSITIF,95c2b310f6d5ddf5c62b87083549ab7ee3d0c9d1d99c7154b5a93c00e37f7234,pos_0014,"Saya mantap, produk elektronik pengiriman tepat waktu."
-338,1,POSITIF,93f24ab9454d988d64652459f1c175d2b65da272ee1cc47715b55524f911bea3,pos_0004,"buku ini harga terjangkau, pasti beli lagi."
-342,0,NEGATIF,02460f2e0a38e9d8513db44c7dca53e9354239bd954363f4b485b823474f9bd2,neg_0000,Saya tidak recommended dengan minuman. sangat mengecewakan.
-347,1,POSITIF,2cc55127f6da7486802aa84466c3a498d1e72aee7c401c95d09791683be2f051,pos_0014,"Saya senang banget, produk elektronik pengiriman tepat waktu."
-360,1,POSITIF,4e09c9a854fadfe8b0791b23fdf99e4aff870d5f7434b656a396d9617b842b89,pos_0014,"Saya senang banget, perlengkapan olahraga luar biasa."
-362,1,POSITIF,891bf922eea538612d02473c5becefbe7557cff34f9e0ac0d2fddc1947612bf2,pos_0004,"layanan kurir ini harga terjangkau, pasti beli lagi."
-378,0,NEGATIF,ac1759c038823348634597115c8abc32c2d49e47ab4f6e78d28a382888922ccf,neg_0000,Saya tidak recommended dengan mainan anak. harga mahal tidak sepadan.
-397,1,POSITIF,eb6d2953d333922baeb432a15d70b392f55e754165e702423774dc035c879955,pos_0014,"Saya recommended, mainan anak mudah digunakan."
-398,0,NEGATIF,6ee720f733ec70ab3cb0ec8bbdcc1ed16d2d643b6667242c8a826fbc1c7fab33,neg_0000,Saya gagal dengan pakaian. rusak saat sampai.
-402,0,NEGATIF,503da4157c8f08ba31d5e121a8d47ef07749580dc7e99fe3da29773997cd9d56,neg_0000,Saya menyesal dengan produk elektronik. bahan terasa murahan.
-490,1,POSITIF,9ada03c729c2b280cc2d9df64f463901abc8d929a6de7fdb7549580aee23cbb7,pos_0004,"pakaian ini sangat bagus, pasti beli lagi."
-505,1,POSITIF,8535dea1ffb0fe79d78f376a236d2e8d476970e8568d54b796869bf88ed616b9,pos_0014,"Saya recommended, pakaian pelayanan ramah."
-506,1,POSITIF,9d0c93164cb261d7912d82d631a9fe781493d0733ae0d30a88b20c3216ce9436,pos_0004,"buku ini cepat dan aman, pasti beli lagi."
-513,1,POSITIF,a4c8adb1f118381c86a9eb49f2efa742a1b3c0c1f1b719562a830155cf9e053f,pos_0014,"Saya recommended, buku harga terjangkau."
-519,1,POSITIF,9ada03c729c2b280cc2d9df64f463901abc8d929a6de7fdb7549580aee23cbb7,pos_0004,"pakaian ini sangat bagus, pasti beli lagi."
-525,1,POSITIF,6529c9547d6e93e648492bde3a720ce743c2e86be9956cd691934caedf51c7c6,pos_0014,"Saya recommended, mainan anak cepat dan aman."
-553,0,NEGATIF,4f2e7a3072bdd5fe1eb29417dca49c9682458a296645f607d420cc31650f1dc0,neg_0000,Saya menyesal dengan aplikasi ini. harga mahal tidak sepadan.
-595,1,POSITIF,65fa19087b2a8a6f3f33a259c09536c65a32bc6933ee3cd75604a79792f7d3ff,pos_0014,"Saya senang, produk elektronik tampilan menarik."
-598,1,POSITIF,2a1c829f4687b8301649f2db3dbb6ed306ca372ca04e366724b9bec08f65c5a3,pos_0004,"pakaian ini cepat dan aman, pasti beli lagi."
-628,1,POSITIF,a7306363b4a256a7a3d2341db47adf29c5302b4e7ebd4bd170fa5ae8caf8588e,pos_0014,"Saya senang, peralatan rumah harga terjangkau."
-630,1,POSITIF,1d1bf6f713fe3103ec0c61683fec7b9849a549c26543ecd36e037c1640b2855e,pos_0014,"Saya senang banget, produk elektronik mudah digunakan."
-636,1,POSITIF,495468ea43d40ab22b19592c773cca0f5809454ca5e9ade5e1e83703b0e56a85,pos_0004,"peralatan rumah ini tampilan menarik, pasti beli lagi."
-669,1,POSITIF,9f613b5cc28899222efe9fafb45d5dbb7603a753c7a03b386ddff32fb226b8c8,pos_0004,"makanan ini sangat bagus, pasti beli lagi."
-691,0,NEGATIF,67e3bfad05131c9e39a1027793291fdab227506a89e68da9e826f8e3ac901dc5,neg_0000,Saya tidak puas dengan layanan kurir. tidak sesuai foto.
-694,1,POSITIF,b94e39e5b7dafb705c0cef6a52cbea42147f0baf11128a914409f5aeb764a8aa,pos_0014,"Saya senang, aplikasi ini tampilan menarik."
-697,0,NEGATIF,ab97b487137aa04670e4a25070b6d34d7f4f4df1ec876c2ce3147cedfe2fa798,neg_0000,Saya tidak recommended dengan buku. tidak sesuai foto.
-704,1,POSITIF,a4f8ad7421ae754aa3d73837b0265d8a327c9ed7f25a111f344fabc32739c046,pos_0004,"minuman ini cepat dan aman, pasti beli lagi."
-728,1,POSITIF,243cdde3d80ec907885268a01108df7284cf7d3873dcc828b9dea1b741d60429,pos_0014,"Saya senang banget, peralatan rumah mudah digunakan."
-733,1,POSITIF,0940ae51dee70157ba2993b82768c2abac529a05ee7a9e0474fb5df05a17713e,pos_0014,"Saya recommended, produk elektronik memuaskan."
-734,1,POSITIF,093c8724ef452592b38d4c5a7314994e784c2abf2a5c197455eb4f04b2d3806d,pos_0014,"Saya mantap, makanan harga terjangkau."
-742,0,NEGATIF,78d5bafa79b8de06e8e151623ad55151d2c93094b9460eef1c0e11cb156a85b6,neg_0000,Saya gagal dengan minuman. kualitas buruk.
-753,1,POSITIF,cd50a312173669f215c962eafc9832e9130de296fe55b3c59c065e8dc0af6c84,pos_0004,"aplikasi ini ini mudah digunakan, pasti beli lagi."
-757,1,POSITIF,74ec86dfafbed1d94f43197acd24c5f54eb4b4489f06a037e04f87a11b8ad389,pos_0014,"Saya senang, produk elektronik kualitas premium."
-758,1,POSITIF,a708c4dad981d4ef3849cbb1dc6ba9aed7f3a0f78229e97415c58df7ed9ccc67,pos_0004,"mainan anak ini sangat bagus, pasti beli lagi."
-763,1,POSITIF,ec3abf6b71ddb40f979eda6e062176b9b8e1f5a54fad0fa0864e219737d90694,pos_0004,"perlengkapan olahraga ini tampilan menarik, pasti beli lagi."
-771,1,POSITIF,0cb32e251eafc25d558ab62f041435e3db0e30dc3db5ee15580efae3b8a5fae9,pos_0014,"Saya recommended, makanan pengiriman tepat waktu."
-772,1,POSITIF,d2826ab92efeec05ce335a76f10697d6647d2e3de7ec63598eb5d4fce74abd6d,pos_0004,"layanan kurir ini luar biasa, pasti beli lagi."
-774,1,POSITIF,2e2603aa037aacee5d1c697947e9e365b50b017b10774cbe7d5a32c317205734,pos_0004,"perlengkapan olahraga ini luar biasa, pasti beli lagi."
-781,0,NEGATIF,bd6554488cf92317d1eaea89c56cb1f5cd2b1c90e528e1d78f20342061642236,neg_0000,Saya menyesal dengan buku. pelayanan lambat.
-782,1,POSITIF,9a7188c01172fa57a61a551ee4384d7ae29fa5fffea4047d517388323df03e0c,pos_0014,"Saya senang banget, pakaian sangat bagus."
-794,0,NEGATIF,cd1a2baff3101568f35255b2763789ddef2212a4e77bcb9f4e50119fdedd054f,neg_0000,Saya kecewa dengan minuman. harga mahal tidak sepadan.
-830,1,POSITIF,902082822c9fb5f2c99da8ec35763320169576b124baba73c1ffce8d06b21081,pos_0004,"peralatan rumah ini harga terjangkau, pasti beli lagi."
-839,1,POSITIF,5ce42a4314ff4398daad3ee610a548313695f5fb8800cbc2821568e4f7faae4d,pos_0014,"Saya puas, makanan tampilan menarik."
-868,0,NEGATIF,a500962b0baf387e69ac2ec2a8deccc7ecac6e861e58602175572cd84d494749,neg_0000,Saya kecewa dengan layanan kurir. kualitas buruk.
-869,0,NEGATIF,d3052de6cc7b3030b3439e8232fb7b0742fae72f84a4e2a62c39b1d7a355117e,neg_0000,Saya tidak puas dengan peralatan rumah. susah digunakan.
-875,1,POSITIF,891bf922eea538612d02473c5becefbe7557cff34f9e0ac0d2fddc1947612bf2,pos_0004,"layanan kurir ini harga terjangkau, pasti beli lagi."
-902,1,POSITIF,ec5fdda78982cf11b0d335f25efe7321b3ea409effb52e7afad1dc9929319b44,pos_0014,"Saya senang, aplikasi ini sangat bagus."
-916,1,POSITIF,213a0a1dad0dc5cd59d7af50b8af4584c24806007ff38322748609baa382f438,pos_0014,"Saya puas, mainan anak harga terjangkau."
-918,1,POSITIF,bf7b963c503b8b2247556f6480bccf7a5db0201a5b1c0b4da73238d585dcadd4,pos_0014,"Saya puas, minuman harga terjangkau."
-949,0,NEGATIF,e1549cabe041650c2ecbb62d3dc562389f0e4fa6aaecb3b9af9102fa5de9005b,neg_0000,Saya kecewa dengan makanan. tidak sesuai foto.
-952,0,NEGATIF,eb20d6fb46ad3153d007cc57214c5ec63b5573dcb8fb0c8e34c1e436a6dedbdd,neg_0000,Saya kecewa dengan makanan. susah digunakan.
-961,0,NEGATIF,21d977260a7c9964e0646952c26bf4d8ef84ec88927bf3bac2d8ae0a04d03480,neg_0000,Saya kecewa dengan aplikasi ini. bahan terasa murahan.
-983,0,NEGATIF,25e546ee4a978509d540b0c4cd83df11694cfca8d2b8bafeee5c469e57d3aff1,neg_0000,Saya kecewa dengan layanan kurir. harga mahal tidak sepadan.
-993,1,POSITIF,693c8119a97bbcfaa1b1fc36c6c55b7e1d9af21df8457335a9ab2790c1726d1d,pos_0004,"aplikasi ini ini pelayanan ramah, pasti beli lagi."
-997,0,NEGATIF,a3feab2648cbf83c5511d7b4739de3240ccb2630b3b1b58b05c2abb197f00fff,neg_0000,Saya tidak puas dengan pakaian. rusak saat sampai.
-1003,0,NEGATIF,e1e44c31cc3705e0fbc0e64fb18c7f1d6bc7d350988a6f4209d54e6af504df98,neg_0000,Saya menyesal dengan pakaian. tidak sesuai foto.
-1012,0,NEGATIF,ada360526dd37cab126efe5f37c4b7ff42875edf920df80ab8b982b0d0130d68,neg_0000,Saya kecewa dengan produk elektronik. kualitas buruk.
-1019,1,POSITIF,490450d400b0be8e928a460addce83f7fb1f8e32888a69c4dd270a6d79519e89,pos_0004,"mainan anak ini pengiriman tepat waktu, pasti beli lagi."
-1039,0,NEGATIF,282c13fc3d61a79e85f6f2f4fca08ed4cd04e8ddfb3737cbabacd5245cdd5739,neg_0000,Saya tidak puas dengan layanan kurir. rusak saat sampai.
-1059,0,NEGATIF,e6ef6a63492379eccdffe7b4af8719f2cae338d984cd6a3691fc24c9cd2e3b7e,neg_0000,Saya kecewa dengan aplikasi ini. susah digunakan.
-1064,0,NEGATIF,65918656d7dfc89f45635b02d60ca636f7fa839a721d9ff5e044b5d65bb138c1,neg_0000,Saya menyesal dengan peralatan rumah. bahan terasa murahan.
-1073,1,POSITIF,e44af2011010ef32efdbd3b8f4576ab054cafd9b12462a0ded432cb070b5ba7c,pos_0014,"Saya puas, pakaian kualitas premium."
-1098,0,NEGATIF,37d03754f24c279bccc4656404ea35e35b85e4c731a97e509880a76c739dbfd4,neg_0000,Saya gagal dengan perlengkapan olahraga. rusak saat sampai.
-1110,1,POSITIF,693c8119a97bbcfaa1b1fc36c6c55b7e1d9af21df8457335a9ab2790c1726d1d,pos_0004,"aplikasi ini ini pelayanan ramah, pasti beli lagi."
-1119,1,POSITIF,02b78d45997dc167fdaf0afd6f0941559e4ed2d8ae09238a3689df26f686f4a7,pos_0004,"pakaian ini pengiriman tepat waktu, pasti beli lagi."
-1129,0,NEGATIF,29631b3ef0c5fff3d4d2d7a2a568a41ddc9732c11bd91381712820f8b37e0d0a,neg_0000,Saya menyesal dengan produk elektronik. rusak saat sampai.
-1131,1,POSITIF,0436234016fb36dfd81f994464922a59aa444210ac2d29d5fc9e71619b7da2e7,pos_0014,"Saya recommended, makanan tampilan menarik."
-1132,0,NEGATIF,c2366cda42f9106dc419a32b79e3d2f98c20c3964f50708a7b25d6e6ba17b868,neg_0000,Saya tidak puas dengan perlengkapan olahraga. tidak ada respon CS.
-1144,1,POSITIF,c1a8dbdd42023fc39dfc4861780b2262fd3933a61be6f14778ed204c565c17ce,pos_0004,"minuman ini mudah digunakan, pasti beli lagi."
-1148,0,NEGATIF,e963f961c4e7fedccf66c8ef51dfe7323422a0e92c786259d903dbaa422d9833,neg_0000,Saya tidak recommended dengan makanan. pengiriman terlambat.
-1150,1,POSITIF,c547cc4f6f1e83494dcb7635736dcf151afae0e9ca24785724346c6fb5f889c3,pos_0014,"Saya puas, produk elektronik pelayanan ramah."
-1152,1,POSITIF,436958299abe6774a500ae56cbff25048529d869541cf881c1cdbf7b1bcfe531,pos_0014,"Saya senang, produk elektronik luar biasa."
-1156,1,POSITIF,3b10d8216ffcf79d7bec9c7a846cad98f26d68aa7b2bc84173b8efe447e90304,pos_0004,"pakaian ini memuaskan, pasti beli lagi."
-1158,0,NEGATIF,f5089bdc038dbb3b096dd626aefb63058403880887567aeda4ae10a72ba73284,neg_0000,Saya gagal dengan produk elektronik. harga mahal tidak sepadan.
-1161,1,POSITIF,c6bf9f296b9154a1c6d7c0364cf17c25913af9e3dcbc8d09b3ffcc4625d294f9,pos_0014,"Saya recommended, perlengkapan olahraga pengiriman tepat waktu."
-1169,1,POSITIF,1acb1378a202ff32da1ba9e2f25ae91bf74c8fcdf48016df847d075b71bf7f35,pos_0004,"peralatan rumah ini pengiriman tepat waktu, pasti beli lagi."
-1182,1,POSITIF,7867bc68590757c622b9a5310274fafcb0f3fd9583f0810f63f26d09aaf6d4c2,pos_0014,"Saya mantap, pakaian memuaskan."
-1192,1,POSITIF,97af6486a0ce35b73d743393a7b9db8434de1c5dd52774e51ef98da2da21f2ac,pos_0014,"Saya mantap, pakaian kualitas premium."
-1196,1,POSITIF,6a0e2bcdb4d8c930d5cbf5113f4ea27f2b0f99c4b41be2b054acf4ceaa0ffc58,pos_0004,"buku ini luar biasa, pasti beli lagi."
+4,1,POSITIF,80f4132a-0952c874-f0f40763-ba8b9151-8d9ccf59-94a39c32-ff1403fc-a1a1cb77,pos_0004,"makanan ini cepat dan aman, pasti beli lagi."
+8,1,POSITIF,ec3abf6b-71ddb40f-979eda6e-062176b9-b8e1f5a5-4fad0fa0-864e2197-37d90694,pos_0004,"perlengkapan olahraga ini tampilan menarik, pasti beli lagi."
+13,1,POSITIF,07d40046-91aede9b-7988fd3f-dbeb5771-b74e4ad1-6ed23b21-e407da15-0f3b1544,pos_0004,"mainan anak ini mudah digunakan, pasti beli lagi."
+15,1,POSITIF,4f1b1b3b-523185d9-b79108fb-1aad176e-42df6594-bc718be7-5852d944-c8ea27f7,pos_0014,"Saya recommended, makanan kualitas premium."
+22,1,POSITIF,12a42649-d8501dfe-5cf7b9c3-34aa4782-0169ac01-f3988133-a809d74f-359c4c98,pos_0004,"peralatan rumah ini pelayanan ramah, pasti beli lagi."
+27,0,NEGATIF,e97c909d-50123a0d-6c570354-2b939a41-f6a04f2f-705c5e41-334d6ec2-6a309460,neg_0000,Saya menyesal dengan layanan kurir. harga mahal tidak sepadan.
+28,1,POSITIF,932c4395-eca829b5-c809c132-20c703fa-f01120d2-3862c2f7-80bd8105-4e1c08c9,pos_0004,"buku ini pelayanan ramah, pasti beli lagi."
+35,1,POSITIF,247f9532-36d65855-fcb074fe-70bf648e-d37aa57f-48400d33-862811b2-434ab501,pos_0014,"Saya puas, aplikasi ini harga terjangkau."
+46,0,NEGATIF,dd2022c5-3ff60db3-055725e9-773f46c2-ad083c91-de4b6bba-88dd6306-5e7a6b01,neg_0000,Saya tidak recommended dengan layanan kurir. bahan terasa murahan.
+47,1,POSITIF,4a0b2786-bcb8917c-a8e94612-cb020477-cfd02701-af016ef1-171f4507-9cc72253,pos_0014,"Saya puas, pakaian tampilan menarik."
+48,1,POSITIF,4f2ed17d-4a8c139c-65c9ae22-85e09c00-2fe428ec-fec5fb5d-78d51da5-01d2eb5e,pos_0004,"aplikasi ini ini pengiriman tepat waktu, pasti beli lagi."
+49,1,POSITIF,44693261-57b846d9-0ad6699c-e0cea8fc-59a43c9e-45811944-8b6f3f1a-2a39e712,pos_0004,"produk elektronik ini mudah digunakan, pasti beli lagi."
+52,1,POSITIF,a72f541f-325c84e5-d2b93e23-ed67e4c8-4b283622-8abe4d20-bead5b30-3bead93f,pos_0004,"aplikasi ini ini luar biasa, pasti beli lagi."
+69,1,POSITIF,3521ab5c-a0bc720c-9409cb44-908b0610-d1d1a4dc-f97ab3b1-9d72e6fe-b0770c17,pos_0014,"Saya puas, peralatan rumah pelayanan ramah."
+86,0,NEGATIF,0cf55c5a-3fab3584-38610767-9fd0a296-85c46c54-14215665-9e7c232d-7bde021e,neg_0000,Saya menyesal dengan aplikasi ini. rusak saat sampai.
+92,0,NEGATIF,c2c63061-a8488aa3-e1a55c3c-a7cc271e-88cabb04-5460ef30-04b74ecc-95fddde4,neg_0000,Saya tidak puas dengan mainan anak. kualitas buruk.
+95,0,NEGATIF,075ba112-9a1eeb89-7891ba6c-7cd8a6b9-e73c9725-0cff6385-3f3ac191-482cac0d,neg_0000,Saya kecewa dengan aplikasi ini. kualitas buruk.
+100,0,NEGATIF,b3682dc8-3f716b15-4da46252-727f4dab-c0aae538-b3e22cef-47d7901b-a6c3fd19,neg_0000,Saya menyesal dengan mainan anak. pelayanan lambat.
+110,1,POSITIF,2b9b50e1-c3ce2ec4-d2e82621-ee9e2a7b-77a2e557-4708912a-2a4c057f-00f989f0,pos_0014,"Saya recommended, peralatan rumah tampilan menarik."
+119,0,NEGATIF,0c6801eb-477ed1dc-4717d087-d116da87-089fc864-dc434f3c-c67c44b1-c157a2ae,neg_0000,Saya gagal dengan minuman. pelayanan lambat.
+137,1,POSITIF,5b5ed3e3-86c0360b-c914dc7e-fe13b927-61e7106e-e9649bb4-2958c6b2-d45d0bf4,pos_0014,"Saya senang, mainan anak sangat bagus."
+139,0,NEGATIF,892d38e1-2416e842-6f3dc81e-dcfe1882-9bb285c1-57688a2d-b1b53f79-0292d868,neg_0000,Saya kecewa dengan minuman. pengiriman terlambat.
+148,0,NEGATIF,8c684e15-27d52a61-ed125179-7b8eb1a0-96bc3f77-20ef216a-9e2a5abc-47a91f08,neg_0000,Saya gagal dengan produk elektronik. rusak saat sampai.
+162,1,POSITIF,c9979a0c-84bf85ae-42c6300b-fa4ded48-a8ee6254-14be9514-6b159cc0-8992cde2,pos_0014,"Saya senang, makanan kualitas premium."
+165,1,POSITIF,c1a8dbdd-42023fc3-9dfc4861-780b2262-fd3933a6-1be6f147-78ed204c-565c17ce,pos_0004,"minuman ini mudah digunakan, pasti beli lagi."
+174,0,NEGATIF,3c049af2-88d7b40d-792718f0-d74dee09-907c4030-3233c6b4-ca114072-421aa81c,neg_0000,Saya gagal dengan buku. harga mahal tidak sepadan.
+178,1,POSITIF,ded5aa5b-7b42ec26-1ed75b81-7f68ab48-ab4e15e9-1ebd4a83-b85a3f3c-0f88ecb9,pos_0004,"minuman ini pengiriman tepat waktu, pasti beli lagi."
+180,1,POSITIF,0491344e-70c6eead-69179c07-9c0e1dda-281d48ec-b03e89e2-4467f795-2b1fb4fb,pos_0004,"mainan anak ini memuaskan, pasti beli lagi."
+184,1,POSITIF,5dd2d0ba-d8d8b58a-62a68aeb-f35312f7-63c9eeb0-ea17057d-9b870c17-d0d38a69,pos_0014,"Saya senang, makanan tampilan menarik."
+187,0,NEGATIF,ba7c9fde-4f6fe4c7-e90613c5-791eb0b3-01637577-d1e23776-ad4f2203-53cd6e8d,neg_0000,Saya gagal dengan minuman. harga mahal tidak sepadan.
+192,1,POSITIF,74ec86df-afbed1d9-4f43197a-cd24c5f5-4eb4b448-9f06a037-e04f87a1-1b8ad389,pos_0014,"Saya senang, produk elektronik kualitas premium."
+208,1,POSITIF,3d91ffba-5fc72e30-2c539a69-ea4196c1-6475a31a-1f26cc74-e4b6afb2-2834e384,pos_0004,"makanan ini memuaskan, pasti beli lagi."
+216,1,POSITIF,be9a7542-40d76a50-9f3e85f9-7e2c3b04-e432096b-5ed29fb2-c07aec8b-bb320aec,pos_0004,"aplikasi ini ini harga terjangkau, pasti beli lagi."
+257,1,POSITIF,4c372df5-afe7d6be-42b85e82-1a6cb2d7-415cf947-1e09e518-cfed9861-ec0ad7d6,pos_0004,"minuman ini tampilan menarik, pasti beli lagi."
+267,0,NEGATIF,75263400-1661a49e-f1231a62-4f445159-e1355018-679bb8f0-41dbf88f-87db9927,neg_0000,Saya gagal dengan perlengkapan olahraga. bahan terasa murahan.
+273,1,POSITIF,bc04af0d-881cf953-4632cb35-577a6a58-b778166b-48018cf4-313e8bbc-cae80bbd,pos_0004,"pakaian ini luar biasa, pasti beli lagi."
+275,1,POSITIF,2e2603aa-037aacee-5d1c6979-47e9e365-b50b017b-10774cbe-7d5a32c3-17205734,pos_0004,"perlengkapan olahraga ini luar biasa, pasti beli lagi."
+287,1,POSITIF,a7a0803d-2edcfc9c-aff3fb3f-d010173b-53fc863a-3e3fa972-a918aa55-9e1f193f,pos_0014,"Saya mantap, perlengkapan olahraga pengiriman tepat waktu."
+299,1,POSITIF,5b5ed3e3-86c0360b-c914dc7e-fe13b927-61e7106e-e9649bb4-2958c6b2-d45d0bf4,pos_0014,"Saya senang, mainan anak sangat bagus."
+307,0,NEGATIF,3e417a0d-cd0e5e7b-0401d3ff-855d8fba-9e8d558e-b98f323c-de409c45-73fdc7bf,neg_0000,Saya tidak puas dengan mainan anak. bahan terasa murahan.
+314,1,POSITIF,bf53e84c-71961c83-de886055-a5dfda8e-90673ebc-2a5c9fc7-e5791071-1cef6a40,pos_0014,"Saya puas, layanan kurir pengiriman tepat waktu."
+317,1,POSITIF,95c2b310-f6d5ddf5-c62b8708-3549ab7e-e3d0c9d1-d99c7154-b5a93c00-e37f7234,pos_0014,"Saya mantap, produk elektronik pengiriman tepat waktu."
+338,1,POSITIF,93f24ab9-454d988d-64652459-f1c175d2-b65da272-ee1cc477-15b55524-f911bea3,pos_0004,"buku ini harga terjangkau, pasti beli lagi."
+342,0,NEGATIF,02460f2e-0a38e9d8-513db44c-7dca53e9-354239bd-954363f4-b485b823-474f9bd2,neg_0000,Saya tidak recommended dengan minuman. sangat mengecewakan.
+347,1,POSITIF,2cc55127-f6da7486-802aa844-66c3a498-d1e72aee-7c401c95-d0979168-3be2f051,pos_0014,"Saya senang banget, produk elektronik pengiriman tepat waktu."
+360,1,POSITIF,4e09c9a8-54fadfe8-b0791b23-fdf99e4a-ff870d5f-7434b656-a396d961-7b842b89,pos_0014,"Saya senang banget, perlengkapan olahraga luar biasa."
+362,1,POSITIF,891bf922-eea53861-2d02473c-5becefbe-7557cff3-4f9e0ac0-d2fddc19-47612bf2,pos_0004,"layanan kurir ini harga terjangkau, pasti beli lagi."
+378,0,NEGATIF,ac1759c0-38823348-63459711-5c8abc32-c2d49e47-ab4f6e78-d28a3828-88922ccf,neg_0000,Saya tidak recommended dengan mainan anak. harga mahal tidak sepadan.
+397,1,POSITIF,eb6d2953-d333922b-aeb432a1-5d70b392-f55e7541-65e70242-3774dc03-5c879955,pos_0014,"Saya recommended, mainan anak mudah digunakan."
+398,0,NEGATIF,6ee720f7-33ec70ab-3cb0ec8b-bdcc1ed1-6d2d643b-6667242c-8a826fbc-1c7fab33,neg_0000,Saya gagal dengan pakaian. rusak saat sampai.
+402,0,NEGATIF,503da415-7c8f08ba-31d5e121-a8d47ef0-7749580d-c7e99fe3-da297739-97cd9d56,neg_0000,Saya menyesal dengan produk elektronik. bahan terasa murahan.
+490,1,POSITIF,9ada03c7-29c2b280-cc2d9df6-4f463901-abc8d929-a6de7fdb-7549580a-ee23cbb7,pos_0004,"pakaian ini sangat bagus, pasti beli lagi."
+505,1,POSITIF,8535dea1-ffb0fe79-d78f376a-236d2e8d-476970e8-568d54b7-96869bf8-8ed616b9,pos_0014,"Saya recommended, pakaian pelayanan ramah."
+506,1,POSITIF,9d0c9316-4cb261d7-912d82d6-31a9fe78-1493d073-3ae0d30a-88b20c32-16ce9436,pos_0004,"buku ini cepat dan aman, pasti beli lagi."
+513,1,POSITIF,a4c8adb1-f118381c-86a9eb49-f2efa742-a1b3c0c1-f1b71956-2a830155-cf9e053f,pos_0014,"Saya recommended, buku harga terjangkau."
+519,1,POSITIF,9ada03c7-29c2b280-cc2d9df6-4f463901-abc8d929-a6de7fdb-7549580a-ee23cbb7,pos_0004,"pakaian ini sangat bagus, pasti beli lagi."
+525,1,POSITIF,6529c954-7d6e93e6-48492bde-3a720ce7-43c2e86b-e9956cd6-91934cae-df51c7c6,pos_0014,"Saya recommended, mainan anak cepat dan aman."
+553,0,NEGATIF,4f2e7a30-72bdd5fe-1eb29417-dca49c96-82458a29-6645f607-d420cc31-650f1dc0,neg_0000,Saya menyesal dengan aplikasi ini. harga mahal tidak sepadan.
+595,1,POSITIF,65fa1908-7b2a8a6f-3f33a259-c09536c6-5a32bc69-33ee3cd7-5604a797-92f7d3ff,pos_0014,"Saya senang, produk elektronik tampilan menarik."
+598,1,POSITIF,2a1c829f-4687b830-1649f2db-3dbb6ed3-06ca372c-a04e3667-24b9bec0-8f65c5a3,pos_0004,"pakaian ini cepat dan aman, pasti beli lagi."
+628,1,POSITIF,a7306363-b4a256a7-a3d2341d-b47adf29-c5302b4e-7ebd4bd1-70fa5ae8-caf8588e,pos_0014,"Saya senang, peralatan rumah harga terjangkau."
+630,1,POSITIF,1d1bf6f7-13fe3103-ec0c6168-3fec7b98-49a549c2-6543ecd3-6e037c16-40b2855e,pos_0014,"Saya senang banget, produk elektronik mudah digunakan."
+636,1,POSITIF,495468ea-43d40ab2-2b19592c-773cca0f-5809454c-a5e9ade5-e1e83703-b0e56a85,pos_0004,"peralatan rumah ini tampilan menarik, pasti beli lagi."
+669,1,POSITIF,9f613b5c-c2889922-2efe9faf-b45d5dbb-7603a753-c7a03b38-6ddff32f-b226b8c8,pos_0004,"makanan ini sangat bagus, pasti beli lagi."
+691,0,NEGATIF,67e3bfad-05131c9e-39a10277-93291fda-b227506a-89e68da9-e826f8e3-ac901dc5,neg_0000,Saya tidak puas dengan layanan kurir. tidak sesuai foto.
+694,1,POSITIF,b94e39e5-b7dafb70-5c0cef6a-52cbea42-147f0baf-11128a91-4409f5ae-b764a8aa,pos_0014,"Saya senang, aplikasi ini tampilan menarik."
+697,0,NEGATIF,ab97b487-137aa046-70e4a250-70b6d34d-7f4f4df1-ec876c2c-e3147ced-fe2fa798,neg_0000,Saya tidak recommended dengan buku. tidak sesuai foto.
+704,1,POSITIF,a4f8ad74-21ae754a-a3d73837-b0265d8a-327c9ed7-f25a111f-344fabc3-2739c046,pos_0004,"minuman ini cepat dan aman, pasti beli lagi."
+728,1,POSITIF,243cdde3-d80ec907-885268a0-1108df72-84cf7d38-73dcc828-b9dea1b7-41d60429,pos_0014,"Saya senang banget, peralatan rumah mudah digunakan."
+733,1,POSITIF,0940ae51-dee70157-ba2993b8-2768c2ab-ac529a05-ee7a9e04-74fb5df0-5a17713e,pos_0014,"Saya recommended, produk elektronik memuaskan."
+734,1,POSITIF,093c8724-ef452592-b38d4c5a-7314994e-784c2abf-2a5c1974-55eb4f04-b2d3806d,pos_0014,"Saya mantap, makanan harga terjangkau."
+742,0,NEGATIF,78d5bafa-79b8de06-e8e15162-3ad55151-d2c93094-b9460eef-1c0e11cb-156a85b6,neg_0000,Saya gagal dengan minuman. kualitas buruk.
+753,1,POSITIF,cd50a312-173669f2-15c962ea-fc9832e9-130de296-fe55b3c5-9c065e8d-c0af6c84,pos_0004,"aplikasi ini ini mudah digunakan, pasti beli lagi."
+757,1,POSITIF,74ec86df-afbed1d9-4f43197a-cd24c5f5-4eb4b448-9f06a037-e04f87a1-1b8ad389,pos_0014,"Saya senang, produk elektronik kualitas premium."
+758,1,POSITIF,a708c4da-d981d4ef-3849cbb1-dc6ba9ae-d7f3a0f7-8229e974-15c58df7-ed9ccc67,pos_0004,"mainan anak ini sangat bagus, pasti beli lagi."
+763,1,POSITIF,ec3abf6b-71ddb40f-979eda6e-062176b9-b8e1f5a5-4fad0fa0-864e2197-37d90694,pos_0004,"perlengkapan olahraga ini tampilan menarik, pasti beli lagi."
+771,1,POSITIF,0cb32e25-1eafc25d-558ab62f-041435e3-db0e30dc-3db5ee15-580efae3-b8a5fae9,pos_0014,"Saya recommended, makanan pengiriman tepat waktu."
+772,1,POSITIF,d2826ab9-2efeec05-ce335a76-f10697d6-647d2e3d-e7ec6359-8eb5d4fc-e74abd6d,pos_0004,"layanan kurir ini luar biasa, pasti beli lagi."
+774,1,POSITIF,2e2603aa-037aacee-5d1c6979-47e9e365-b50b017b-10774cbe-7d5a32c3-17205734,pos_0004,"perlengkapan olahraga ini luar biasa, pasti beli lagi."
+781,0,NEGATIF,bd655448-8cf92317-d1eaea89-c56cb1f5-cd2b1c90-e528e1d7-8f203420-61642236,neg_0000,Saya menyesal dengan buku. pelayanan lambat.
+782,1,POSITIF,9a7188c0-1172fa57-a61a551e-e4384d7a-e29fa5ff-fea4047d-51738832-3df03e0c,pos_0014,"Saya senang banget, pakaian sangat bagus."
+794,0,NEGATIF,cd1a2baf-f3101568-f35255b2-763789dd-ef2212a4-e77bcb9f-4e50119f-dedd054f,neg_0000,Saya kecewa dengan minuman. harga mahal tidak sepadan.
+830,1,POSITIF,90208282-2c9fb5f2-c99da8ec-35763320-169576b1-24baba73-c1ffce8d-06b21081,pos_0004,"peralatan rumah ini harga terjangkau, pasti beli lagi."
+839,1,POSITIF,5ce42a43-14ff4398-daad3ee6-10a54831-3695f5fb-8800cbc2-821568e4-f7faae4d,pos_0014,"Saya puas, makanan tampilan menarik."
+868,0,NEGATIF,a500962b-0baf387e-69ac2ec2-a8deccc7-ecac6e86-1e586021-75572cd8-4d494749,neg_0000,Saya kecewa dengan layanan kurir. kualitas buruk.
+869,0,NEGATIF,d3052de6-cc7b3030-b3439e82-32fb7b07-42fae72f-84a4e2a6-2c39b1d7-a355117e,neg_0000,Saya tidak puas dengan peralatan rumah. susah digunakan.
+875,1,POSITIF,891bf922-eea53861-2d02473c-5becefbe-7557cff3-4f9e0ac0-d2fddc19-47612bf2,pos_0004,"layanan kurir ini harga terjangkau, pasti beli lagi."
+902,1,POSITIF,ec5fdda7-8982cf11-b0d335f2-5efe7321-b3ea409e-ffb52e7a-fad1dc99-29319b44,pos_0014,"Saya senang, aplikasi ini sangat bagus."
+916,1,POSITIF,213a0a1d-ad0dc5cd-59d7af50-b8af4584-c2480600-7ff38322-748609ba-a382f438,pos_0014,"Saya puas, mainan anak harga terjangkau."
+918,1,POSITIF,bf7b963c-503b8b22-47556f64-80bccf7a-5db0201a-5b1c0b4d-a73238d5-85dcadd4,pos_0014,"Saya puas, minuman harga terjangkau."
+949,0,NEGATIF,e1549cab-e041650c-2ecbb62d-3dc56238-9f0e4fa6-aaecb3b9-af9102fa-5de9005b,neg_0000,Saya kecewa dengan makanan. tidak sesuai foto.
+952,0,NEGATIF,eb20d6fb-46ad3153-d007cc57-214c5ec6-3b5573dc-b8fb0c8e-34c1e436-a6dedbdd,neg_0000,Saya kecewa dengan makanan. susah digunakan.
+961,0,NEGATIF,21d97726-0a7c9964-e0646952-c26bf4d8-ef84ec88-927bf3ba-c2d8ae0a-04d03480,neg_0000,Saya kecewa dengan aplikasi ini. bahan terasa murahan.
+983,0,NEGATIF,25e546ee-4a978509-d540b0c4-cd83df11-694cfca8-d2b8bafe-ee5c469e-57d3aff1,neg_0000,Saya kecewa dengan layanan kurir. harga mahal tidak sepadan.
+993,1,POSITIF,693c8119-a97bbcfa-a1b1fc36-c6c55b7e-1d9af21d-f8457335-a9ab2790-c1726d1d,pos_0004,"aplikasi ini ini pelayanan ramah, pasti beli lagi."
+997,0,NEGATIF,a3feab26-48cbf83c-5511d7b4-739de324-0ccb2630-b3b1b58b-05c2abb1-97f00fff,neg_0000,Saya tidak puas dengan pakaian. rusak saat sampai.
+1003,0,NEGATIF,e1e44c31-cc3705e0-fbc0e64f-b18c7f1d-6bc7d350-988a6f42-09d54e6a-f504df98,neg_0000,Saya menyesal dengan pakaian. tidak sesuai foto.
+1012,0,NEGATIF,ada36052-6dd37cab-126efe5f-37c4b7ff-42875edf-920df80a-b8b982b0-d0130d68,neg_0000,Saya kecewa dengan produk elektronik. kualitas buruk.
+1019,1,POSITIF,490450d4-00b0be8e-928a460a-ddce83f7-fb1f8e32-888a69c4-dd270a6d-79519e89,pos_0004,"mainan anak ini pengiriman tepat waktu, pasti beli lagi."
+1039,0,NEGATIF,282c13fc-3d61a79e-85f6f2f4-fca08ed4-cd04e8dd-fb3737cb-abacd524-5cdd5739,neg_0000,Saya tidak puas dengan layanan kurir. rusak saat sampai.
+1059,0,NEGATIF,e6ef6a63-492379ec-cdffe7b4-af8719f2-cae338d9-84cd6a36-91fc24c9-cd2e3b7e,neg_0000,Saya kecewa dengan aplikasi ini. susah digunakan.
+1064,0,NEGATIF,65918656-d7dfc89f-45635b02-d60ca636-f7fa839a-721d9ff5-e044b5d6-5bb138c1,neg_0000,Saya menyesal dengan peralatan rumah. bahan terasa murahan.
+1073,1,POSITIF,e44af201-1010ef32-efdbd3b8-f4576ab0-54cafd9b-12462a0d-ed432cb0-70b5ba7c,pos_0014,"Saya puas, pakaian kualitas premium."
+1098,0,NEGATIF,37d03754-f24c279b-ccc46564-04ea35e3-5b85e4c7-31a97e50-9880a76c-739dbfd4,neg_0000,Saya gagal dengan perlengkapan olahraga. rusak saat sampai.
+1110,1,POSITIF,693c8119-a97bbcfa-a1b1fc36-c6c55b7e-1d9af21d-f8457335-a9ab2790-c1726d1d,pos_0004,"aplikasi ini ini pelayanan ramah, pasti beli lagi."
+1119,1,POSITIF,02b78d45-997dc167-fdaf0afd-6f094155-9e4ed2d8-ae09238a-3689df26-f686f4a7,pos_0004,"pakaian ini pengiriman tepat waktu, pasti beli lagi."
+1129,0,NEGATIF,29631b3e-f0c5fff3-d4d2d7a2-a568a41d-dc9732c1-1bd91381-712820f8-b37e0d0a,neg_0000,Saya menyesal dengan produk elektronik. rusak saat sampai.
+1131,1,POSITIF,04362340-16fb36df-d81f9944-64922a59-aa444210-ac2d29d5-fc9e7161-9b7da2e7,pos_0014,"Saya recommended, makanan tampilan menarik."
+1132,0,NEGATIF,c2366cda-42f9106d-c419a32b-79e3d2f9-8c20c396-4f50708a-7b25d6e6-ba17b868,neg_0000,Saya tidak puas dengan perlengkapan olahraga. tidak ada respon CS.
+1144,1,POSITIF,c1a8dbdd-42023fc3-9dfc4861-780b2262-fd3933a6-1be6f147-78ed204c-565c17ce,pos_0004,"minuman ini mudah digunakan, pasti beli lagi."
+1148,0,NEGATIF,e963f961-c4e7fedc-cf66c8ef-51dfe732-3422a0e9-2c786259-d903dbaa-422d9833,neg_0000,Saya tidak recommended dengan makanan. pengiriman terlambat.
+1150,1,POSITIF,c547cc4f-6f1e8349-4dcb7635-736dcf15-1afae0e9-ca247857-24346c6f-b5f889c3,pos_0014,"Saya puas, produk elektronik pelayanan ramah."
+1152,1,POSITIF,43695829-9abe6774-a500ae56-cbff2504-8529d869-541cf881-c1cdbf7b-1bcfe531,pos_0014,"Saya senang, produk elektronik luar biasa."
+1156,1,POSITIF,3b10d821-6ffcf79d-7bec9c7a-846cad98-f26d68aa-7b2bc841-73b8efe4-47e90304,pos_0004,"pakaian ini memuaskan, pasti beli lagi."
+1158,0,NEGATIF,f5089bdc-038dbb3b-096dd626-aefb6305-84038808-87567aed-a4ae10a7-2ba73284,neg_0000,Saya gagal dengan produk elektronik. harga mahal tidak sepadan.
+1161,1,POSITIF,c6bf9f29-6b9154a1-c6d7c036-4cf17c25-913af9e3-dcbc8d09-b3ffcc46-25d294f9,pos_0014,"Saya recommended, perlengkapan olahraga pengiriman tepat waktu."
+1169,1,POSITIF,1acb1378-a202ff32-da1ba9e2-f25ae91b-f74c8fcd-f48016df-847d075b-71bf7f35,pos_0004,"peralatan rumah ini pengiriman tepat waktu, pasti beli lagi."
+1182,1,POSITIF,7867bc68-590757c6-22b9a531-0274fafc-b0f3fd95-83f0810f-63f26d09-aaf6d4c2,pos_0014,"Saya mantap, pakaian memuaskan."
+1192,1,POSITIF,97af6486-a0ce35b7-3d743393-a7b9db84-34de1c5d-d52774e5-1ef98da2-da21f2ac,pos_0014,"Saya mantap, pakaian kualitas premium."
+1196,1,POSITIF,6a0e2bcd-b4d8c930-d5cbf511-3f4ea27f-2b0f99c4-b41be2b0-54acf4ce-aa0ffc58,pos_0004,"buku ini luar biasa, pasti beli lagi."

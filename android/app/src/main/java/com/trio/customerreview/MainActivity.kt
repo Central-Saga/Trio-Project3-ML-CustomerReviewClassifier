@@ -19,7 +19,6 @@ import javax.inject.Inject
  */
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
-
     @Inject
     lateinit var injectedTokenizer: TextTokenizer
 
@@ -50,7 +49,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             ReviewBuddyApp(
                 tokenizerReady = tokenizerReady,
-                onPredictionFailure = ::showPredictionFailure
+                onPredictionFailure = ::showPredictionFailure,
             )
         }
     }

@@ -9,7 +9,6 @@ import com.trio.customerreview.domain.ClassificationResult
  * agar bisa diganti untuk test tanpa mengubah kode produksi.
  */
 interface ReviewRepository {
-
     /**
      * Klasifikasikan teks ulasan.
      *

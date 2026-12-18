@@ -9,7 +9,6 @@ import kotlinx.coroutines.flow.Flow
  * atau Room (future). `Flow` untuk reaktivitas UI.
  */
 interface HistoryRepository {
-
     /** Dapatkan semua riwayat sebagai Flow live data. */
     fun getAll(): Flow<List<HistoryItem>>
 

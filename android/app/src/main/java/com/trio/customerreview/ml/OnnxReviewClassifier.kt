@@ -8,6 +8,7 @@ import android.content.Context
 import com.trio.customerreview.core.AppLogger
 import com.trio.customerreview.domain.ClassificationResult
 import com.trio.customerreview.domain.FailureReason
+import com.trio.customerreview.domain.ReviewClassifier
 import com.trio.customerreview.domain.SentimentLabel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CancellationException
@@ -36,17 +37,26 @@ import kotlin.math.exp
  * - [close] menutup session dan environment.
  */
 @Singleton
-class OnnxReviewClassifier @Inject constructor(
-    @ApplicationContext private val context: Context,
-    private val tokenizer: TextTokenizer
-) : ReviewClassifier, Closeable {
-
+class OnnxReviewClassifier
+@Inject
+constructor(
+    @param:ApplicationContext private val context: Context,
+    private val tokenizer: TextTokenizer,
+) : ReviewClassifier,
+    Closeable {
     private val modelFileName = "model.onnx"
     private val modelManifestName = "model_manifest.json"
 
-    private val environment: OrtEnvironment = OrtEnvironment.getEnvironment()
+    // Lazy inisialisasi ONNX Runtime untuk menghindari memuat native library
+    // di JVM unit test (Robolectric) atau saat aplikasi belum butuh inferensi.
+    private val environment: OrtEnvironment by lazy { OrtEnvironment.getEnvironment() }
 
-    private val sessionOptions = OrtSession.SessionOptions()
+    private val sessionOptions: OrtSession.SessionOptions by lazy {
+        OrtSession.SessionOptions().apply {
+            setIntraOpNumThreads(2)
+            setInterOpNumThreads(1)
+        }
+    }
 
     /**
      * Session ONNX. Dibuat saat inferensi pertama agar kegagalan
@@ -65,11 +75,6 @@ class OnnxReviewClassifier @Inject constructor(
      * Menjalankan akses session secara serial.
      */
     private val sessionMutex = Mutex()
-
-    init {
-        sessionOptions.setIntraOpNumThreads(2)
-        sessionOptions.setInterOpNumThreads(1)
-    }
 
     /**
      * Baca panjang sekuens dari metadata model.
@@ -96,19 +101,18 @@ class OnnxReviewClassifier @Inject constructor(
         }
     }
 
-    private fun readSequenceLengthFromManifest(): Int? {
-        return try {
-            val raw = context.assets
+    private fun readSequenceLengthFromManifest(): Int? = try {
+        val raw =
+            context.assets
                 .open(modelManifestName)
                 .bufferedReader(Charsets.UTF_8)
                 .use { reader -> reader.readText() }
 
-            val json = org.json.JSONObject(raw)
-            json.optInt("max_length", 0).takeIf { it > 0 }
-        } catch (e: Exception) {
-            AppLogger.error(TAG, "Manifest model tidak terbaca, pakai fallback", e)
-            null
-        }
+        val json = org.json.JSONObject(raw)
+        json.optInt("max_length", 0).takeIf { it > 0 }
+    } catch (e: Exception) {
+        AppLogger.error(TAG, "Manifest model tidak terbaca, pakai fallback", e)
+        null
     }
 
     /**
@@ -147,22 +151,23 @@ class OnnxReviewClassifier @Inject constructor(
 
     override suspend fun classify(
         text: String,
-        dispatcher: CoroutineDispatcher
+        dispatcher: CoroutineDispatcher,
     ): ClassificationResult = withContext(dispatcher) {
         if (text.isBlank()) {
             return@withContext ClassificationResult.EmptyInput
         }
 
-        val encoded = try {
-            tokenizer.encode(text, sequenceLength)
-        } catch (e: CancellationException) {
-            throw e
-        } catch (e: Exception) {
-            AppLogger.error(TAG, "Tokenizer tidak tersedia untuk inferensi", e)
-            return@withContext ClassificationResult.Failure(
-                FailureReason.TOKENIZER_UNAVAILABLE
-            )
-        }
+        val encoded =
+            try {
+                tokenizer.encode(text, sequenceLength)
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                AppLogger.error(TAG, "Tokenizer tidak tersedia untuk inferensi", e)
+                return@withContext ClassificationResult.Failure(
+                    FailureReason.TOKENIZER_UNAVAILABLE,
+                )
+            }
 
         if (encoded.inputIds.isEmpty()) {
             return@withContext ClassificationResult.EmptyInput
@@ -183,43 +188,50 @@ class OnnxReviewClassifier @Inject constructor(
      * Jalankan session ONNX. Dipanggil dari dalam [sessionMutex].
      */
     private suspend fun runInference(
-        encoded: TextTokenizer.EncodedInput
+        encoded: TextTokenizer.EncodedInput,
     ): ClassificationResult = sessionMutex.withLock {
         val activeSession = ensureSession()
 
-        val inputIdsTensor = OnnxTensor.createTensor(
-            environment,
-            arrayOf(encoded.inputIds)
-        )
-
-        val attentionMaskTensor = OnnxTensor.createTensor(
-            environment,
-            arrayOf(encoded.attentionMask)
-        )
-
-        val tokenTypeIdsTensor = OnnxTensor.createTensor(
-            environment,
-            arrayOf(encoded.tokenTypeIds)
-        )
-
-        try {
-            val inputs = mapOf(
-                INPUT_IDS to inputIdsTensor,
-                ATTENTION_MASK to attentionMaskTensor,
-                TOKEN_TYPE_IDS to tokenTypeIdsTensor
+        val inputIdsTensor =
+            OnnxTensor.createTensor(
+                environment,
+                arrayOf(encoded.inputIds),
             )
 
-            activeSession.run(inputs).use { outputs ->
-                val logits = outputs[0].value as? Array<FloatArray>
+        val attentionMaskTensor =
+            OnnxTensor.createTensor(
+                environment,
+                arrayOf(encoded.attentionMask),
+            )
 
-                if (logits == null || logits.isEmpty() || logits[0].size < 2) {
+        val tokenTypeIdsTensor =
+            OnnxTensor.createTensor(
+                environment,
+                arrayOf(encoded.tokenTypeIds),
+            )
+
+        try {
+            val inputs =
+                mapOf(
+                    INPUT_IDS to inputIdsTensor,
+                    ATTENTION_MASK to attentionMaskTensor,
+                    TOKEN_TYPE_IDS to tokenTypeIdsTensor,
+                )
+
+            activeSession.run(inputs).use { outputs ->
+                val rawValue = outputs[0].value
+                val logits =
+                    (rawValue as? Array<*>)
+                        ?.firstOrNull() as? FloatArray
+
+                if (logits == null || logits.size < 2) {
                     return@withLock ClassificationResult.Failure(
-                        FailureReason.INFERENCE_ERROR
+                        FailureReason.INFERENCE_ERROR,
                     )
                 }
 
-                val negativeLogit = logits[0][0]
-                val positiveLogit = logits[0][1]
+                val negativeLogit = logits[0]
+                val positiveLogit = logits[1]
 
                 val maxLogit = maxOf(negativeLogit, positiveLogit)
 
@@ -231,15 +243,16 @@ class OnnxReviewClassifier @Inject constructor(
                 val negativeProbability = (negativeExp / total).toFloat()
                 val positiveProbability = (positiveExp / total).toFloat()
 
-                val label = if (positiveProbability >= negativeProbability) {
-                    SentimentLabel.POSITIVE
-                } else {
-                    SentimentLabel.NEGATIVE
-                }
+                val label =
+                    if (positiveProbability >= negativeProbability) {
+                        SentimentLabel.POSITIVE
+                    } else {
+                        SentimentLabel.NEGATIVE
+                    }
 
                 ClassificationResult.Success(
                     label = label,
-                    confidence = maxOf(positiveProbability, negativeProbability)
+                    confidence = maxOf(positiveProbability, negativeProbability),
                 )
             }
         } finally {
@@ -258,10 +271,11 @@ class OnnxReviewClassifier @Inject constructor(
 
         val modelFile = copyModelToInternalStorage()
 
-        val created = environment.createSession(
-            modelFile.absolutePath,
-            sessionOptions
-        )
+        val created =
+            environment.createSession(
+                modelFile.absolutePath,
+                sessionOptions,
+            )
 
         sequenceLength = resolveSequenceLength(created)
         session = created
@@ -269,9 +283,13 @@ class OnnxReviewClassifier @Inject constructor(
     }
 
     override fun close() {
-        session?.close()
+        val activeSession = session
         session = null
-        sessionOptions.close()
+        activeSession?.close()
+        // sessionOptions hanya di-close kalau session pernah dibuat.
+        if (activeSession != null) {
+            sessionOptions.close()
+        }
     }
 
     private companion object {

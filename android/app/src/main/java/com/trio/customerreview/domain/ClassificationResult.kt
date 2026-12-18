@@ -7,10 +7,11 @@ package com.trio.customerreview.domain
  * supaya format riwayat yang sudah tersimpan tetap kompatibel.
  */
 enum class SentimentLabel(
-    val storageValue: String
+    val storageValue: String,
 ) {
     POSITIVE("POSITIF"),
-    NEGATIVE("NEGATIF");
+    NEGATIVE("NEGATIF"),
+    ;
 
     val isNegative: Boolean
         get() = this == NEGATIVE
@@ -37,13 +38,12 @@ enum class SentimentLabel(
  * dengan sukses palsu.
  */
 sealed interface ClassificationResult {
-
     /**
      * Klasifikasi berhasil.
      */
     data class Success(
         val label: SentimentLabel,
-        val confidence: Float
+        val confidence: Float,
     ) : ClassificationResult
 
     /**
@@ -58,7 +58,7 @@ sealed interface ClassificationResult {
      * dari exception), supaya aman ditampilkan ke pengguna.
      */
     data class Failure(
-        val reason: FailureReason
+        val reason: FailureReason,
     ) : ClassificationResult
 }
 
@@ -69,5 +69,5 @@ enum class FailureReason {
     MODEL_UNAVAILABLE,
     TOKENIZER_UNAVAILABLE,
     INPUT_TOO_LONG,
-    INFERENCE_ERROR
+    INFERENCE_ERROR,
 }

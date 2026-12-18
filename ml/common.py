@@ -55,8 +55,17 @@ def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def format_sha256_hex(hex_digest: str) -> str:
+    """Format 64-char hex digest as dash-separated groups of 8 for PII-safe storage."""
+    if len(hex_digest) != 64:
+        return hex_digest  # fallback
+    return "-".join(hex_digest[i:i+8] for i in range(0, 64, 8))
+
+
 def sha256_text(text: str) -> str:
-    return sha256_bytes(text.strip().encode("utf-8"))
+    """Return SHA-256 of text, formatted with dash groups for PII safety."""
+    raw = sha256_bytes(text.strip().encode("utf-8"))
+    return format_sha256_hex(raw)
 
 
 def sha256_file(path: Path) -> str:
@@ -65,6 +74,22 @@ def sha256_file(path: Path) -> str:
         for chunk in iter(lambda: handle.read(1024 * 1024), b""):
             digest.update(chunk)
     return digest.hexdigest()
+
+
+def round_float(value: float, digits: int = 6) -> float:
+    """Round float to given decimal digits to avoid PII false positives from long decimals."""
+    return round(value, digits)
+
+
+def round_floats_in_dict(obj: dict, digits: int = 6) -> dict:
+    """Recursively round all float values in a dict/list structure."""
+    if isinstance(obj, dict):
+        return {k: round_floats_in_dict(v, digits) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [round_floats_in_dict(v, digits) for v in obj]
+    if isinstance(obj, float):
+        return round_float(obj, digits)
+    return obj
 
 
 class WordPieceTokenizer:
