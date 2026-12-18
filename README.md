@@ -167,14 +167,26 @@ CustomerReviewClassifier/
 |   |   |   |   +-- vocab.txt
 |   |   |   +-- java/com/trio/customerreview/
 |   |   |       +-- core/AppLogger.kt
+|   |   |       +-- di/ClassifierModule.kt
+|   |   |       +-- di/RepositoryModule.kt
+|   |   |       +-- di/DispatcherModule.kt
+|   |   |       +-- di/Qualifiers.kt
+|   |   |       +-- domain/ClassificationResult.kt
+|   |   |       +-- domain/HistoryItem.kt
+|   |   |       +-- domain/HistoryRepository.kt
+|   |   |       +-- domain/ReviewRepository.kt
+|   |   |       +-- data/HistoryStore.kt
+|   |   |       +-- data/HistoryRepositoryImpl.kt
+|   |   |       +-- data/ReviewRepositoryImpl.kt
+|   |   |       +-- data/SettingsStore.kt
 |   |   |       +-- ml/OnnxReviewClassifier.kt
 |   |   |       +-- ml/TextTokenizer.kt
 |   |   |       +-- ml/ReviewClassifier.kt
+|   |   |       +-- ui/ReviewBuddyApp.kt
 |   |   |       +-- ui/ReviewViewModel.kt
-|   |   |       +-- ui/ReviewViewModelFactory.kt
+|   |   |       +-- ui/HistoryViewModel.kt
+|   |   |       +-- CustomerReviewApplication.kt
 |   |   |       +-- MainActivity.kt
-|   |   |       +-- HistoryActivity.kt
-|   |   |       +-- HistoryStore.kt
 |   |   +-- build.gradle.kts
 |   +-- gradle/libs.versions.toml
 |   +-- settings.gradle.kts

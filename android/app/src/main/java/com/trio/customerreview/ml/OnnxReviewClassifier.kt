@@ -1,22 +1,25 @@
 package com.trio.customerreview.ml
 
-import android.content.Context
 import ai.onnxruntime.OnnxTensor
 import ai.onnxruntime.OrtEnvironment
 import ai.onnxruntime.OrtSession
 import ai.onnxruntime.TensorInfo
+import android.content.Context
 import com.trio.customerreview.core.AppLogger
 import com.trio.customerreview.domain.ClassificationResult
 import com.trio.customerreview.domain.FailureReason
 import com.trio.customerreview.domain.SentimentLabel
+import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
 import java.io.Closeable
 import java.io.File
+import javax.inject.Inject
+import javax.inject.Singleton
 import kotlin.math.exp
 
 /**
@@ -28,26 +31,35 @@ import kotlin.math.exp
  * - Akses engine diserialisasi dengan [Mutex].
  * - Panjang input diambil dari metadata tensor model,
  *   bukan angka hardcode di UI.
+ * - Session dibuat lazily supaya kegagalan model tidak membuat
+ *   aplikasi crash saat dependency graph dibuat.
  * - [close] menutup session dan environment.
  */
-class OnnxReviewClassifier(
-    private val context: Context,
-    private val tokenizer: TextTokenizer,
-    private val modelFileName: String = "model.onnx",
-    private val modelManifestName: String = "model_manifest.json"
+@Singleton
+class OnnxReviewClassifier @Inject constructor(
+    @ApplicationContext private val context: Context,
+    private val tokenizer: TextTokenizer
 ) : ReviewClassifier, Closeable {
+
+    private val modelFileName = "model.onnx"
+    private val modelManifestName = "model_manifest.json"
 
     private val environment: OrtEnvironment = OrtEnvironment.getEnvironment()
 
     private val sessionOptions = OrtSession.SessionOptions()
 
-    private val session: OrtSession
+    /**
+     * Session ONNX. Dibuat saat inferensi pertama agar kegagalan
+     * model dilaporkan sebagai [FailureReason.MODEL_UNAVAILABLE],
+     * bukan exception saat startup aplikasi.
+     */
+    private var session: OrtSession? = null
 
     /**
      * Panjang sekuens dari metadata model. Nilai default hanya fallback;
      * metadata model adalah sumber kebenaran.
      */
-    private val sequenceLength: Int
+    private var sequenceLength: Int = DEFAULT_SEQUENCE_LENGTH
 
     /**
      * Menjalankan akses session secara serial.
@@ -57,15 +69,6 @@ class OnnxReviewClassifier(
     init {
         sessionOptions.setIntraOpNumThreads(2)
         sessionOptions.setInterOpNumThreads(1)
-
-        val modelFile = copyModelToInternalStorage()
-
-        session = environment.createSession(
-            modelFile.absolutePath,
-            sessionOptions
-        )
-
-        sequenceLength = resolveSequenceLength()
     }
 
     /**
@@ -74,13 +77,13 @@ class OnnxReviewClassifier(
      * Fallback ke metadata tensor input session bila manifest tidak
      * menyediakan nilai.
      */
-    private fun resolveSequenceLength(): Int {
+    private fun resolveSequenceLength(activeSession: OrtSession): Int {
         val fromManifest = readSequenceLengthFromManifest()
         if (fromManifest != null) return fromManifest
 
         return try {
-            // ONNX Runtime 1.30+ API: session.getInputInfo() returns Map<String, NodeInfo>
-            val inputInfoMap = session.inputInfo
+            // ONNX Runtime 1.30+ API: session.inputInfo returns Map<String, NodeInfo>
+            val inputInfoMap = activeSession.inputInfo
             val nodeInfo = inputInfoMap[INPUT_IDS]
             val tensorInfo = nodeInfo?.info as? TensorInfo
 
@@ -150,7 +153,16 @@ class OnnxReviewClassifier(
             return@withContext ClassificationResult.EmptyInput
         }
 
-        val encoded = tokenizer.encode(text, sequenceLength)
+        val encoded = try {
+            tokenizer.encode(text, sequenceLength)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            AppLogger.error(TAG, "Tokenizer tidak tersedia untuk inferensi", e)
+            return@withContext ClassificationResult.Failure(
+                FailureReason.TOKENIZER_UNAVAILABLE
+            )
+        }
 
         if (encoded.inputIds.isEmpty()) {
             return@withContext ClassificationResult.EmptyInput
@@ -173,6 +185,8 @@ class OnnxReviewClassifier(
     private suspend fun runInference(
         encoded: TextTokenizer.EncodedInput
     ): ClassificationResult = sessionMutex.withLock {
+        val activeSession = ensureSession()
+
         val inputIdsTensor = OnnxTensor.createTensor(
             environment,
             arrayOf(encoded.inputIds)
@@ -195,7 +209,7 @@ class OnnxReviewClassifier(
                 TOKEN_TYPE_IDS to tokenTypeIdsTensor
             )
 
-            session.run(inputs).use { outputs ->
+            activeSession.run(inputs).use { outputs ->
                 val logits = outputs[0].value as? Array<FloatArray>
 
                 if (logits == null || logits.isEmpty() || logits[0].size < 2) {
@@ -235,8 +249,28 @@ class OnnxReviewClassifier(
         }
     }
 
+    /**
+     * Buat session ONNX saat pertama dipakai.
+     */
+    private fun ensureSession(): OrtSession {
+        val existing = session
+        if (existing != null) return existing
+
+        val modelFile = copyModelToInternalStorage()
+
+        val created = environment.createSession(
+            modelFile.absolutePath,
+            sessionOptions
+        )
+
+        sequenceLength = resolveSequenceLength(created)
+        session = created
+        return created
+    }
+
     override fun close() {
-        session.close()
+        session?.close()
+        session = null
         sessionOptions.close()
     }
 

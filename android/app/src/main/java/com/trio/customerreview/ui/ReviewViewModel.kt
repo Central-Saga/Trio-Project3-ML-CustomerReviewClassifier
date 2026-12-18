@@ -2,10 +2,16 @@ package com.trio.customerreview.ui
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.trio.customerreview.data.ClassifierReviewRepository
+import com.trio.customerreview.di.DefaultDispatcher
 import com.trio.customerreview.domain.ClassificationResult
 import com.trio.customerreview.domain.FailureReason
+import com.trio.customerreview.domain.HistoryItem
+import com.trio.customerreview.domain.HistoryRepository
+import com.trio.customerreview.domain.ReviewRepository
 import com.trio.customerreview.domain.SentimentLabel
 import com.trio.customerreview.ml.ReviewClassifier
+import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -13,6 +19,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import javax.inject.Inject
 
 /**
  * State UI untuk satu analisis ulasan.
@@ -39,10 +46,24 @@ sealed interface PredictionUiState {
  * Job prediksi dimiliki [viewModelScope], jadi dibatalkan otomatis
  * saat ViewModel dibersihkan. Tidak ada `GlobalScope`/`runBlocking`.
  */
-class ReviewViewModel(
-    private val classifier: ReviewClassifier,
-    private val dispatcher: CoroutineDispatcher = Dispatchers.Default
+@HiltViewModel
+class ReviewViewModel @Inject constructor(
+    private val reviewRepository: ReviewRepository,
+    private val historyRepository: HistoryRepository,
+    @DefaultDispatcher private val dispatcher: CoroutineDispatcher
 ) : ViewModel() {
+
+    /**
+     * Constructor khusus test: classifier palsu tanpa repository riwayat.
+     */
+    constructor(
+        classifier: ReviewClassifier,
+        dispatcher: CoroutineDispatcher = Dispatchers.Default
+    ) : this(
+        reviewRepository = ClassifierReviewRepository(classifier, dispatcher),
+        historyRepository = NoOpHistoryRepository(),
+        dispatcher = dispatcher
+    )
 
     private val _uiState = MutableStateFlow<PredictionUiState>(PredictionUiState.Idle)
 
@@ -70,14 +91,17 @@ class ReviewViewModel(
         _uiState.value = PredictionUiState.Loading
 
         predictionJob = viewModelScope.launch(dispatcher) {
-            val result = classifier.classify(review, dispatcher)
+            val result = reviewRepository.classify(review)
 
             // CancellationException harus diteruskan, bukan ditelan.
             _uiState.value = when (result) {
-                is ClassificationResult.Success -> PredictionUiState.Success(
-                    label = result.label,
-                    confidence = result.confidence
-                )
+                is ClassificationResult.Success -> {
+                    saveHistory(review, result.label, result.confidence)
+                    PredictionUiState.Success(
+                        label = result.label,
+                        confidence = result.confidence
+                    )
+                }
 
                 is ClassificationResult.EmptyInput -> PredictionUiState.Failed(
                     reason = REASON_EMPTY_INPUT
@@ -88,6 +112,24 @@ class ReviewViewModel(
                 )
             }
         }
+    }
+
+    /**
+     * Simpan hasil analisis ke riwayat lokal lewat repository.
+     */
+    private suspend fun saveHistory(
+        review: String,
+        label: SentimentLabel,
+        confidence: Float
+    ) {
+        historyRepository.save(
+            HistoryItem(
+                review = review,
+                label = label.storageValue,
+                confidence = confidence,
+                timestamp = System.currentTimeMillis()
+            )
+        )
     }
 
     /**
