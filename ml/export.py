@@ -41,6 +41,7 @@ from ml.common import (
     encode_text,
     load_tokenizer,
     read_split,
+    round_float,
     sha256_file,
     write_json,
 )
@@ -198,11 +199,11 @@ def main() -> None:
                     "name": "logits",
                     "dtype": "float32",
                     "shape": [1, num_labels],
-                    "values": [float(v) for v in numpy_logits],
+                    "values": [round_float(float(v)) for v in numpy_logits],
                 },
                 "expected_label_id": predicted,
                 "expected_label": LABELS[predicted],
-                "probability": [float(v) for v in probabilities],
+                "probability": [round_float(float(v)) for v in probabilities],
             }
             handle.write(json.dumps(record, ensure_ascii=False) + "\n")
 

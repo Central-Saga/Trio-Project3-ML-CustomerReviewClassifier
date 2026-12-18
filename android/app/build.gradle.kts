@@ -3,15 +3,18 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.ksp)
     alias(libs.plugins.hilt.plugin)
+    alias(libs.plugins.ktlint)
+    alias(libs.plugins.detekt)
 }
 
 android {
     namespace = "com.trio.customerreview"
 
     compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
+        version =
+            release(36) {
+                minorApiLevel = 1
+            }
     }
 
     defaultConfig {
@@ -29,9 +32,9 @@ android {
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile(
-                    "proguard-android-optimize.txt"
+                    "proguard-android-optimize.txt",
                 ),
-                "proguard-rules.pro"
+                "proguard-rules.pro",
             )
         }
     }
@@ -59,7 +62,28 @@ kotlin {
     jvmToolchain(17)
     compilerOptions {
         jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+        allWarningsAsErrors.set(true)
     }
+}
+
+// Ktlint: format + lint Kotlin. Hanya main source set agar task ringkas.
+ktlint {
+    // Artefak ktlint 2.x berada di group io.github.ktlint.core.
+    version.set("2.0.0")
+    filter {
+        exclude { element ->
+            element.file.path.contains("/test/") ||
+                element.file.path.contains("/androidTest/")
+        }
+    }
+}
+
+// Detekt: analisis statis Kotlin. Tanpa baseline; semua pelanggaran harus 0.
+detekt {
+    buildUponDefaultConfig = true
+    allRules = false
+    parallel = true
+    config.setFrom(files(rootProject.file("config/detekt/detekt.yml")))
 }
 
 dependencies {
@@ -98,6 +122,9 @@ dependencies {
 
     testImplementation(libs.junit)
     testImplementation(libs.kotlinx.coroutines.test)
+    testImplementation(libs.robolectric)
+    testImplementation(libs.androidx.test.core.ktx)
+    testImplementation(libs.hilt.android.testing)
 
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

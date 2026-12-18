@@ -14,7 +14,6 @@ import kotlinx.coroutines.sync.withLock
  * di memori selama instance hidup.
  */
 internal class NoOpHistoryRepository : HistoryRepository {
-
     private val mutex = Mutex()
     private val items = MutableStateFlow<List<HistoryItem>>(emptyList())
 

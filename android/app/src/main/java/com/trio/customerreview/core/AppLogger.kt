@@ -15,7 +15,6 @@ import com.trio.customerreview.BuildConfig
  *   confidence, dan durasi.
  */
 object AppLogger {
-
     private const val TAG_PREFIX = "ReviewBuddy"
 
     /**
@@ -48,7 +47,11 @@ object AppLogger {
      * tetapi stack trace tidak pernah berisi isi review karena error
      * dibungkus di boundary inferensi.
      */
-    fun error(tag: String, message: String, throwable: Throwable? = null) {
+    fun error(
+        tag: String,
+        message: String,
+        throwable: Throwable? = null,
+    ) {
         if (!isDebug) return
 
         sink("$TAG_PREFIX/$tag", message, throwable)
@@ -57,7 +60,10 @@ object AppLogger {
     /**
      * Log debug. Hanya aktif di build debug.
      */
-    fun debug(tag: String, message: String) {
+    fun debug(
+        tag: String,
+        message: String,
+    ) {
         if (!isDebug) return
 
         sink("$TAG_PREFIX/$tag", message, null)

@@ -1,7 +1,7 @@
 package com.trio.customerreview.data
 
-import com.trio.customerreview.domain.HistoryItem
 import com.trio.customerreview.data.HistoryStore
+import com.trio.customerreview.domain.HistoryItem
 import com.trio.customerreview.domain.HistoryRepository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -18,10 +18,11 @@ import javax.inject.Singleton
  *eercollect perubahan secara reaktif.
  */
 @Singleton
-class HistoryRepositoryImpl @Inject constructor(
-    private val store: HistoryStore
+class HistoryRepositoryImpl
+@Inject
+constructor(
+    private val store: HistoryStore,
 ) : HistoryRepository {
-
     private val mutex = Mutex()
     private val items = MutableStateFlow<List<HistoryItem>>(emptyList())
 

@@ -17,16 +17,19 @@ import javax.inject.Inject
  * Semua akses penyimpanan lewat [HistoryRepository] (layer data).
  */
 @HiltViewModel
-class HistoryViewModel @Inject constructor(
-    private val historyRepository: HistoryRepository
+class HistoryViewModel
+@Inject
+constructor(
+    private val historyRepository: HistoryRepository,
 ) : ViewModel() {
-
-    val history: StateFlow<List<HistoryItem>> = historyRepository.getAll()
-        .stateIn(
-            scope = viewModelScope,
-            started = SharingStarted.WhileSubscribed(5_000),
-            initialValue = emptyList()
-        )
+    val history: StateFlow<List<HistoryItem>> =
+        historyRepository
+            .getAll()
+            .stateIn(
+                scope = viewModelScope,
+                started = SharingStarted.WhileSubscribed(5_000),
+                initialValue = emptyList(),
+            )
 
     fun clearHistory() {
         viewModelScope.launch {

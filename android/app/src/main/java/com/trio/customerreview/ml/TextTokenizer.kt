@@ -2,10 +2,10 @@ package com.trio.customerreview.ml
 
 import android.content.Context
 import dagger.hilt.android.qualifiers.ApplicationContext
-import javax.inject.Inject
-import javax.inject.Singleton
 import java.nio.charset.StandardCharsets
 import java.util.Locale
+import javax.inject.Inject
+import javax.inject.Singleton
 
 /**
  * Tokenizer WordPiece standar BERT.
@@ -19,10 +19,11 @@ import java.util.Locale
  * - [encode] memuat vocab saat pertama kali dipanggil.
  */
 @Singleton
-class TextTokenizer @Inject constructor(
-    @ApplicationContext private val context: Context
+class TextTokenizer
+@Inject
+constructor(
+    @param:ApplicationContext private val context: Context,
 ) {
-
     private val vocabFileName = "vocab.txt"
     private val defaultMaxLength = 128
 
@@ -45,13 +46,11 @@ class TextTokenizer @Inject constructor(
      *
      * Dipakai oleh UI untuk readiness tanpa exception.
      */
-    fun isReady(): Boolean {
-        return try {
-            vocab
-            true
-        } catch (_: Exception) {
-            false
-        }
+    fun isReady(): Boolean = try {
+        vocab
+        true
+    } catch (_: Exception) {
+        false
     }
 
     /**
@@ -60,7 +59,7 @@ class TextTokenizer @Inject constructor(
     data class EncodedInput(
         val inputIds: LongArray,
         val attentionMask: LongArray,
-        val tokenTypeIds: LongArray
+        val tokenTypeIds: LongArray,
     )
 
     /**
@@ -70,7 +69,10 @@ class TextTokenizer @Inject constructor(
      * @param maxLength Panjang sekuens dari metadata model.
      *   Nilai ini yang menentukan ukuran buffer, bukan angka hardcode.
      */
-    fun encode(text: String, maxLength: Int = defaultMaxLength): EncodedInput {
+    fun encode(
+        text: String,
+        maxLength: Int = defaultMaxLength,
+    ): EncodedInput {
         val safeMaxLength = maxLength.coerceAtLeast(MIN_SEQUENCE_LENGTH)
 
         val normalizedText = normalizeText(text)
@@ -86,11 +88,12 @@ class TextTokenizer @Inject constructor(
         // Sisakan ruang untuk [CLS] dan [SEP]
         val availableTokens = safeMaxLength - 2
 
-        val finalTokens = if (wordPieceTokens.size > availableTokens) {
-            wordPieceTokens.take(availableTokens)
-        } else {
-            wordPieceTokens
-        }
+        val finalTokens =
+            if (wordPieceTokens.size > availableTokens) {
+                wordPieceTokens.take(availableTokens)
+            } else {
+                wordPieceTokens
+            }
 
         val tokenIds = mutableListOf<Long>()
 
@@ -98,7 +101,7 @@ class TextTokenizer @Inject constructor(
 
         for (token in finalTokens) {
             tokenIds.add(
-                vocab[token]?.toLong() ?: unkId.toLong()
+                vocab[token]?.toLong() ?: unkId.toLong(),
             )
         }
 
@@ -117,7 +120,7 @@ class TextTokenizer @Inject constructor(
         return EncodedInput(
             inputIds = tokenIds.toLongArray(),
             attentionMask = attentionMask.toLongArray(),
-            tokenTypeIds = tokenTypeIds
+            tokenTypeIds = tokenTypeIds,
         )
     }
 
@@ -146,13 +149,11 @@ class TextTokenizer @Inject constructor(
     /**
      * Normalisasi teks dasar. Model IndoBERT memakai tokenizer BERT lowercase.
      */
-    private fun normalizeText(text: String): String {
-        return text
-            .replace('\u0000', ' ')
-            .replace('\uFFFD', ' ')
-            .lowercase(Locale.ROOT)
-            .trim()
-    }
+    private fun normalizeText(text: String): String = text
+        .replace('\u0000', ' ')
+        .replace('\uFFFD', ' ')
+        .lowercase(Locale.ROOT)
+        .trim()
 
     /**
      * Basic tokenization: pisahkan whitespace dan punctuation.
@@ -170,14 +171,18 @@ class TextTokenizer @Inject constructor(
 
         for (char in text) {
             when {
-                char.isWhitespace() -> flushCurrentToken()
+                char.isWhitespace() -> {
+                    flushCurrentToken()
+                }
 
                 isPunctuation(char) -> {
                     flushCurrentToken()
                     tokens.add(char.toString())
                 }
 
-                else -> currentToken.append(char)
+                else -> {
+                    currentToken.append(char)
+                }
             }
         }
 
@@ -211,11 +216,12 @@ class TextTokenizer @Inject constructor(
             while (start < end) {
                 val substring = chars.concatToString(start, end)
 
-                val candidate = if (start > 0) {
-                    "##$substring"
-                } else {
-                    substring
-                }
+                val candidate =
+                    if (start > 0) {
+                        "##$substring"
+                    } else {
+                        substring
+                    }
 
                 if (vocab.containsKey(candidate)) {
                     currentSubToken = candidate

@@ -10,5 +10,5 @@ data class HistoryItem(
     val review: String,
     val label: String,
     val confidence: Float,
-    val timestamp: Long
+    val timestamp: Long,
 )

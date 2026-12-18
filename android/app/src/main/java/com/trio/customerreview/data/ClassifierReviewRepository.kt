@@ -1,8 +1,8 @@
 package com.trio.customerreview.data
 
 import com.trio.customerreview.domain.ClassificationResult
+import com.trio.customerreview.domain.ReviewClassifier
 import com.trio.customerreview.domain.ReviewRepository
-import com.trio.customerreview.ml.ReviewClassifier
 import kotlinx.coroutines.CoroutineDispatcher
 
 /**
@@ -13,10 +13,7 @@ import kotlinx.coroutines.CoroutineDispatcher
  */
 class ClassifierReviewRepository(
     private val classifier: ReviewClassifier,
-    private val dispatcher: CoroutineDispatcher
+    private val dispatcher: CoroutineDispatcher,
 ) : ReviewRepository {
-
-    override suspend fun classify(text: String): ClassificationResult {
-        return classifier.classify(text, dispatcher)
-    }
+    override suspend fun classify(text: String): ClassificationResult = classifier.classify(text, dispatcher)
 }

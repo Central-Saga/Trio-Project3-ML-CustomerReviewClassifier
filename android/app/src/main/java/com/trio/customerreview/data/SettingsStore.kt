@@ -13,17 +13,17 @@ import javax.inject.Singleton
  * Hanya kelas di layer `data/` yang boleh menyentuh penyimpanan.
  */
 @Singleton
-class SettingsStore @Inject constructor(
-    @ApplicationContext private val context: Context
+class SettingsStore
+@Inject
+constructor(
+    @param:ApplicationContext private val context: Context,
 ) {
-
     companion object {
         const val PREFS_NAME = "review_buddy_settings"
         const val KEY_LANGUAGE = "language"
     }
 
-    private fun preferences(): SharedPreferences =
-        context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+    private fun preferences(): SharedPreferences = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
 
     /** Baca bahasa saat ini (default "id"). */
     fun getLanguage(): String = preferences().getString(KEY_LANGUAGE, "id") ?: "id"
