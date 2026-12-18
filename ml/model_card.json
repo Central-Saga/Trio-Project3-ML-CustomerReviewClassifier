@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "model_name": "Customer Review Sentiment Linear Baseline",
+  "model_version": "1.0.0",
+  "description": "Linear classifier over WordPiece token bucket features untuk klasifikasi sentimen review pelanggan Indonesia (positif/negatif). Model referensi ringan yang mereplikasi signature ONNX model produksi IndoBERT agar kontrak ML bisa direproduksi tanpa LFS.",
+  "intended_use": "Evaluasi kontrak inferensi Android (input_ids, attention_mask, token_type_ids -> logits) dan validasi pipeline ML dari data sampai ekspor. Bukan untuk produksi — model produksi IndoBERT INT8 ada di android/app/src/main/assets/model.onnx (Git LFS).",
+  "owners": ["TrioML Team"],
+  "license": "Apache-2.0",
+  "label_definitions": {
+    "0": "NEGATIF",
+    "1": "POSITIF",
+    "semantics": "0 = sentimen negatif (keluhan/kecewa), 1 = sentimen positif (puas/rekomendasi)",
+    "order_source": "ml-contract/labels.txt (baris 1 = id 0, baris 2 = id 1)"
+  },
+  "error_analysis": {
+    "critical_errors": [
+      {
+        "label": "POSITIF",
+        "error_type": "false_negative",
+        "impact": "Review positif diklasifikasikan negatif -> pengguna tidak mendapat rekomendasi yang seharusnya",
+        "priority": "HIGH",
+        "count_in_test": 25,
+        "description": "Banyak review positif pendek/kurang kata kunci kuat diklasifikasikan negatif karena model baseline bag-of-tokens sederhana"
+      },
+      {
+        "label": "NEGATIF",
+        "error_type": "false_positive",
+        "impact": "Review negatif diklasifikasikan positif -> rekomendasi palsu",
+        "priority": "MEDIUM",
+        "count_in_test": 1,
+        "description": "Jarang terjadi karena model bias ke NEGATIF (majority class)"
+      }
+    ],
+    "per_class_performance": {
+      "NEGATIF": {
+        "precision": 0.7596,
+        "recall": 0.9875,
+        "f1": 0.8587,
+        "support": 80
+      },
+      "POSITIF": {
+        "precision": 0.9375,
+        "recall": 0.375,
+        "f1": 0.5357,
+        "support": 40
+      }
+    }
+  },
+  "out_of_scope_inputs": [
+    "Bahasa non-Indonesia (Inggris, Jawa, dll.)",
+    "Teks non-review (spam, iklan, kode, nomor telepon)",
+    "Review dengan panjang > 4096 karakter (akan dipotong)",
+    "Emoji-only atau simbol tanpa teks linguistik",
+    "Teks dengan karakter kontrol Unicode yang tidak dinormalisasi"
+  ],
+  "evaluation_plan": {
+    "primary_metric": "macro_f1",
+    "thresholds_before_test": {
+      "min_accuracy": 0.60,
+      "min_macro_f1": 0.60,
+      "max_val_loss_ratio": 1.5
+    },
+    "split_strategy": "Group-stratified (no template overlap) 80/10/10 train/val/test",
+    "cross_validation": "Tidak (single split untuk reproduktibilitas kontrak)",
+    "comparison_baseline": "Majority class (NEGATIF) pada split yang sama"
+  },
+  "baseline": {
+    "type": "Majority Class Classifier",
+    "split": "same train/val/test split",
+    "metrics": {
+      "accuracy": 0.6667,
+      "macro_precision": 0.3333,
+      "macro_recall": 0.5,
+      "macro_f1": 0.4
+    },
+    "improvement_over_baseline": {
+      "accuracy": "+0.1167",
+      "macro_f1": "+0.2972"
+    }
+  },
+  "model_architecture": {
+    "type": "Linear bucket-mean classifier",
+    "framework": "numpy (SGD logistic regression)",
+    "feature_extraction": {
+      "method": "token_bucket_mean",
+      "bucket_offset": 7,
+      "feature_dim": 4096,
+      "formula": "bucket(t) = (input_ids[t] + 7 * token_type_ids[t]) % 4096",
+      "pooling": "attention_mask weighted mean"
+    },
+    "classifier": {
+      "weights_shape": [4096, 2],
+      "bias_shape": [2],
+      "total_parameters": 8194
+    },
+    "onnx_interface": {
+      "opset": 17,
+      "inputs": [
+        {"name": "input_ids", "dtype": "int64", "shape": ["batch_size", "sequence_length"]},
+        {"name": "attention_mask", "dtype": "int64", "shape": ["batch_size", "sequence_length"]},
+        {"name": "token_type_ids", "dtype": "int64", "shape": ["batch_size", "sequence_length"]}
+      ],
+      "outputs": [
+        {"name": "logits", "dtype": "float32", "shape": ["batch_size", 2], "semantics": "raw logits; softmax -> probability per label id"}
+      ]
+    }
+  },
+  "input_rules": {
+    "text_preprocessing": {
+      "strip_whitespace": true,
+      "collapse_whitespace": true,
+      "lowercase": true,
+      "strip_accents": false,
+      "remove_control_chars": true,
+      "max_characters": 4096
+    },
+    "tokenization": {
+      "type": "BertWordPiece",
+      "do_lower_case": true,
+      "max_length": 128,
+      "truncation": "longest_first",
+      "padding": "max_length (right pad with [PAD])",
+      "special_tokens": {"[CLS]": 2, "[SEP]": 3, "[PAD]": 0, "[UNK]": 1, "[MASK]": 4}
+    },
+    "valid_input_check": "min 1 non-padding token (attention_mask sum > 0)"
+  },
+  "checkpoint_selection": {
+    "criterion": "validation loss minimum (early stopping patience 8)",
+    "validation_metric": "val_loss (cross-entropy)",
+    "best_epoch": 40,
+    "early_stopped": false,
+    "history_file": "reports/history.json"
+  },
+  "architecture_blocks": [
+    {"name": "embedding", "input": "input_ids, token_type_ids", "output": "bucket_indices [B,S]", "params": 0},
+    {"name": "gather", "input": "bucket_indices, W [4096,2]", "output": "token_embeddings [B,S,2]", "params": 8192},
+    {"name": "masked_mean_pool", "input": "token_embeddings, attention_mask", "output": "pooled [B,2]", "params": 0},
+    {"name": "bias_add", "input": "pooled, b [2]", "output": "logits [B,2]", "params": 2}
+  ],
+  "pretrained_model": {
+    "note": "Model ini dilatih dari nol (no pretrained weights). Model produksi IndoBERT menggunakan bobot pretrained 'indobenchmark/indobert-base-p1' (Apache-2.0)."
+  },
+  "metric_definitions": {
+    "label_universe": ["NEGATIF", "POSITIF"],
+    "averaging": "macro (per-class F1 kemudian rata-rata)",
+    "zero_handling": "precision/recall = 0 jika denominator 0; f1 = 0 jika precision+recall = 0",
+    "primary_metric": "macro_f1",
+    "secondary_metrics": ["accuracy", "macro_precision", "macro_recall"]
+  },
+  "deployment_conditions": {
+    "critical_field_conditions": "Android device API 24+ (minSdk 24), ONNX Runtime 1.30.0+, model file present",
+    "minimum_samples_per_class": 30,
+    "latency_budget_ms": 50,
+    "memory_budget_mb": 150
+  },
+  "output_semantics": {
+    "raw": "logits [batch, 2] — skor tidak ternormalisasi",
+    "probability": "softmax(logits) — probabilitas per label urut NEGATIF, POSITIF",
+    "confidence": "max(probability) — kepercayaan prediksi",
+    "prediction": "argmax(probability) -> label_id",
+    "calibrated": false,
+    "note": "Logits ini dari model baseline; model produksi IndoBERT output logits yang sama secara struktur tetapi skala berbeda."
+  },
+  "abstain_policy": {
+    "confidence_threshold": 0.65,
+    "action_when_below": "return ClassificationResult.Abstain dengan reason 'LOW_CONFIDENCE'",
+    "applicable_splits": ["test", "production"],
+    "note": "Android ReviewViewModel menerapkan ini via REASON_LOW_CONFIDENCE"
+  },
+  "policy_version": {
+    "threshold_source": "ml/model_card.json",
+    "version": "1.0.0",
+    "date": "2026-12-17"
+  },
+  "reproducibility": {
+    "commit": "git describe --always --dirty",
+    "config_hash": "ml/common.py SEED=20261217, FEATURE_DIM=4096, BUCKET_OFFSET=7",
+    "dataset_version": "synthetic templates (data/splits/{train,val,test}.csv)",
+    "python_packages": "requirements.txt (pinned ==)",
+    "train_command": "python -m ml.prepare && python -m ml.train && python -m ml.evaluate && python -m ml.export",
+    "random_seed": 20261217
+  },
+  "summary": {
+    "objective": "Klasifikasi biner sentimen review pelanggan Indonesia",
+    "data": "data/splits/ (synthetic template-based, group-stratified)",
+    "metric": "macro_f1 = 0.6972 (threshold 0.60 ✓)",
+    "limits": "Baseline ringan, bukan model produksi; recall POSITIF rendah (0.375) — model produksi IndoBERT lebih baik",
+    "owner": "TrioML Team"
+  }
+}

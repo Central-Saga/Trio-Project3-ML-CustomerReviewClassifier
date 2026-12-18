@@ -23,3 +23,9 @@ local.properties
 **/*.aab
 **/.externalNativeBuild/
 **/.cxx/
+
+# Python ML pipeline
+ml-venv/
+__pycache__/
+*.pyc
+ml/artifacts/

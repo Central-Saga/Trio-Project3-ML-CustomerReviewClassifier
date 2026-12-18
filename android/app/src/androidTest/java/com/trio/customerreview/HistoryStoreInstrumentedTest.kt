@@ -1,8 +1,10 @@
 package com.trio.customerreview
 
 import android.content.Context
-import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import com.trio.customerreview.data.HistoryStore
+import com.trio.customerreview.domain.HistoryItem
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -14,6 +16,7 @@ import org.junit.runner.RunWith
 class HistoryStoreInstrumentedTest {
 
     private lateinit var context: Context
+    private lateinit var store: HistoryStore
     private var originalHistory: List<HistoryItem> = emptyList()
 
     @Before
@@ -22,17 +25,19 @@ class HistoryStoreInstrumentedTest {
             .getInstrumentation()
             .targetContext
 
+        store = HistoryStore(context)
+
         // Simpan riwayat asli agar bisa dipulihkan.
-        originalHistory = HistoryStore.load(context)
-        HistoryStore.clear(context)
+        originalHistory = store.load()
+        store.clear()
     }
 
     @After
     fun tearDown() {
         // Pulihkan riwayat asli setelah tes selesai.
-        HistoryStore.clear(context)
+        store.clear()
         originalHistory.asReversed().forEach { item ->
-            HistoryStore.add(context, item)
+            store.add(item)
         }
     }
 
@@ -45,9 +50,9 @@ class HistoryStoreInstrumentedTest {
             timestamp = 1_700_000_000_000L
         )
 
-        HistoryStore.add(context, expected)
+        store.add(expected)
 
-        val actual = HistoryStore.load(context).firstOrNull()
+        val actual = store.load().firstOrNull()
 
         assertTrue("Riwayat harus berisi satu item", actual != null)
         val stored = requireNotNull(actual) { "Riwayat harus berisi satu item" }
@@ -80,11 +85,11 @@ class HistoryStoreInstrumentedTest {
             timestamp = 200L
         )
 
-        HistoryStore.add(context, oldest)
-        HistoryStore.add(context, newest)
-        HistoryStore.add(context, middle)
+        store.add(oldest)
+        store.add(newest)
+        store.add(middle)
 
-        val result = HistoryStore.load(context)
+        val result = store.load()
 
         assertEquals(3, result.size)
         assertEquals(300L, result[0].timestamp)
@@ -108,11 +113,11 @@ class HistoryStoreInstrumentedTest {
             timestamp = 200L
         )
 
-        HistoryStore.add(context, first)
-        HistoryStore.add(context, second)
-        HistoryStore.remove(context, second)
+        store.add(first)
+        store.add(second)
+        store.remove(second)
 
-        val result = HistoryStore.load(context)
+        val result = store.load()
 
         assertEquals(1, result.size)
         assertEquals(first.review, result[0].review)
@@ -122,8 +127,7 @@ class HistoryStoreInstrumentedTest {
 
     @Test
     fun clear_removesAllEntries() {
-        HistoryStore.add(
-            context,
+        store.add(
             HistoryItem(
                 review = "Ulasan positif",
                 label = "POSITIF",
@@ -132,8 +136,7 @@ class HistoryStoreInstrumentedTest {
             )
         )
 
-        HistoryStore.add(
-            context,
+        store.add(
             HistoryItem(
                 review = "Ulasan negatif",
                 label = "NEGATIF",
@@ -142,16 +145,15 @@ class HistoryStoreInstrumentedTest {
             )
         )
 
-        HistoryStore.clear(context)
+        store.clear()
 
-        assertTrue(HistoryStore.load(context).isEmpty())
+        assertTrue(store.load().isEmpty())
     }
 
     @Test
     fun add_keepsAtMost100NewestEntries() {
         for (index in 1..110) {
-            HistoryStore.add(
-                context,
+            store.add(
                 HistoryItem(
                     review = "Ulasan ke-$index",
                     label = if (index % 2 == 0) {
@@ -165,7 +167,7 @@ class HistoryStoreInstrumentedTest {
             )
         }
 
-        val result = HistoryStore.load(context)
+        val result = store.load()
 
         assertEquals(100, result.size)
         assertEquals(110L, result.first().timestamp)

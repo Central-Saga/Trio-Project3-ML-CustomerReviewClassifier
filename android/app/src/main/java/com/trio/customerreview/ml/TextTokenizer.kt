@@ -1,6 +1,10 @@
 package com.trio.customerreview.ml
 
 import android.content.Context
+import dagger.hilt.android.qualifiers.ApplicationContext
+import javax.inject.Inject
+import javax.inject.Singleton
+import java.nio.charset.StandardCharsets
 import java.util.Locale
 
 /**
@@ -8,39 +12,46 @@ import java.util.Locale
  *
  * Dipakai hanya lewat paket `ml/` supaya tidak ada dependensi
  * langsung dari UI ke detail tokenisasi.
+ *
+ * - Konstruktor tidak memuat vocab (lazy) supaya Hilt tidak crash
+ *   saat dependency graph dibuat jika vocab hilang.
+ * - [isReady] untuk cek kesiapan tanpa exception.
+ * - [encode] memuat vocab saat pertama kali dipanggil.
  */
-class TextTokenizer(
-    context: Context,
-    private val vocabFileName: String = "vocab.txt",
-    private val defaultMaxLength: Int = 128
+@Singleton
+class TextTokenizer @Inject constructor(
+    @ApplicationContext private val context: Context
 ) {
 
-    private val vocab: Map<String, Int>
+    private val vocabFileName = "vocab.txt"
+    private val defaultMaxLength = 128
+
+    private val vocab: Map<String, Int> by lazy(LazyThreadSafetyMode.PUBLICATION) {
+        loadVocabulary()
+    }
 
     private val unkToken = "[UNK]"
     private val clsToken = "[CLS]"
     private val sepToken = "[SEP]"
     private val padToken = "[PAD]"
 
-    private val unkId: Int
-    private val clsId: Int
-    private val sepId: Int
-    private val padId: Int
+    private val unkId: Int by lazy { vocab[unkToken] ?: error("Token [UNK] tidak ditemukan di vocab.txt") }
+    private val clsId: Int by lazy { vocab[clsToken] ?: error("Token [CLS] tidak ditemukan di vocab.txt") }
+    private val sepId: Int by lazy { vocab[sepToken] ?: error("Token [SEP] tidak ditemukan di vocab.txt") }
+    private val padId: Int by lazy { vocab[padToken] ?: error("Token [PAD] tidak ditemukan di vocab.txt") }
 
-    init {
-        vocab = loadVocabulary(context)
-
-        unkId = vocab[unkToken]
-            ?: error("Token [UNK] tidak ditemukan di vocab.txt")
-
-        clsId = vocab[clsToken]
-            ?: error("Token [CLS] tidak ditemukan di vocab.txt")
-
-        sepId = vocab[sepToken]
-            ?: error("Token [SEP] tidak ditemukan di vocab.txt")
-
-        padId = vocab[padToken]
-            ?: error("Token [PAD] tidak ditemukan di vocab.txt")
+    /**
+     * Cek apakah tokenizer bisa dimuat (vocab tersedia & valid).
+     *
+     * Dipakai oleh UI untuk readiness tanpa exception.
+     */
+    fun isReady(): Boolean {
+        return try {
+            vocab
+            true
+        } catch (_: Exception) {
+            false
+        }
     }
 
     /**
@@ -113,12 +124,12 @@ class TextTokenizer(
     /**
      * Load vocab.txt. Format: token pada baris 0, token pada baris 1, dst.
      */
-    private fun loadVocabulary(context: Context): Map<String, Int> {
+    private fun loadVocabulary(): Map<String, Int> {
         val result = HashMap<String, Int>()
 
         context.assets
             .open(vocabFileName)
-            .bufferedReader(Charsets.UTF_8)
+            .bufferedReader(StandardCharsets.UTF_8)
             .useLines { lines ->
                 lines.forEachIndexed { index, token ->
                     result[token] = index
@@ -220,7 +231,7 @@ class TextTokenizer(
             }
 
             subTokens.add(currentSubToken)
-            start = end
+            start += currentSubToken.length - if (start > 0) 2 else 0
         }
 
         if (isBad) {
@@ -230,32 +241,9 @@ class TextTokenizer(
         return subTokens
     }
 
-    /**
-     * Punctuation yang perlu dipisahkan seperti tokenizer BERT.
-     */
-    private fun isPunctuation(char: Char): Boolean {
-        return when (char) {
-            '!', '"', '#', '$', '%', '&',
-            '\'', '(', ')', '*', '+',
-            ',', '-', '.', '/', ':', ';',
-            '<', '=', '>', '?', '@', '[',
-            '\\', ']', '^', '_', '`', '{',
-            '|', '}', '~' -> true
+    private fun isPunctuation(ch: Char): Boolean = !ch.isLetterOrDigit() && !ch.isWhitespace()
 
-            else -> {
-                val type = Character.getType(char)
-
-                type == Character.CONNECTOR_PUNCTUATION.toInt() ||
-                    type == Character.DASH_PUNCTUATION.toInt() ||
-                    type == Character.END_PUNCTUATION.toInt() ||
-                    type == Character.FINAL_QUOTE_PUNCTUATION.toInt() ||
-                    type == Character.INITIAL_QUOTE_PUNCTUATION.toInt() ||
-                    type == Character.OTHER_PUNCTUATION.toInt()
-            }
-        }
-    }
-
-    private companion object {
-        const val MIN_SEQUENCE_LENGTH = 4
+    companion object {
+        private const val MIN_SEQUENCE_LENGTH = 2
     }
 }

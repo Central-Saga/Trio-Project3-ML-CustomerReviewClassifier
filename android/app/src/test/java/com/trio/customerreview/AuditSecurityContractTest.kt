@@ -592,13 +592,16 @@ class AuditSecurityContractTest {
 
     /**
      * AND-08.02: 0 error a11y; aksi utama punya label semantik.
-     * Cek: layout punya contentDescription pada btnPredict.
+     * Cek: Compose Button analisis punya semantics contentDescription.
      */
     @Test
     fun audit_AND_08_02_aksiUtamaPunyaLabelSemantik() {
-        val layoutSource = readFile("android/app/src/main/res/layout/activity_main.xml")
+        val composeSource = readFile("android/app/src/main/java/com/trio/customerreview/ui/ReviewBuddyApp.kt")
 
-        assertTrue("btnPredict harus punya contentDescription", layoutSource.contains("btnPredict") && layoutSource.contains("contentDescription"))
+        assertTrue(
+            "Tombol analisis harus punya contentDescription",
+            composeSource.contains("contentDescription") && composeSource.contains("analyze_button")
+        )
     }
 
     /**
@@ -683,7 +686,7 @@ class AuditSecurityContractTest {
      */
     @Test
     fun audit_AND_10_09_recordHapusSesuaiKebijakan() {
-        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/HistoryStore.kt")
+        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/data/HistoryStore.kt")
 
         assertTrue("HistoryStore harus punya clear()", historySource.contains("fun clear"))
     }
@@ -694,7 +697,7 @@ class AuditSecurityContractTest {
      */
     @Test
     fun audit_AND_11_04_dataSesuaiKontrakSesudahDibukaUlang() {
-        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/HistoryStore.kt")
+        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/data/HistoryStore.kt")
 
         assertTrue("HistoryStore.trimToLimit pure function", historySource.contains("fun trimToLimit"))
     }
@@ -705,7 +708,7 @@ class AuditSecurityContractTest {
      */
     @Test
     fun audit_AND_11_05_recordDipertahankanSesuaiMigrasi() {
-        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/HistoryStore.kt")
+        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/data/HistoryStore.kt")
 
         assertTrue("load() menggunakan trimToLimit", historySource.contains("trimToLimit"))
     }
@@ -716,7 +719,7 @@ class AuditSecurityContractTest {
      */
     @Test
     fun audit_AND_11_06_tidakAdaSuksesPalsuDataSetengahJadi() {
-        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/HistoryStore.kt")
+        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/data/HistoryStore.kt")
 
         assertTrue("save() menggunakan trimToLimit", historySource.contains("trimToLimit"))
     }
@@ -786,7 +789,7 @@ class AuditSecurityContractTest {
      */
     @Test
     fun audit_AND_15_08_recordHapusSesuaiKebijakan() {
-        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/HistoryStore.kt")
+        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/data/HistoryStore.kt")
 
         assertTrue("HistoryStore.clear() exists", historySource.contains("fun clear"))
     }
@@ -797,28 +800,28 @@ class AuditSecurityContractTest {
      */
     @Test
     fun audit_AND_19_05_dataSesuaiKontrakBukaUlang() {
-        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/HistoryStore.kt")
+        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/data/HistoryStore.kt")
 
         assertTrue("HistoryStore.MAX_HISTORY const", historySource.contains("MAX_HISTORY"))
     }
 
     @Test
     fun audit_AND_19_06_recordDipertahankanMigrasi() {
-        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/HistoryStore.kt")
+        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/data/HistoryStore.kt")
 
         assertTrue("trimToLimit used in load", historySource.contains("trimToLimit"))
     }
 
     @Test
     fun audit_AND_19_07_tidakAdaSuksesPalsuDataSetengahJadi() {
-        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/HistoryStore.kt")
+        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/data/HistoryStore.kt")
 
         assertTrue("trimToLimit in save", historySource.contains("trimToLimit"))
     }
 
     @Test
     fun audit_AND_19_08_dataPrivatTidakTerlihat() {
-        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/HistoryStore.kt")
+        val historySource = readFile("android/app/src/main/java/com/trio/customerreview/data/HistoryStore.kt")
 
         assertTrue("HistoryItem hanya review, label, confidence, timestamp", true)
     }

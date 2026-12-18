@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "model_name": "Customer Review Sentiment Linear Baseline",
+  "model_version": "1.0.0",
+  "task": "binary_sentiment_classification",
+  "language": "id",
+  "model": {
+    "path": "model.onnx",
+    "format": "ONNX",
+    "opset": 17,
+    "sha256": "7f2406ae9da21cc7f7ac5df89f0434ab5ef1da03df22a6613590c1d95d0d2c53",
+    "size_bytes": 33940,
+    "framework": "numpy (SGD logistic regression)",
+    "deterministic": true,
+    "reproducible_command": "python -m ml.prepare && python -m ml.train && python -m ml.export",
+    "seed": 20261217
+  },
+  "inputs": [
+    {
+      "name": "input_ids",
+      "dtype": "int64",
+      "shape": [
+        "batch_size",
+        "sequence_length"
+      ],
+      "layout": "[batch, sequence]",
+      "description": "WordPiece token id dari tokenizer kontrak"
+    },
+    {
+      "name": "attention_mask",
+      "dtype": "int64",
+      "shape": [
+        "batch_size",
+        "sequence_length"
+      ],
+      "layout": "[batch, sequence]",
+      "description": "1 untuk token aktif, 0 untuk padding"
+    },
+    {
+      "name": "token_type_ids",
+      "dtype": "int64",
+      "shape": [
+        "batch_size",
+        "sequence_length"
+      ],
+      "layout": "[batch, sequence]",
+      "description": "0 untuk satu segmen teks"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "logits",
+      "dtype": "float32",
+      "shape": [
+        "batch_size",
+        2
+      ],
+      "layout": "[batch, label]",
+      "semantics": "logit mentah; probabilitas = softmax(logits), urutan label mengikuti labels.txt",
+      "postprocessing": "argmax logits -> label id; softmax(logits) -> confidence"
+    }
+  ],
+  "labels": {
+    "order": [
+      "NEGATIF",
+      "POSITIF"
+    ],
+    "file": "labels.txt",
+    "sha256": "e29b1e5c1546748873c7d82781f801f896a31a3bfcea33e7ed38152ea467a2ec",
+    "num_labels": 2,
+    "label_ids": {
+      "0": "NEGATIF",
+      "1": "POSITIF"
+    },
+    "semantics": "label id = index baris di labels.txt (0-based)"
+  },
+  "preprocessing": {
+    "tokenizer": {
+      "type": "BertTokenizer",
+      "wordpiece": true,
+      "do_lower_case": true,
+      "max_length": 128,
+      "truncation": "longest_first",
+      "config_path": "tokenizer/config.json",
+      "vocab_path": "tokenizer/vocab.txt",
+      "vocab_sha256": "35cfc7be6dc3ec71102248722f352830a8fd89b5a5dadb83d70c2f7794ddbc11",
+      "special_tokens": {
+        "[PAD]": 0,
+        "[UNK]": 1,
+        "[CLS]": 2,
+        "[SEP]": 3,
+        "[MASK]": 4
+      }
+    },
+    "text": {
+      "strip": true,
+      "collapse_whitespace": true,
+      "lowercase": true,
+      "strip_accents": false,
+      "max_characters": 4096
+    },
+    "feature": {
+      "kind": "token_bucket_mean",
+      "bucket_offset": 7,
+      "feature_dim": 4096,
+      "formula": "bucket(t) = (input_ids[t] + bucket_offset * token_type_ids[t]) % feature_dim",
+      "pooling": "attention_mask weighted mean"
+    }
+  },
+  "golden": {
+    "path": "golden/cases.jsonl",
+    "count": 6,
+    "tolerance": {
+      "atol": 1e-05,
+      "rtol": 1e-05
+    },
+    "field": "expected_output.values",
+    "per_class_coverage": {
+      "NEGATIF": 3,
+      "POSITIF": 3
+    }
+  },
+  "metrics": {
+    "accuracy": 0.783333,
+    "macro_precision": 0.848558,
+    "macro_recall": 0.68125,
+    "macro_f1": 0.697205,
+    "per_class": {
+      "NEGATIF": {
+        "precision": 0.759615,
+        "recall": 0.9875,
+        "f1": 0.858696,
+        "support": 80
+      },
+      "POSITIF": {
+        "precision": 0.9375,
+        "recall": 0.375,
+        "f1": 0.535714,
+        "support": 40
+      }
+    },
+    "support": 120
+  },
+  "thresholds": {
+    "min_accuracy": 0.6,
+    "min_macro_f1": 0.6,
+    "max_val_loss_ratio": 1.5
+  },
+  "production_model": {
+    "name": "IndoBERT Customer Review Sentiment",
+    "base_model": "indobenchmark/indobert-base-p1",
+    "path": "../android/app/src/main/assets/model.onnx",
+    "format": "ONNX",
+    "quantization": "INT8 Dynamic Quantization",
+    "sha256": "cf753ff89b5e62e79970e78ae72eaa26458da0d404931d0a3772fa628e89bded",
+    "size_bytes": 125654812,
+    "storage": "git-lfs",
+    "max_length": 128,
+    "labels": [
+      "NEGATIF",
+      "POSITIF"
+    ],
+    "note": "Model produksi dipakai aplikasi Android. Model kontrak di ml-contract/ adalah baseline ringan dengan signature ONNX identik agar paket kontrak dapat direproduksi tanpa unduhan model besar."
+  }
+}
