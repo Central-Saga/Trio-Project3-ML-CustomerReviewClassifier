@@ -40,6 +40,7 @@ from ml.common import (
     TOKENIZER_DIR,
     encode_text,
     load_tokenizer,
+    preprocessing_version,
     read_split,
     round_float,
     sha256_file,
@@ -296,6 +297,7 @@ def main() -> None:
             "semantics": "label id = index baris di labels.txt (0-based)",
         },
         "preprocessing": {
+            "version": preprocessing_version(),
             "tokenizer": {
                 "type": "BertTokenizer",
                 "wordpiece": True,
