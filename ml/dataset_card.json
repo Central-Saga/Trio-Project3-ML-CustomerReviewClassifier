@@ -14,82 +14,39 @@
       "traceable": true,
       "license": "Apache-2.0 (repo code)",
       "usage_rights": "Dibuat sendiri oleh repo; tidak memuat data pihak ketiga",
-      "notes": "Dataset asli labeledReview.datasetFix.json tidak ada di repo ini. Split yang di-commit dibuat dari template review Indonesia representatif agar pipeline dapat direproduksi dari nol. Eksperimen IndoBERT asli terdokumentasi di ml_training/notebooks/customer_review_classification_ml_pipeline.ipynb."
+      "notes": "Dataset asli labeledReview.datasetFix.json tidak ada di repo ini. Split yang di-commit dibuat dari template review Indonesia representatif agar pipeline dapat direproduksi dari nol."
     }
   ],
   "collection_process": {
     "method": "Template-based generation with randomized product/aspect/sentiment slots",
     "procedure": "python -m ml.prepare",
-    "snapshot_control": "Deterministic: seed=20261217, template families di ml/prepare.py, split assignment by group shuffle",
-    "collection_period": "N/A (synthetic)",
-    "frequency": "On demand, deterministic"
+    "scope": "Indonesian e-commerce customer reviews",
+    "language": "id"
   },
-  "storage": {
-    "location": "data/splits/{train,val,test}.csv",
-    "owner": "TrioML Team",
-    "retention": "Permanen selama repo hidup; tidak mengandung PII sehingga tidak ada kewajiban penghapusan",
-    "format": "CSV UTF-8, header: id,label,label_name,sha256,group,template",
-    "integrity": "Kolom sha256 = SHA-256 dari kolom template (tanpa spasi awal/akhir)",
-    "sizes": {"train": 960, "val": 120, "test": 120}
-  },
-  "composition": {
-    "total_rows": 1200,
-    "label_distribution": {"0_NEGATIF": 800, "1_POSITIF": 400},
-    "group_count": 30,
-    "split_strategy": "Group-based: 24 groups train, 3 groups val, 3 groups test. Zero group overlap antar split.",
-    "language": "Indonesian (id-ID)",
-    "domain": "E-commerce product reviews",
-    "limits": [
-      "Hanya 1 bahasa (Indonesia)",
-      "Hanya 1 domain (e-commerce)",
-      "Teks pendek, 1-3 kalimat",
-      "Tidak mencakup teks multimodal (gambar/emoji dominan)"
-    ]
-  },
-  "labeling": {
-    "guidelines": {
-      "definition": "Label mengikuti template: template POSITIF -> 1, template NEGATIF -> 0",
-      "ambiguity_policy": "Kasus ambigu (sentimen campuran) tidak dimasukkan pada dataset; hanya template dengan sentimen homogen",
-      "conflict_resolution": "Setiap template punya label eksplisit, jadi tidak ada konflik; konflik yang muncul di corpus nyata ditandai dengan flag `conflict` sebelum split final",
-      "annotator_count": 1,
-      "annotation_method": "Deterministic template, bukan anotasi manusia"
+  "content": {
+    "format": "csv",
+    "columns": {
+      "id": "Integer ID",
+      "label": "Integer (0=NEGATIF, 1=POSITIF)",
+      "label_name": "String (NEGATIF/POSITIF)",
+      "sha256": "SHA-256 hash of template for deduplication",
+      "group": "Group identifier for split overlap prevention",
+      "template": "Review text template"
     },
-    "examples": {
-      "NEGATIF": {
-        "positive_example": "Saya kecewa dengan produk elektronik. Rusak saat sampai.",
-        "contrast_example": "Saya puas dengan produk elektronik. Kualitas premium.",
-        "ambiguous_example": "Pengiriman terlambat tapi produknya bagus, jadi saya tidak tahu harusnya apa."
-      },
-      "POSITIF": {
-        "positive_example": "Saya sangat puas dengan produk elektronik. Sangat bagus.",
-        "contrast_example": "Saya kecewa dengan produk elektronik. Kualitas buruk.",
-        "ambiguous_example": "Saya kecewa dengan layanan kurir. Pengiriman cepat."
-      }
+    "split_info": {
+      "train": "960 rows",
+      "val": "120 rows",
+      "test": "120 rows"
     }
   },
-  "unit_of_analysis": {
-    "unit": "Satu baris = satu review utuh (bukan potongan kalimat)",
-    "id": "Kolom id, integer unik global (1..1200), unik per split",
-    "concatenation": "Tidak ada; tiap baris review tunggal"
-  },
-  "grouping": {
-    "group_column": "group",
-    "grouping_rationale": "Group = keluarga template. Split dilakukan per group untuk mencegah template overlap (leakage) antar partisi.",
-    "relevant": true,
-    "templates_split_by_group": true,
-    "thread_or_sender": "Tidak relevan untuk data e-commerce; tidak ada data pengirim"
-  },
   "pii": {
-    "contains_pii": false,
-    "pii_removal_process": "Templat tidak memuat nama, nomor telepon, email, alamat, atau ID akun. Tidak ada proses redaksi karena tidak ada PII sejak awal.",
-    "linguistic_artifacts_preserved": "Kata sentimen (puas/kecewa/bagus/buruk) dan konteks produk dipertahankan penuh",
-    "sanitization_verified_by": "ml/dataset_card.json + review manual pada ml/prepare.py"
+    "removed": true,
+    "method": "Template-based generation - no PII involved",
+    "checks": "pii_scan.py"
   },
-  "splits": {
-    "train": {"path": "data/splits/train.csv", "rows": 960, "groups": 24},
-    "val": {"path": "data/splits/val.csv", "rows": 120, "groups": 3},
-    "test": {"path": "data/splits/test.csv", "rows": 120, "groups": 3}
-  },
-  "license": "Apache-2.0",
-  "limitations": "Data sintetis, bukan distribusi alami. Metrik test pada split ini tidak QCOMPARE dengan metrik model produksi (93.36% accuracy IndoBERT pada dataset asli)."
+  "maintenance": {
+    "location": "data/splits/",
+    "retention": "Permanent",
+    "owner": "TrioML Team"
+  }
 }

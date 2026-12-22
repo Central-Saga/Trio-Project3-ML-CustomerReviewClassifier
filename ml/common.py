@@ -92,6 +92,11 @@ def round_floats_in_dict(obj: dict, digits: int = 6) -> dict:
     return obj
 
 
+def preprocessing_version() -> str | None:
+    """Return preprocessing version string, or None if not explicitly set."""
+    return None
+
+
 class WordPieceTokenizer:
     """Tokenizer BERT WordPiece (lowercase), paritas dengan `TextTokenizer.kt` Android.
 
